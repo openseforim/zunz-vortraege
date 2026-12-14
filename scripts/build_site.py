@@ -20,7 +20,9 @@ English: data/work/uNN/en.txt (one block per German unit; a call is {a}; [..] th
 brackets of the print; ⚠n uncertain), fn.en.txt (one block per note, '3a) ...', '3.1) ...' = printed page and
 mark), notes.json (the ⚠ notes). The build joins the units of a part into data/en/part-NN.en.txt,
 part-NN.fn.en.txt and part-NN.notes.json (⚠ numbered through the part) and reads those.
-Layout (owner, 14-Dec-2026): each note is a row of its own right under the row of the text that calls it; the
+Layout (owner, 14-Dec-2026): the notes are rows of their own after the text of the part, not mixed into it (the
+row ids u1.. keep the order of the print, a note right after the row that calls it, so the sentence pairs do
+not depend on where the notes are shown); the
 target of a call and the link back are inside the text, so they work in the sentence view and on a phone.
 Sentence pairs: data/seg/part-NN.seg.json (scripts/seg_align.py). Page images: docs/scans (scripts/make_scans.py)."""
 import html
@@ -70,10 +72,11 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
   html.os-sent main .row.segd .os-pair > p.he.src{grid-column:2}
   html.os-sent main .row.segd .os-pair > p.en{grid-column:3}
 }
-/* a note under the row that calls it: smaller, with a line at the left */
+/* the notes, after the text of the part: smaller */
+.row.fnrow b.mk .pg{font-style:normal;font-weight:400;color:var(--os-muted,var(--muted,#6b665e))}
+h2.fnhead{margin-top:2.2em}
 .row.fnrow p{font-size:.9rem!important;line-height:1.55!important}
 .row.fnrow p.he.src{font-size:.86rem!important}
-.row.fnrow{border-left:2px solid var(--rule,rgba(128,128,128,.35));margin-left:.6rem;padding-left:.4rem}
 .row.fnrow b.mk{font-weight:600;font-style:italic;margin-right:.25em}
 .row.fnrow a.fnback{text-decoration:none;margin-right:.3em}
 sup.fn a{font-style:italic}
@@ -329,7 +332,7 @@ def part_page(num):
         if not (DOCS / "scans" / f"{stem}.jpg").exists():
             sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py {int(stem[1:])}")
     segs = oslib.seg_rows(ROOT, num)
-    rows, n_text, n_notes = [], 0, 0
+    rows, note_rows, n_text, n_notes = [], [], 0, 0
     for i, r in enumerate(rows_in, 1):
         h, x, kind = r["de"], r["en"], r["kind"]
         sg = segs.get(f"u{i}")
@@ -347,7 +350,8 @@ def part_page(num):
             # the target of the call and the link back stand INSIDE the first sentence of each column: the
             # sentence view keeps only the sentence spans and the phone layout hides the row number
             up = (f'<a class="fnback" href="#fnref-{fid}" title="Back to the place of note {lab} in the text" '
-                  f'aria-label="Back to the text">↩</a><b class="mk">{lab})</b> ')
+                  f'aria-label="Back to the text">↩</a><b class="mk"><span class="pg">p. {page_label(stem)},</span> '
+                  f'{lab})</b> ')
             pre = f'<span class="fntarget" id="fn-{fid}" style="scroll-margin-top:6rem"></span>' + up
         else:
             n_text += 1
@@ -376,8 +380,12 @@ def part_page(num):
             cls += " segd"
         else:
             de_html, en_html = pre + fmt_de(h), up + fmt_en(x, "", keys)
-        rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab_txt}"><a class="ln" href="{href}">{ln}</a>'
-                    f'<p class="he src" lang="de" dir="ltr">{de_html}</p><p class="en">{en_html}</p></div>')
+        (note_rows if kind == "n" else rows).append(
+            f'<div class="{cls}" id="u{i}" data-label="{lab_txt}"><a class="ln" href="{href}">{ln}</a>'
+            f'<p class="he src" lang="de" dir="ltr">{de_html}</p><p class="en">{en_html}</p></div>')
+    if note_rows:      # owner, 14-Dec-2026: the notes are not mixed into the text; they follow it on the same page
+        rows.append(f'<h2 class="fnhead" id="zunz-notes">{C.NOTES_HEAD}</h2>')
+        rows += note_rows
     warn_rows = "\n".join(
         f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span class="src-inline" lang="de">{spans(e(v["de"]))}</span>'
         f' — {spans_outside_tags(cite.link(italics(e(v["note"], quote=False))))}</li>' for k, v in warn.items())
@@ -391,8 +399,8 @@ def part_page(num):
 <details class="about"><summary>About this text</summary>
 <p class="meta">Pp. {pages} ({C.EDITION}). One row is one heading or one paragraph; a long paragraph is divided
 into rows at sentence ends by the editor. The small letters and numbers in the text are the calls of the print to
-its notes at the foot of the page; here each note stands under the row that calls it, and ↩ goes back to the
-call. Notes with a single letter are Zunz's notes of 1832; notes with a double letter were added in the edition of
+its notes at the foot of the page; here the notes follow the text of the chapter, in the order of the print,
+each with its printed page and its mark, and ↩ goes back to the call. Notes with a single letter are Zunz's notes of 1832; notes with a double letter were added in the edition of
 1892; a numbered note gives another wording for the words at its call. Plain square brackets are those of the
 print, which mark the author's later changes and additions; <span class="ref">[gray brackets]</span> are the
 translator's. Boxes marked "p. N" in the German show where a printed page begins; they link to {C.SCAN_NAME}, and

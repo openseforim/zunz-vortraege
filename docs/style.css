@@ -15,10 +15,11 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
   html.os-sent main .row.segd .os-pair > p.he.src{grid-column:2}
   html.os-sent main .row.segd .os-pair > p.en{grid-column:3}
 }
-/* a note under the row that calls it: smaller, with a line at the left */
+/* the notes, after the text of the part: smaller */
+.row.fnrow b.mk .pg{font-style:normal;font-weight:400;color:var(--os-muted,var(--muted,#6b665e))}
+h2.fnhead{margin-top:2.2em}
 .row.fnrow p{font-size:.9rem!important;line-height:1.55!important}
 .row.fnrow p.he.src{font-size:.86rem!important}
-.row.fnrow{border-left:2px solid var(--rule,rgba(128,128,128,.35));margin-left:.6rem;padding-left:.4rem}
 .row.fnrow b.mk{font-weight:600;font-style:italic;margin-right:.25em}
 .row.fnrow a.fnback{text-decoration:none;margin-right:.3em}
 sup.fn a{font-style:italic}

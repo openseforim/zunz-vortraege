@@ -61,8 +61,8 @@ M. Steinschneider, is dated November 1891. Scan: the Harvard copy on
 brackets. They are kept here exactly as printed, in the text and in the notes.</li>
 <li><b>The notes.</b> The print has the notes at the foot of each page: Zunz's notes of 1832 with a letter
 (<i>a</i>, <i>b</i>, <i>c</i>; the letters begin again on each page), added notes with a double letter
-(<i>cc</i>), and short numbered notes that give another wording for the words at their call. In this reader each
-note stands under the row of the text that calls it.</li>
+(<i>cc</i>), and short numbered notes that give another wording for the words at their call. In this reader the
+notes follow the text of each chapter on the same page; a call jumps to its note, and ↩ goes back.</li>
 <li><b>How the text was made:</b> the pages were read by OCR (Kraken); then every page was read against the scan
 for the Hebrew, Aramaic and Greek words, which the OCR loses, for the brackets and for the notes. Spelling is as
 printed.</li>
@@ -94,8 +94,8 @@ WORK = {"schema": 1, "slug": SLUG, "order": 41, "kind": "translation",
         "base_edition": {"label": "2nd edition, Frankfurt am Main 1892; scan of the Harvard copy (archive.org)",
                          "scan_url": IA,
                          "scan_rights": {"name": "public domain"}},
-        "method": "German at the left and English at the right in aligned rows, each note under the row that "
-                  "calls it; German from OCR, with the Hebrew and Greek words, the brackets and the notes read "
+        "method": "German at the left and English at the right in aligned rows, the notes after the text of "
+                  "each chapter; German from OCR, with the Hebrew and Greek words, the brackets and the notes read "
                   "from the scan.",
         "cite": "Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*, German text with English "
                 "translation, ed. Ezra Brand. Open Seforim",

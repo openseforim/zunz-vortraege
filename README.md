@@ -14,7 +14,7 @@ it is built on this computer and is not published.
 | Scan test | See "Scan test" below. |
 | Checked German | Chapter 1, pp. 1–13 (`data/de/p018.txt`–`p030.txt`), read against the scan. |
 | Translation | Chapter 1 (Part 1). |
-| Notes | Each note stands under the row that calls it. |
+| Notes | The notes follow the text of the part on the same page (owner, 14-Dec-2026: not mixed into the text); a call jumps to its note and ↩ goes back. |
 | Sentence view | Part 1 (`data/seg/`, `scripts/seg_align.py`, `scripts/seg_agent.py`). |
 | Page images | `docs/scans/pNNN.jpg`: 900 px wide, greyscale, made by `scripts/make_scans.py` from the zip. |
 | References | `scripts/refcheck.py` → `data/REFCHECK.md`. |
