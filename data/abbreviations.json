@@ -2,12 +2,10 @@
  {
   "group": "general",
   "zunz": "f.",
-  "en": "fol.",
-  "full": "folium: a leaf of a printed book or manuscript; for a leaf of the Babylonian Talmud the English gives the leaf and side only (Megillah 29b)",
+  "en": "(leaf and side); fol.",
+  "full": "folium: a leaf of a printed book or manuscript. The English gives the leaf with its side or column and no word (Megillah 29b; *Yalkut*, Psalms 94b); \"fol.\" stands only before a bare leaf number",
   "basis": "certain",
-  "variants": [
-   "f. 29 b"
-  ]
+  "variants": []
  },
  {
   "group": "general",
@@ -20,8 +18,8 @@
  {
   "group": "general",
   "zunz": "c.; Cap.",
-  "en": "ch.",
-  "full": "caput, Capitel: chapter",
+  "en": "ch.; 5:1",
+  "full": "caput, Capitel: chapter. For the Mishnah, the Tosefta and the Jerusalem Talmud the English gives chapter and section with a colon (Megillah 1:1)",
   "basis": "certain",
   "variants": []
  },
@@ -172,7 +170,7 @@
  {
   "group": "general",
   "zunz": "A.",
-  "en": "A.D.",
+  "en": "CE",
   "full": "Anno: the year (of the common era)",
   "basis": "certain",
   "variants": []

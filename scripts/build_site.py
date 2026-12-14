@@ -152,7 +152,7 @@ def _work(kind, name):
 
 MORE = re.compile(r"\b(Jerusalem Talmud|Mishnah|Tosefta|tractate),? ((?:[A-Z][A-Za-zḥḤ'’]+)(?: [A-Z][A-Za-zḥḤ'’]+)?),? "
                   r"(?:ch\. )?(\d{1,2})(?:(?: §§? |:)(\d{1,2}))?")
-AVOT = re.compile(r"\bAvot ch\. (\d)\b")
+AVOT = re.compile(r"\bAvot (?:ch\. )?(\d)\b(?!:\d)")
 more_stats = {"linked": 0, "not found": []}
 
 

@@ -13,9 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 C, P, G = "certain", "probable", "guess"
 T = [
  # general
- ("general", "f.", "fol.", "folium: a leaf of a printed book or manuscript; for a leaf of the Babylonian Talmud the English gives the leaf and side only (Megillah 29b)", C, ["f. 29 b"]),
+ ("general", "f.", "(leaf and side); fol.", "folium: a leaf of a printed book or manuscript. The English gives the leaf with its side or column and no word (Megillah 29b; *Yalkut*, Psalms 94b); \"fol.\" stands only before a bare leaf number", C, []),
  ("general", "S.", "p.", "Seite: page", C, []),
- ("general", "c.; Cap.", "ch.", "caput, Capitel: chapter", C, []),
+ ("general", "c.; Cap.", "ch.; 5:1", "caput, Capitel: chapter. For the Mishnah, the Tosefta and the Jerusalem Talmud the English gives chapter and section with a colon (Megillah 1:1)", C, []),
  ("general", "§", "§", "section; in the Jerusalem Talmud the halakhah of a chapter", C, []),
  ("general", "Col.", "col.", "column (of the editions of Sifra and Sifrei that Zunz used)", C, []),
  ("general", "Anm.", "note", "Anmerkung: note", C, []),
@@ -34,7 +34,7 @@ T = [
  ("general", "ed.; Ed.", "ed.", "edition", C, []),
  ("general", "ms.", "ms.", "manuscript", C, []),
  ("general", "Th.; B.", "part; vol.", "Theil, Band", C, []),
- ("general", "A.", "A.D.", "Anno: the year (of the common era)", C, []),
+ ("general", "A.", "CE", "Anno: the year (of the common era)", C, []),
  ("general", "v. Chr.", "BCE", "vor Christus", C, []),
  ("general", "R.", "R.", "Rabbi", C, []),
  ("general", "j.", "Jerusalem Talmud,", "jerusalemisch: the Jerusalem Talmud; a tractate with no letter is the Babylonian Talmud", C, []),

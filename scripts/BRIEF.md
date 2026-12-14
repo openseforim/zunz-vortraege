@@ -188,3 +188,38 @@ German. You did not make this unit; do not trust it and do not rewrite it. Chang
 - Write your report to `data\work\review-uNN.md`: the count of changes in the German and in the English; a table
   of every change (page or note, old, new, why); what you are not sure of and did not change; a judgement of the
   unit in two sentences. Reply with the counts and the five most important changes only.
+
+## Plain modern English (owner, 14-Dec-2026): these rules come BEFORE the rules above where the two differ
+
+The owner found the first English too archaic. The translation stays complete and faithful (nothing left out,
+nothing added, every number and name as in the German), but it reads as modern academic English. The German row
+beside it shows Zunz's own wording and his long sentences.
+
+A. **Jewish terms in their usual modern form:** Gesetz (the Pentateuch) → the Torah (above); Hüttenfest → Sukkot;
+   Pesach → Passover; Erlassjahr → the sabbatical year; Neumondstag → Rosh Ḥodesh; Tempelweihfest → Hanukkah;
+   Gesetzfreude → Simḥat Torah (first time: "Rejoicing of the Torah [Simḥat Torah]"); Hagiographen → the Ketuvim
+   (never "Hagiographa"); Propheten (the division of the Bible) → the Prophets; Mincha → Minḥah; Wochenabschnitt →
+   weekly portion; Parascha → *parashah*; Haftara → *haftarah*; Fasttage → fast days.
+B. **Current words for old ones.** Do not write: thither, whither, hither, therein, thereof, whereby, wherein,
+   fatherland (→ homeland), unheard-of (→ unparalleled), earthly walk (→ life on earth), rabble (→ masses),
+   divine service (→ worship, service), sensible (for "noticeable"), of blessed memory stays. "man" for "people"
+   → people, one, they. Years: `850 CE`, `130 BCE` (not A.D.). "Jews of Palestine" stays (his word "Palästina").
+C. **"Pentateuch" and "books of Moses"** → "the Torah" where he means the scroll, the text that is read, or the
+   law; "the Pentateuch" only where he speaks of the book as a critic (its division into sections, its parts).
+   "The fifth book of Moses" → Deuteronomy.
+D. **Long sentences:** cut a sentence of more than about 60 English words into two or three, at a semicolon, a
+   colon, "so that", "and", with the subject repeated. Do not cut a sentence so that a clause loses its link of
+   cause or condition. The ` ¦ ` marks stay at the same places as in the German.
+E. **Normal English word order:** subject, verb, object; the main clause first where English wants it. Not "The
+   elements … we perceive", but "We can already see some of the elements …". Active voice where the German
+   "man" or passive allows ("man las" → "people read" or "they read", "it was read" only where no agent fits).
+F. **Vortrag:** "reading" where he means a reading from Scripture (Vorlesung, Gesetzes-Vorträge, prophetische
+   Vorträge); "sermon" or "address" where he means a speech; "exposition" for Auslegung; "discourse" only for the
+   general term of the book's title and task ("the discourses of worship").
+G. **References, short modern form:** Mishnah and Jerusalem Talmud by chapter and section with a colon
+   (`j. Megilla c. 1. §. 1` → `Jerusalem Talmud, Megillah 1:1`; `Mischna Megilla c. 4` → `Mishnah Megillah 4`;
+   `Tosefta Megilla c. 3` → `Tosefta Megillah 3`); a leaf of a printed book with its side and no "fol."
+   (`Jalkut Ps. f. 94 b` → `*Yalkut*, Psalms 94b`; `f. 22 b` → `22b`; a leaf with a column letter c or d also:
+   `18d`); "fol." only before a bare leaf number (`fol. 52`). `p.` and `col.` stay.
+H. Keep: the calls, the ` ¦ ` marks, `⟨ ⟩` and `[ ]`, the Hebrew and Greek with their glosses, the ⚠ marks, the
+   italics of spaced-out words, and Zunz's own first person and his judgements. Do not soften what he says.
