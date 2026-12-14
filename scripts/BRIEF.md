@@ -105,11 +105,19 @@ Translation rules (the owner wants close, literal, academic English):
 - **Hebrew and Greek words** stay in their own letters. After a Hebrew title or term add, where it helps, the
   transliterated title in italics or a gloss in square brackets: `נחלת יעקב [*Naḥalat Ya'akov*]`,
   `שמחים ["joyful"]`. Translate a Hebrew or Greek sentence that Zunz quotes, in square brackets after it.
+  **A Greek word or short phrase gets its transliteration** in italics, and a gloss where it helps (owner,
+  14-Dec-2026): `συναγωγή [*synagōgē*, "assembly"]`, `πατρίῳ φωνῇ [*patriō phōnē*, "in the ancestral speech"]`
+  (ē for η, ō for ω, y for υ, ch for χ, h for the rough breathing, no accents). A long Greek quotation (a sentence
+  or more) is only translated, not transliterated.
 - **Terms of Zunz** that are Hebrew words in German spelling take the usual English scholarly form, in italics
   when not naturalised: Parascha → *parashah* (pl. *parashot*), Haftara → *haftarah* (pl. *haftarot*), Sedarim →
   *sedarim*, Midrasch → midrash, Hagada → aggadah, Halacha → halakhah, Mischna → Mishnah, Boraitha → baraita,
-  Targum, Masora → Masorah, Thora → Torah, Karäer → Karaites, Gesetz (the Pentateuch) → the Law,
-  Hüttenfest → Feast of Tabernacles, Erlassjahr → year of release, Gesetzfreude → Rejoicing of the Law,
+  Targum, Masora → Masorah, Thora → Torah, Karäer → Karaites,
+  **Gesetz (the Pentateuch) → the Torah, never "the Law"** (owner, 14-Dec-2026): Gesetzrolle → Torah scroll,
+  Gesetzes-Vorträge / Vorlesung des Gesetzes → Torah readings / the reading of the Torah, das geschriebene / mündliche
+  Gesetz → the written / oral Torah, Gesetzfreude → Rejoicing of the Torah; "law" stays for a single law, for
+  "die Gesetze" and for νόμος in a Greek author,
+  Hüttenfest → Feast of Tabernacles, Erlassjahr → year of release,
   Tempelweihfest → festival of the Dedication of the Temple [Hanukkah], Wochenabschnitt → weekly section,
   Vortrag → discourse (the book's key word; "sermon" only where he means a sermon).
 - **Names:** biblical and rabbinic names in the standard English form (Moses, Ezra, Solomon, R. Judah, R. Meir,

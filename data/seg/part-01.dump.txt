@@ -8,7 +8,7 @@ H3: Jahrtausende sind seitdem vergangen, die Juden haben längst Selbstständigk
 H4: Der öffentliche Gottesdienst der Synagoge ward das Panier jüdischer Nationalität, die Aegide des jüdischen Glaubens.
 
 E1: From early times we find in the constitution of the Jewish people arrangements made to bring the divine near to man, sunk in the toils of life and in error, or bound by the intoxication of the senses and by coarse desire.
-E2: The keeping of Sabbath and festival, sacrifices and holy assemblies, common devotions and instructions in the Law were to give comfort to the sinner, a support to the weak, and teaching to all, and to preserve, in the midst of the nation as in the breast of the individual, a holy fire of faith and of love of the fatherland.
+E2: The keeping of Sabbath and festival, sacrifices and holy assemblies, common devotions and instructions in the Torah were to give comfort to the sinner, a support to the weak, and teaching to all, and to preserve, in the midst of the nation as in the breast of the individual, a holy fire of faith and of love of the fatherland.
 E3: Thousands of years have passed since then; the Jews have long since lost independence and fatherland; but in the downfall of all institutions the *synagogue* remained as the only bearer of their nationality; thither their faith fled, and from there they received teaching for their earthly walk, strength to endure in unheard-of sufferings, and hope for a future dawn of freedom.
 E4: The public worship of the synagogue became the banner of Jewish nationality, the aegis of the Jewish faith.
 
@@ -26,13 +26,13 @@ E4: In fact the expression *house of prayer*{a} has not survived, but has been d
 ======== u5  (1 H, 2 E)
 H1: בית תפלה προςευχή. [s. Gittin f. 39 b.]
 
-E1: בית תפלה [*bet tefillah*], προςευχή.
+E1: בית תפלה [*bet tefillah*], προςευχή [*proseuchē*, "prayer", "place of prayer"].
 E2: ⟨See Gittin 39b.⟩
 
 ======== u6  (1 H, 2 E)
 H1: בית הכנסת, συναγωγή. Dass man im gemeinen Leben die Synagoge „Volkshaus“ nannte, wird tadelnd berichtet, Sabb. f. 32 a.
 
-E1: בית הכנסת [*bet ha-keneset*], συναγωγή.
+E1: בית הכנסת [*bet ha-keneset*], συναγωγή [*synagōgē*, "assembly"].
 E2: That in common life the synagogue was called "house of the people" is reported with blame, Shabbat 32a.
 
 ======== u7  (3 H, 4 E)
@@ -42,7 +42,7 @@ H3: Vergl. Vitringa de Synag. p. 100 etc., 132, 133.
 
 E1: Avot ch. 3: בתי כנסיות של עמי הארץ, "the houses of assembly of the unlearned rabble" ⟨בתי כנסיות של נכרים, "houses of assembly of the non-Jews".
 E2: Bava Metzia 24a⟩.
-E3: Later כנסת ישראל [*keneset Yisra'el*] came to mean as much as ἐκκλησία ⟨Rosh Hashanah 17a. Targum Ezek 16:4, 14⟩.
+E3: Later כנסת ישראל [*keneset Yisra'el*] came to mean as much as ἐκκλησία [*ekklēsia*, "assembly", "church"] ⟨Rosh Hashanah 17a. Targum Ezek 16:4, 14⟩.
 E4: Cf. Vitringa, *De synagoga*, pp. 100 etc., 132, 133.
 
 ======== u8  (2 H, 1 E)
@@ -72,9 +72,9 @@ E1: Isa 1:12–15.
 H1: Als im Verlaufe der Zeiten, nachdem das Prophetentum mit der alten Unabhängigkeit verschwunden, dafür aber ein eifriges Studium des überlieferten Gesetzes und eine grenzenlose Ergebenheit für den Glauben der Väter entstanden war, an den einzelnen Orten Synagogen, und in diesen ein regelmässiger Gottesdienst eingerichtet wurde, musste wohl nächst dem Gebet, die öffentliche Belehrung im Glauben und im Gesetz als vorzügliches Element desselben hervortreten.
 H2: Diese gottesdienstlichen Belehrungen stellen sich zunächst als Vorlesungen aus der heiligen Schrift, und zwar insonderheit aus dem Pentateuch dar. Im fünften Buche Mose, welches selber ein zusammenhängender Vortrag des Gesetzgebers ist, wird es der Behörde zur Pflicht gemacht, am Hüttenfeste des Erlassjahrs, der versammelten Gemeinde, in der auch Weiber und Kinder anwesend sein müssen, das Gesetz vorzulesen⟦p020:a⟧.
 
-E1: When in the course of time, after prophecy had vanished with the old independence, but in its place a zealous study of the transmitted Law and a boundless devotion to the faith of the fathers had arisen, synagogues were set up in the several places, and in them a regular worship, then public instruction in the faith and in the Law must, next to prayer, have come forward as a chief element of it.
+E1: When in the course of time, after prophecy had vanished with the old independence, but in its place a zealous study of the transmitted Torah and a boundless devotion to the faith of the fathers had arisen, synagogues were set up in the several places, and in them a regular worship, then public instruction in the faith and in the Torah must, next to prayer, have come forward as a chief element of it.
 E2: These instructions of the divine service present themselves first as readings from Holy Scripture, and in particular from the Pentateuch.
-E3: In the fifth book of Moses, which is itself one connected discourse of the lawgiver, it is made the duty of the authorities to read the Law, at the Feast of Tabernacles of the year of release, to the assembled congregation, in which women and children too must be present.{a}
+E3: In the fifth book of Moses, which is itself one connected discourse of the lawgiver, it is made the duty of the authorities to read the Torah, at the Feast of Tabernacles of the year of release, to the assembled congregation, in which women and children too must be present.{a}
 
 ======== u13  (1 H, 1 E)
 H1: Deut. 31, 10—13.
@@ -111,7 +111,7 @@ E1: See below, pp. 5 and 6.
 ======== u18  (1 H, 1 E)
 H1: Apostelgeschichte 15, 21. Josephus gegen Apion 2, 17 Ende: οὐκ εἰσάπαξ ἀκροασαμένους ὀυδὲ δὶς ἢ πολλάκις ἀλλ’ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους, ἐπὶ τὴν ἀκρόασιν τοῦ νόμου ἐκέλευσε συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν.
 
-E1: Acts 15:21. Josephus, *Against Apion* 2:17, end: οὐκ εἰσάπαξ ἀκροασαμένους ὀυδὲ δὶς ἢ πολλάκις ἀλλ’ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους, ἐπὶ τὴν ἀκρόασιν τοῦ νόμου ἐκέλευσε συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν ⚠1 ["not to hear it once, or twice, or many times, but every week to leave their other work and to gather for the hearing of the Law, and to learn it exactly: this he commanded"].
+E1: Acts 15:21. Josephus, *Against Apion* 2:17, end: οὐκ εἰσάπαξ ἀκροασαμένους ὀυδὲ δὶς ἢ πολλάκις ἀλλ’ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους, ἐπὶ τὴν ἀκρόασιν τοῦ νόμου ἐκέλευσε συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν ⚠1 ["not to hear it once, or twice, or many times, but every week to leave their other work and to gather for the hearing of the law [νόμος, *nomos*: the Torah], and to learn it exactly: this he commanded"].
 
 ======== u19  (3 H, 3 E)
 H1: Nach welcher Ordnung diese Vorlesungen in den ältesten Zeiten stattfanden, ist nicht bekannt.
@@ -192,11 +192,11 @@ H4: — mit dieser Ordnung im Zusammenhange.
 H5: Das Fest der Gesetzfreude ist selbst bei den Karäern üblich, obwohl diese Secte alte jüdische Fasttage auf andere Tage verlegt hat.
 H6: In der ersten Hälfte des 8. Jahrhunderts erscheint der heutige Cyklus der Parascha’s als längst bestehende Einrichtung⟦p021:g⟧.
 
-E1: The closing day just mentioned{2} received, in accordance with this arrangement, the name: Rejoicing of the Law, or festival of the Torah [Simḥat Torah].
+E1: The closing day just mentioned{2} received, in accordance with this arrangement, the name: Rejoicing of the Torah, or Torah festival [Simḥat Torah].
 E2: Perhaps the very ancient custom of the readings in the year of release, or Solomon's dedication of the Temple,{e}{3} or also the "rejoicing of the water-drawing"
 E3: — a celebration that in the time of the Temple fell on the last day of the Feast of Tabernacles{f}{4}
 E4: — is connected with this order.
-E5: The festival of the Rejoicing of the Law is usual even among the Karaites, although this sect has moved old Jewish fast days to other days.
+E5: The festival of the Rejoicing of the Torah is usual even among the Karaites, although this sect has moved old Jewish fast days to other days.
 E6: In the first half of the 8th century the present cycle of the *parashot* appears as an institution long established.{g}
 
 ======== u31  (1 H, 1 E)
@@ -264,9 +264,9 @@ H1: Die Vorlesung des Gesetzes geschah durch die Mitglieder der Gemeinde; es wur
 H2: — 7 am Sabbath, 3 bis 8⟦1⟧ an den übrigen Lesetagen
 H3: — aus den erwachsenen Anwesenden angerufen [⟦p022:cc⟧], um hintereinander die einzelnen Abschnitte der Parascha in gehöriger Weise vorzutragen⟦p022:d⟧, und zwar niemals auswendig, sondern aus einer correcten Gesetzrolle.
 
-E1: The reading of the Law was done by the members of the congregation: an official of the synagogue called up a certain number
+E1: The reading of the Torah was done by the members of the congregation: an official of the synagogue called up a certain number
 E2: — 7 on the Sabbath, 3 to 8{1} on the other reading days
-E3: — from the adults present ⟨{cc}⟩, to recite one after another the single sections of the *parashah* in the proper manner,{d} and never by heart, but from a correct scroll of the Law.
+E3: — from the adults present ⟨{cc}⟩, to recite one after another the single sections of the *parashah* in the proper manner,{d} and never by heart, but from a correct Torah scroll.
 
 ======== u43  (1 H, 1 E)
 H1: [6.]
@@ -288,7 +288,7 @@ H1: Ein Beamter war den Lesenden behülflich⟦p022:e⟧⟦2⟧, jedoch enthielt
 H2: Das periodische Vorlesen des Gesetzes, der thätige Antheil des Publicums und die Erfordernisse der Correctheit dienten lediglich den höheren Zwecken, die Nationalität zu bewahren und die Vorschriften des Glaubens und der Sittlichkeit ungetrübt zu überliefern.
 
 E1: An official helped the readers;{e}{2} yet even in the ninth and at the beginning of the tenth century people refrained from calling to the Torah those who could not read.{f}
-E2: The periodic reading of the Law, the active share of the public and the requirements of correctness served only the higher purposes of preserving the nationality and of handing down unclouded the precepts of faith and of morality.
+E2: The periodic reading of the Torah, the active share of the public and the requirements of correctness served only the higher purposes of preserving the nationality and of handing down unclouded the precepts of faith and of morality.
 
 ======== u47  (1 H, 1 E)
 H1: s. Raschi zu Taanith f. 27 b חנינא קרא [(Schullehrer oder Vorleser?) vgl. jedoch Tos. Baba bathra 15 a, Raschi Sabb. 12 b unten, Tos. Menach. 30 a oben s. Tr. Soferim].
@@ -310,9 +310,9 @@ H1: Aber nicht blos aus dem Gesetze, auch aus den Propheten wurden an Sabbath- u
 H2: Man hat diesem Gebrauch eine geschichtliche Veranlassung geliehen, und diese in den bekannten Verfolgungen des Syrischen Königs Antiochus Epiphanes gesucht.
 H3: Einer älteren Meinung zufolge⟦p023:b⟧, hätten die Syrer die Gesetzes-Vorträge untersagt [⟦p023:bb⟧] und die Gesetzrollen wegnehmen lassen, so dass man mit passenden Abschnitten aus den prophetischen Büchern den Pentateuch ersetzen musste.
 
-E1: But not only from the Law, also from the Prophets were sections read out on Sabbath days and festivals, which, because with them the discourses of each occasion were closed and the assembly was dismissed, were called closing discourses or *haftarot* ⟨{a}⟩.
+E1: But not only from the Torah, also from the Prophets were sections read out on Sabbath days and festivals, which, because with them the discourses of each occasion were closed and the assembly was dismissed, were called closing discourses or *haftarot* ⟨{a}⟩.
 E2: A historical occasion has been lent to this custom, and it has been sought in the well-known persecutions of the Syrian king Antiochus Epiphanes.
-E3: According to an older opinion,{b} the Syrians had forbidden the discourses of the Law ⟨{bb}⟩ and had the scrolls of the Law taken away, so that one had to replace the Pentateuch with fitting sections from the prophetic books.
+E3: According to an older opinion,{b} the Syrians had forbidden the Torah readings ⟨{bb}⟩ and had the Torah scrolls taken away, so that one had to replace the Pentateuch with fitting sections from the prophetic books.
 
 ======== u51  (1 H, 1 E)
 H1: [הפטרה von פטר, das in diesem Sinne „entlassen“ zuerst in der Chronik (2, 23, 8) angetroffen wird.]
@@ -348,7 +348,7 @@ H1: Vielleicht aber gab es keinen historischen Ursprung für eine Einrichtung, d
 H2: Vor der Zerstörung des Tempels waren dergleichen prophetische Lectionen längst üblich⟦p023:d⟧.
 H3: Eine Angabe verschiedener Haftara’s findet sich in den Werken des dritten Jahrhunderts: damals aber war eine allgemeine Feststellung in diesem Punkte noch nicht geschehen⟦p024:a⟧ und unsere heutige Ordnung ist erst das Werk späterer Jahrhunderte⟦p024:b⟧.
 
-E1: But perhaps there was no historical origin for an institution that, given the analogy of the discourses of the Law and the high standing of the prophetic books, probably found its grounding gradually in the course of time.
+E1: But perhaps there was no historical origin for an institution that, given the analogy of the Torah readings and the high standing of the prophetic books, probably found its grounding gradually in the course of time.
 E2: Before the destruction of the Temple such prophetic lessons had long been usual.{d}
 E3: A statement of various *haftarot* is found in the works of the third century: but at that time a general fixing on this point had not yet taken place,{a} and our present order is only the work of later centuries.{b}
 
@@ -411,7 +411,7 @@ H3: Vergl. R. Asaria de’ Rossi in Meor enajim c. 9 f. 52, c. 57 f. 175, und de
 
 E1: Jerusalem Talmud, Mo'ed Katan 3:3, fol. 6a and ibid. b, top.
 E2: Mishnah Ketubot ⟨read: Kethuboth⟩ ch. 4 § 8 etc. Tosefta Shabbat ch. 8.
-E3: Berakhot 8a. Philo, *De Decalogo* p. 766 (πατρίῳ γλώττῃ πάσχα ["in the ancestral tongue *pascha*"], that is, פסחא [*pasḥa*] ⟨but πατρίῳ φωνῇ ["in the ancestral speech"], 2 Macc 12:37, 15:29, is Hebrew⟩).
+E3: Berakhot 8a. Philo, *De Decalogo* p. 766 (πατρίῳ γλώττῃ πάσχα [*patriō glōttē pascha*, "in the ancestral tongue, *pascha*"], that is, פסחא [*pasḥa*] ⟨but πατρίῳ φωνῇ [*patriō phōnē*, "in the ancestral speech"], 2 Macc 12:37, 15:29, is Hebrew⟩).
 E4: Cf. R. Azariah de' Rossi in *Me'or Einayim* ch. 9, fol. 52, ch. 57, fol. 175, and de Rossi, *Della lingua propria degli ebrei* etc., Parma 1772, especially p. 10 etc. and from p. 102 on.
 
 ======== u67  (1 H, 1 E)
@@ -481,7 +481,7 @@ E3: *Sifrei*, האזינו [Ha'azinu] col. 233, bottom, עקב [Ekev] col. 145, 
 H1: הדיוטות (wie namentlich die aramäisch redenden Samaritaner heissen, Sanhedrin 21 b), ἰδιῶται (I. Cor. 14, 16, 23, 24). לשון הדיוט, als Volkssprache, bezeichnet die aramäische (j. Jebamoth 15, 3. j. Kethub. 4, 8. Baba mezia f. 104 a.), dem Hebräischen entgegengesetzt (j. Sanhedrin 7, 12.).
 H2: Von palästinischen Autoren werden aramäische Sprichwörter als משל הדיוט angeführt, s. Sifri ואתחנן Col. 123. Bereschith [l. Vaichi] rabba f. 107 d. Tanchuma f. 17 a, 22 b. Midrasch Tillim 48 f. 23 d, 51 f. 24 b, und sonst.
 
-E1: הדיוטות [*hedyotot*, "commoners"] (as in particular the Aramaic-speaking Samaritans are called, Sanhedrin 21b), ἰδιῶται [*idiōtai*] (1 Cor 14:16, 23, 24). לשון הדיוט ["the language of the commoner"], as the language of the people, denotes Aramaic (Jerusalem Talmud, Yevamot 15:3; Jerusalem Talmud, Ketubot 4:8; Bava Metzia 104a), as opposed to Hebrew (Jerusalem Talmud, Sanhedrin 7:12).
+E1: הדיוטות [*hedyotot*, "commoners"] (as in particular the Aramaic-speaking Samaritans are called, Sanhedrin 21b), ἰδιῶται [*idiōtai*, "unlearned persons"] (1 Cor 14:16, 23, 24). לשון הדיוט ["the language of the commoner"], as the language of the people, denotes Aramaic (Jerusalem Talmud, Yevamot 15:3; Jerusalem Talmud, Ketubot 4:8; Bava Metzia 104a), as opposed to Hebrew (Jerusalem Talmud, Sanhedrin 7:12).
 E2: By Palestinian authors Aramaic proverbs are cited as משל הדיוט ["a proverb of the commoner"], see *Sifrei*, ואתחנן [Va-etḥanan] col. 123; Bereshit ⟨read: Va-yeḥi⟩ Rabbah fol. 107d; *Tanḥuma* fol. 17a, 22b; *Midrash Tehillim* 48, fol. 23d, 51, fol. 24b, and elsewhere.
 
 ======== u77  (2 H, 2 E)
@@ -556,7 +556,7 @@ E1: ⟨Cf. the decree of A.D. 853.⟩
 H1: R. *Jehuda ben Karisch*⟦p027:b⟧ (circa A. 910.) warf der Gemeinde zu Fez es als Vernachlässigung vor, dass sie den Gebrauch der Vorlesung des pentateuchischen Targums⟦1⟧ in den Synagogen eingestellt hatte, während es doch von ihren Brüdern⟦2⟧ in Irak, Aegypten, Africa und Andalusien verehrt und studirt werde⟦3⟧[⟦p027:bb⟧].
 H2: Nach der Meldung des R. *Nathan Cohen ben Isaak* (A. 950.)⟦p027:c⟧ trug der Vorsteher der Suranischen Academie das Targum vor, wenn der neu ernannte Exilfürst aus dem Gesetze vorlas; die Uebersetzung des Schluss-Abschnitts (Maftir) geschah durch einen andern angesehenen Mann.
 
-E1: R. *Judah ben Kuraysh*{b} (circa A.D. 910) reproached the congregation at Fez with neglect, that they had stopped the custom of the reading of the Targum of the Pentateuch{1} in the synagogues, while it was yet honoured and studied by their brethren{2} in Iraq, Egypt, Africa and Andalusia.{3}⟨{bb}⟩ According to the report of R. *Nathan ha-Kohen ben Isaac* (A.D. 950){c} the head of the academy of Sura recited the Targum when the newly appointed Exilarch read from the Law; the translation of the closing section (*maftir*) was done by another man of standing.
+E1: R. *Judah ben Kuraysh*{b} (circa A.D. 910) reproached the congregation at Fez with neglect, that they had stopped the custom of the reading of the Targum of the Pentateuch{1} in the synagogues, while it was yet honoured and studied by their brethren{2} in Iraq, Egypt, Africa and Andalusia.{3}⟨{bb}⟩ According to the report of R. *Nathan ha-Kohen ben Isaac* (A.D. 950){c} the head of the academy of Sura recited the Targum when the newly appointed Exilarch read from the Torah; the translation of the closing section (*maftir*) was done by another man of standing.
 
 ======== u89  (2 H, 1 E)
 H1: s. Schnurrer in Eichhorns allg.
@@ -592,7 +592,7 @@ E1: In the *Yuḥasin*, ed. Cracow, fol. 120b, 123a.
 ======== u95  (1 H, 1 E)
 H1: R. *Hai Gaon*, der letzte der Geonim, erklärte die Vorträge des Targum zu Gesetz und Propheten für Pflicht⟦p027:d⟧: ein Beweis dass sie bereits an mehreren Orten bei Seite gesetzt wurden.
 
-E1: R. *Hai Gaon*, the last of the Geonim, declared the discourses of the Targum on the Law and the Prophets a duty:{d} a proof that they were already set aside in several places.
+E1: R. *Hai Gaon*, the last of the Geonim, declared the discourses of the Targum on the Torah and the Prophets a duty:{d} a proof that they were already set aside in several places.
 
 ======== u96  (1 H, 1 E)
 H1: R. Zidkiahu a. a. O.
@@ -660,7 +660,7 @@ E2: More than any other work of antiquity a holy law book, the misunderstanding 
 ======== u105  (1 H, 1 E)
 H1: Nicht blos, dass bei dem Verluste der Selbstständigkeit vieles unausführbar wurde, sondern es ist ohne Zweifel manches niemals dem Buchstaben nach zur Ausführung gekommen; z. B. dass der König stets die Gesetzrolle bei sich haben müsse, dass eine abtrünnige Stadt gänzlich zerstört, ein ungehorsamer Sohn gesteinigt werde⟦p029:a⟧; dahin gehören auch die Flucht vor dem Bluträcher, die körperliche Bestrafung der beigebrachten Verletzungen, die Aufforderung an die Zaghaften, aus der Schlachtlinie umzukehren⟦p029:b⟧, das Verbot auf die Einwanderungen in Aegypten, die Leviratsehen, die aussätzigen Häuser⟦p029:c⟧, das Erlassjahr.
 
-E1: Not only did much become impracticable with the loss of independence, but without doubt much was never carried out according to the letter; for example, that the king must always have the scroll of the Law with him, that an apostate city be wholly destroyed, a disobedient son be stoned;{a} to this belong also the flight from the avenger of blood, the bodily punishment of injuries inflicted, the call to the fainthearted to turn back from the line of battle,{b} the prohibition of immigration into Egypt, the levirate marriages, the leprous houses,{c} the year of release.
+E1: Not only did much become impracticable with the loss of independence, but without doubt much was never carried out according to the letter; for example, that the king must always have the Torah scroll with him, that an apostate city be wholly destroyed, a disobedient son be stoned;{a} to this belong also the flight from the avenger of blood, the bodily punishment of injuries inflicted, the call to the fainthearted to turn back from the line of battle,{b} the prohibition of immigration into Egypt, the levirate marriages, the leprous houses,{c} the year of release.
 
 ======== u106  (1 H, 1 E)
 H1: Tosefta Sanhedrin c. 14: עיר הנדחת לא היה ולא עתיד להיות (Vgl. Sanhedr. f. 71 a); ib. c. 11.
@@ -682,8 +682,8 @@ H1: Dahingegen vermisste man in dem geschriebenen Gesetze manchen religiösen Ge
 H2: In dem wirklichen Zustande des jüdischen Volkes finden wir mehreres, das theils eben so alt sein mochte als das Gesetz⟦p029:d⟧ theils in eben dem Ansehen stand⟦p029:e⟧.
 H3: Endlich mussten die Widersprüche, Dunkelheiten und Lücken dieser Bücher die Erläuterung fast noch früher herausfordern als die Uebertragung.
 
-E1: On the other hand, people missed in the written Law many a religious usage, many a legal relation, many a teaching, as indeed, of the details of the life of the people, of the sum of the laws and of the religious truths, only the smallest part could be laid down in the Mosaic⟨{1}⟩ books ⟨{cc}⟩.
-E2: In the actual condition of the Jewish people we find several things which in part may have been just as old as the Law,{d} in part stood in just the same authority.{e}
+E1: On the other hand, people missed in the written Torah many a religious usage, many a legal relation, many a teaching, as indeed, of the details of the life of the people, of the sum of the laws and of the religious truths, only the smallest part could be laid down in the Mosaic⟨{1}⟩ books ⟨{cc}⟩.
+E2: In the actual condition of the Jewish people we find several things which in part may have been just as old as the Torah,{d} in part stood in just the same authority.{e}
 E3: Finally the contradictions, obscurities and gaps of these books must have called for explanation almost even earlier than for translation.
 
 ======== u110  (1 H, 1 E)
@@ -714,7 +714,7 @@ H1: In anderer Beziehung war ein gleiches mit den *Propheten* der Fall.
 H2: Ihre Aussprüche galten als Vorschriften des rechten Lebenswandels⟦p029:f⟧, in ihrer Rede spiegelte sich der geistige Inhalt des Nationalgesetzes, ihr donnerndes Wort weckte die schlafenden Gewissen der Gesammtheit und der Einzelnen: das ganze Wohl und Wehe der Nation lag in dem inhaltsschweren Nachlasse jener Gottgesandten und wenn das Gesetz den Leitstern für die Gegenwart gab, so erleuchteten die Blitze der Propheten eine finstere Zukunft.
 
 E1: In another respect the same was the case with the *Prophets*.
-E2: Their sayings counted as precepts of the right conduct of life,{f} in their speech the spiritual content of the national law was mirrored, their thundering word woke the sleeping consciences of the whole and of the individuals: the whole weal and woe of the nation lay in the weighty legacy of those messengers of God, and if the Law gave the guiding star for the present, the lightnings of the Prophets lit up a dark future.
+E2: Their sayings counted as precepts of the right conduct of life,{f} in their speech the spiritual content of the national law was mirrored, their thundering word woke the sleeping consciences of the whole and of the individuals: the whole weal and woe of the nation lay in the weighty legacy of those messengers of God, and if the Torah gave the guiding star for the present, the lightnings of the Prophets lit up a dark future.
 
 ======== u115  (4 H, 3 E)
 H1: Als תורה. s. II.

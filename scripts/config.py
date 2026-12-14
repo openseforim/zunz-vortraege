@@ -33,8 +33,8 @@ def _pages(a, b):
 # number: (title, subtitle, page files). 'p030-1' = the page up to its 1st heading; 'p030+1' = from that heading.
 PARTS = {
     1: ("Chapter 1: Introduction",
-        "The synagogue as the bearer of Jewish nationality; the readings from the Law and the Prophets, their "
-        "translation and their exposition; the written and the oral Law; the task of the book",
+        "The synagogue as the bearer of Jewish nationality; the readings from the Torah and the Prophets, their "
+        "translation and their exposition; the written and the oral Torah; the task of the book",
         _pages(18, 29) + ["p030-1"]),
 }
 
