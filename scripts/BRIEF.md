@@ -1,0 +1,154 @@
+# Brief: one unit of Zunz, *Die gottesdienstlichen Vorträge der Juden* (German page files and English)
+
+Book: Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden, historisch entwickelt*, 2nd edition (Frankfurt am
+Main 1892; first edition Berlin 1832). The first history of the midrash and of the synagogue sermon. German in
+Antiqua type, with Hebrew, Aramaic and Greek words inside the lines, and many footnotes at the foot of each page.
+The repository is `C:\Users\ezrab\Ezra Brandt\Claude\judaica\zunz-vortraege` (below: REPO).
+
+The 2nd edition was printed from Zunz's own copy. What the preface (by M. Steinschneider) says: the changes and
+additions of the author are marked by **square brackets**. So the square brackets of the print are part of the text
+and must be kept exactly, in the text and in the footnotes. The page has three kinds of notes at its foot:
+
+- lettered footnotes `a)`, `b)`, `c)` ... (Zunz's notes of 1832; the letters begin again on each page);
+- added footnotes with a double letter, in brackets: `[cc) ... ]`, `[bb) ... ]` (the call in the text is also in
+  brackets: `[cc)]`);
+- numbered notes with small raised numbers, all in one bracket at the head of the notes: `[¹) neunten Tage.
+  ²) letzte Festtag.]`. Each gives another wording for the words at its call (`f.` = für, `l.` = lies).
+
+You get a range of scan images (page files are named by the image number: printed page = image − 17). You make
+two things: the German text of each page in a reading form, and a close English translation of the paragraphs
+that begin on your pages. Other agents work on other pages at the same time: write only the files named here.
+
+Use `py -3.13 -I` for Python (never `python`), with `sys.stdout.reconfigure(encoding="utf-8")` at the top of every
+script; write a script to a file in `REPO\data\work\uNN\` and run the file. Do not run git, do not use the
+network, do not start subagents, do not run `scripts\build_site.py` without `--check`.
+
+## Inputs
+
+- `D:\Claude\judaica\openseforim-scans\kaggle\hebpass\vortraege\lines\pNNNN.txt` (four digits): the OCR lines of the
+  page with numbers. The German is good. **Most Hebrew and Greek words are lost or broken** (`w`, `DN`, a gap),
+  brackets are often read as `(`, `|`, `J` or lost, and the raised numbers and call letters are sometimes wrong.
+- `D:\Claude\judaica\openseforim-scans\kaggle\hebpass\vortraege\crops\pNNNN_0.jpg`, `_1.jpg`, `_2.jpg`: the top,
+  middle and foot of the page scan (they overlap). Read all three of EVERY page with the Read tool, at most 6
+  images in one message. The scan is the authority. If a word is too small, cut it larger yourself: the full page
+  is image NNNN of `D:\Claude\judaica\openseforim-scans\scans\zunz-gottesdienstliche-vortraege\bub_gb_INgLAAAAYAAJ_jp2.zip`
+  (JPEG 2000, about 2500 px wide; open with PIL, crop, save as PNG into your unit folder).
+- Models: `REPO\data\de\p020.txt` and `p021.txt` (finished pages), and `REPO\data\work\u01\` (the English of
+  pp. 1–5: `en.txt`, `fn.en.txt`, `notes.json`). Read them before you start.
+
+## Output 1: the German page files `REPO\data\de\pNNN.txt` (three digits, UTF-8), one per page
+
+```
+@ 4
+Talmud die Rede ist⟦a⟧. ¦ Aus eben diesem Talmud⟦b⟧ erhellt ... in [53⟦cc⟧ oder] 54 Parascha’s ...
+
+# A heading, if the page has one
+
+The next paragraph, on one line.
+---
+1) [neunten Tage.]
+a) j. Sabbath c. 16. §. 1; Tr. Soferim 16, 10 [s. aber Midr. B. 22 f. 17 a].
+cc) [Wenn nämlich וילך und נצבים ... ].
+```
+
+- Line 1: `@ ` and the printed page number.
+- **One paragraph = one line. A blank line between paragraphs.** Join the printed lines; resolve the hyphen at a
+  line end (`Vor-` + `trag` = `Vortrag`), but keep a hyphen that belongs to the word (`Sabbat-Vorlesungen`). A word
+  divided between two pages goes whole on the earlier page.
+- **A paragraph that runs on from the page before:** its text starts right after the `@` line with NO blank
+  line. A page that starts with a new paragraph has one blank line after the `@` line. Do not end the body with a
+  blank line when the last paragraph runs on to the next page.
+- **Long paragraphs:** divide a paragraph of more than about 150 words into rows: put ` ¦ ` at the end of a
+  sentence, about every 80 to 150 words, where the thought turns. Never inside a sentence or a bracket. The
+  English block of the paragraph gets the same count of ` ¦ ` at the same sentence ends.
+- **Headings:** `# ` and the text (a chapter number and a chapter title are two headings).
+- **Spaced-out type and italics** of the print: `*word*`. Not the call letters (they are italic in the print).
+- **Calls:** write a call as `⟦a⟧`, `⟦cc⟧`, `⟦1⟧` right after the word it stands on, with no space before it and
+  without the `)` of the print. Punctuation follows the call as printed (`vorzulesen⟦a⟧.`). A call that the print
+  has in brackets keeps them: `angerufen [⟦cc⟧]`, `[53⟦cc⟧ oder]`.
+- **Notes:** after the body a line `---`, then every note on ONE line, in the order of the print:
+  `1) [text]` for each numbered note (give each its own line and its own brackets, as in the model), `a) text`,
+  `cc) [text]`. Join the printed lines of a note as you do for a paragraph. A note that runs on to the next page:
+  put its whole text on the page where it starts and say so in your report. Every call must have its note on the
+  same page file, and every note its call.
+- **Square brackets** exactly as printed (see above). Read each one on the crop: the OCR loses them.
+- **Hebrew and Aramaic** in Hebrew letters, as printed, at their place in the sentence, in reading order (inside a
+  German line the first word of a Hebrew phrase is the rightmost one in the print; a Hebrew phrase that runs over
+  a line end goes on in the next printed line from its right end). Abbreviation marks as `׳` and `״`. Transcribe
+  letter by letter; never complete or correct a word from memory. **Greek** in Greek letters as printed.
+- Do not copy: the page number line, sheet signatures at the foot (`1`, `1*`), "Digitized by Google".
+- Spelling and punctuation as printed (`Theil`, `Gesammte`, `giebt`, `citirt`). Do not modernise, do not correct
+  Zunz. A clear misprint stays, with a ⚠ note in the English. The typographic apostrophe is `’`; quotation marks
+  `„ … “` as printed; a long dash is `—`.
+
+## Output 2: the English, in `REPO\data\work\uNN\`
+
+You translate every paragraph that BEGINS on your pages (and its notes), and you finish the paragraph that is
+open at the end of your last page only if the task says so. The lines at the top of your first page that end a
+paragraph of the page before are not yours to translate (but they are in your German page file).
+
+- `en.txt`: one block for each German unit (a heading or a paragraph) in order, a blank line between blocks.
+  A paragraph that runs over a page break is ONE unit.
+- `fn.en.txt`: one block for each note, in the order of the German page files. Each block begins with the printed
+  page and the note's mark: `6a) ...`, `6bb) ...`, and for a numbered note `6.1) ...`.
+- `notes.json`: `{"1": {"de": "the German or Hebrew words", "note": "what is uncertain"}, ...}` for the ⚠ marks
+  (numbered from 1 through your unit, in `en.txt` and `fn.en.txt` together); `{}` if none.
+
+Translation rules (the owner wants close, literal, academic English):
+
+- Stay close to the German: keep the order of the clauses where English allows; do not smooth, shorten or add.
+  Zunz's long sentences stay long. Plain words. No hedging, no "draft", no translator's comments in the text.
+- **Calls** in the English: `{a}`, `{cc}`, `{1}` after the word, the same calls in the same order as in the German
+  unit. Put the call after the punctuation where English style wants it (`the Law.{a}`).
+- **Brackets:** square brackets `[ ]` in the English are ONLY the translator's (a gloss, a transliteration, a
+  Bible reference, a word that English needs). Write the square brackets of the print as `⟨ ⟩`.
+- **Hebrew and Greek words** stay in their own letters. After a Hebrew title or term add, where it helps, the
+  transliterated title in italics or a gloss in square brackets: `נחלת יעקב [*Naḥalat Ya'akov*]`,
+  `שמחים ["joyful"]`. Translate a Hebrew or Greek sentence that Zunz quotes, in square brackets after it.
+- **Terms of Zunz** that are Hebrew words in German spelling take the usual English scholarly form, in italics
+  when not naturalised: Parascha → *parashah* (pl. *parashot*), Haftara → *haftarah* (pl. *haftarot*), Sedarim →
+  *sedarim*, Midrasch → midrash, Hagada → aggadah, Halacha → halakhah, Mischna → Mishnah, Boraitha → baraita,
+  Targum, Masora → Masorah, Thora → Torah, Karäer → Karaites, Gesetz (the Pentateuch) → the Law,
+  Hüttenfest → Feast of Tabernacles, Erlassjahr → year of release, Gesetzfreude → Rejoicing of the Law,
+  Tempelweihfest → festival of the Dedication of the Temple [Hanukkah], Wochenabschnitt → weekly section,
+  Vortrag → discourse (the book's key word; "sermon" only where he means a sermon).
+- **Names:** biblical and rabbinic names in the standard English form (Moses, Ezra, Solomon, R. Judah, R. Meir,
+  Rashi, Maimonides); other Hebrew names in the site's transliteration (ḥ for ח, kh for soft כ, sh, tz for צ in
+  tractates and common words, ẓ in names of people and other titles); Greek and Latin names in the usual English
+  form (Antiochus Epiphanes, Josephus, Philo); modern scholars as printed (Vitringa, Voisin).
+- **References:** keep Zunz's reference with his numbers, in English form: `f.` → `fol.`, `S.` → `p.`, `c.` → `ch.`,
+  `vgl.` / `vergl.` → `cf.`, `s.` → `see`, `ib.` → `ibid.`, `l.` → `read`, `l. l.` → `loc. cit.`, `Anf.` → beginning,
+  `Ende` → end, `oben` / `unten` → top / bottom (of a leaf) or above / below (in the book), `j.` → `Jerusalem
+  Talmud,`, `Tr.` → tractate, `Tos.` → Tosafot, `Targ.` → Targum, `Midr.` → Midrash, `Jalkut` → *Yalkut*.
+  A leaf of the Babylonian Talmud has NO `fol.` (`Megilla f. 29 b` → `Megillah 29b`: only this form becomes a
+  link to Sefaria); `fol.` is for printed books and the Jerusalem Talmud (`*Yalkut*, Psalms fol. 94b`).
+  Tractates as Sefaria spells them: `Megilla f. 29 b` → `Megillah 29b`, `Sabb.` → Shabbat, `Baba kama` → Bava
+  Kamma, `Bab. mez.` → Bava Metzia, `Baba bathra` → Bava Batra, `Rosch hasch.` → Rosh Hashanah, `Aboth` → Avot,
+  `Succa` → Sukkah, `Taanith` → Ta'anit, `Aboda sara` → Avodah Zarah, `Menach.` → Menaḥot, `Kidduschin` →
+  Kiddushin, `Sanhedr.` → Sanhedrin, `Berachoth` → Berakhot. Bible: `Jes. 1, 12—15` → `Isa 1:12–15`, `Deut. 31,
+  10—13` → `Deut 31:10–13`, `II. Chron. 7, 10` → `2 Chr 7:10`, `Ezech.` → Ezek, `Apostelgeschichte` → Acts,
+  `Lucas` → Luke, `1. Maccab.` → 1 Macc. Titles of books in italics (`*Yam shel Shelomo*`, `*Pugio fidei*`).
+  Do not correct his references; if one looks wrong, keep it and add a ⚠ note. A Bible verse that he quotes with
+  no reference gets the reference in square brackets. You may look a reference up in
+  `C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\sefaria\` (strip vowels and HTML before you search), but you
+  need not.
+- **Peoples, lands and eras:** a medieval name gets its plain modern name (Ishmaelites → Arabs or Muslims; medieval
+  Edom → the Christians; the era of contracts → the Seleucid era; לשון הקודש → Hebrew). A date in a Jewish era
+  gets the common-era year in square brackets (`4866 [1105/6]`). "Palästina" → Palestine (his word).
+- **The numbered notes** are short wordings: translate them as they stand (`⟨ninth day.⟩`); `f. X: Y` → `⟨for "X":
+  "Y".⟩` with the English words that your translation of the text has for X.
+- **Uncertain:** where you are not sure of a reading or a rendering, put `⚠N` after the word and explain in
+  `notes.json`. Use it sparingly and concretely (an unreadable letter, an abbreviation you cannot resolve).
+
+## Checks before you finish
+
+- Run `py -3.13 -I scripts\build_site.py --check-unit NN` from REPO and fix what it reports until it prints
+  `check passed`: units and blocks, the calls of each unit in the German and in the English, the marks ` ¦ `,
+  every call with its note, the note marks of `fn.en.txt`, every ⚠ with its note.
+- Read your English once against the German, sentence by sentence, for a dropped clause or a wrong number.
+- Count the printed lines of each page on the crops against your file: no line lost or doubled.
+
+## Report (short)
+
+The pages done; the number of units and notes; the count of Hebrew and Greek words you set; each place where you
+changed the OCR's German; misprints kept; brackets you were not sure of; words you could not read for sure.

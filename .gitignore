@@ -1,0 +1,9 @@
+# work files of the agents (crops, scripts)
+data/work/u*/*.png
+data/work/u*/*.py
+data/work/patch_*.py
+logs/
+__pycache__/
+blog/
+data/work/*.py
+data/work/align_todo.txt

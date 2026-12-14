@@ -1,0 +1,24 @@
+/* Zunz, Vorträge: the source column is German (left to right, Latin type) with Hebrew and Greek words inside.
+   The rules name '.row p.he.src' (not '.row > p.he.src'): in the Sentences view os.js puts the paragraphs of a
+   row inside div.os-pair, and the German must keep its type, its side and its alignment there too. */
+.row p.he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr!important;text-align:left!important;line-height:1.65!important}
+/* the German has the muted colour and a slightly smaller size, as in the other German readers */
+.row p.he.src{color:var(--os-muted,var(--muted,#6b665e));font-size:.96rem!important}
+.row p.he.src [lang="he"]{font-size:1.15em;unicode-bidi:isolate}
+.row p.en [lang="he"]{font-size:1.12em;unicode-bidi:isolate}
+p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;text-align:left;font-style:italic}
+/* Sentences view: the German stays at the left and the English at the right (the shared rule puts the English
+   in column 2 for the Hebrew readers); 'dense' lets the German, which comes second in a pair, go back into the
+   row of its English */
+@media (min-width:721px){
+  html.os-sent main .row.segd{grid-auto-flow:row dense}
+  html.os-sent main .row.segd .os-pair > p.he.src{grid-column:2}
+  html.os-sent main .row.segd .os-pair > p.en{grid-column:3}
+}
+/* a note under the row that calls it: smaller, with a line at the left */
+.row.fnrow p{font-size:.9rem!important;line-height:1.55!important}
+.row.fnrow p.he.src{font-size:.86rem!important}
+.row.fnrow{border-left:2px solid var(--rule,rgba(128,128,128,.35));margin-left:.6rem;padding-left:.4rem}
+.row.fnrow b.mk{font-weight:600;font-style:italic;margin-right:.25em}
+.row.fnrow a.fnback{text-decoration:none;margin-right:.3em}
+sup.fn a{font-style:italic}

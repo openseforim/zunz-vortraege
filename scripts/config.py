@@ -1,0 +1,103 @@
+"""Settings of the reader of Zunz, Die gottesdienstlichen Vorträge der Juden; used by build_site.py, make_scans.py
+and the sentence scripts."""
+from pathlib import Path
+
+SLUG = "zunz-vortraege"
+SHORT = "Zunz, Die gottesdienstlichen Vorträge der Juden"
+TITLE_HE = "Die gottesdienstlichen Vorträge der Juden, historisch entwickelt"   # the title in the source language
+TITLE_HTML = "Leopold Zunz, <i>Die gottesdienstlichen Vorträge der Juden</i>"
+SUBTITLE = ("The Discourses of the Jews in Divine Worship, Historically Developed (1832; 2nd edition 1892): the "
+            "first history of the midrash and of the synagogue sermon, with an English translation")
+EDITION = "2nd edition, Frankfurt am Main 1892"
+SCAN_NAME = "the scan of the Harvard copy (archive.org)"
+LANGS = "German and English"
+SRC_NAME = "German"
+NOTES_HEAD = "Zunz's notes"
+REST = "Chapters 2 to 24, the two prefaces and the registers"
+
+# Page files: data/de/pNNN.txt and docs/scans/pNNN.jpg = image NNN of the archive.org scan (leaves count from 0).
+# Printed page = image - 17 (image 18 = p. 1).
+IA = "https://archive.org/details/bub_gb_INgLAAAAYAAJ"
+SCAN_ZIP = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\openseforim-scans\scans"
+                r"\zunz-gottesdienstliche-vortraege\bub_gb_INgLAAAAYAAJ_jp2.zip")
+
+
+def scan_url(stem):
+    return f"{IA}/page/n{int(stem[1:4])}/mode/1up"
+
+
+def _pages(a, b):
+    return [f"p{i:03d}" for i in range(a, b + 1)]
+
+
+# number: (title, subtitle, page files). 'p030-1' = the page up to its 1st heading; 'p030+1' = from that heading.
+PARTS = {
+    1: ("Chapter 1: Introduction",
+        "The synagogue as the bearer of Jewish nationality; the readings from the Law and the Prophets, their "
+        "translation and their exposition; the written and the oral Law; the task of the book",
+        _pages(18, 29) + ["p030-1"]),
+}
+
+# The agents' units: number -> (part, first page image, last page image). A unit has the paragraphs that begin
+# on its pages; its English is in data/work/uNN/ and build_site.py joins the units of a part.
+UNITS = {1: (1, 18, 22), 2: (1, 23, 30)}
+
+ABOUT = """Leopold Zunz (1794–1886), the founder of the academic study of Judaism (<i>Wissenschaft des
+Judentums</i>), published this book in Berlin in 1832. It is a history of the public teaching of the synagogue:
+the reading and translation of Scripture, the midrash and its collections, the sermon, and the growth of the
+liturgy, from the Bible to the author's own day, in 24 chapters. This reader gives the German text of the second
+edition (1892), which was printed from Zunz's own copy with his changes and additions, beside a close English
+translation."""
+
+BACKGROUND_BLURB = ""
+
+INDEX_BODY = """<h2>The German text</h2>
+<ul>
+<li><b>Base text:</b> the second edition, <i>Die gottesdienstlichen Vorträge der Juden, historisch entwickelt</i>
+(Frankfurt am Main: J. Kauffmann, 1892), edited by N. Brüll from the author's own copy; the preface, by
+M. Steinschneider, is dated November 1891. Scan: the Harvard copy on
+<a href="https://archive.org/details/bub_gb_INgLAAAAYAAJ">archive.org</a> (public domain).</li>
+<li><b>Square brackets.</b> The preface of 1892 says that the changes and additions of the author are marked by
+brackets. They are kept here exactly as printed, in the text and in the notes.</li>
+<li><b>The notes.</b> The print has the notes at the foot of each page: Zunz's notes of 1832 with a letter
+(<i>a</i>, <i>b</i>, <i>c</i>; the letters begin again on each page), added notes with a double letter
+(<i>cc</i>), and short numbered notes that give another wording for the words at their call. In this reader each
+note stands under the row of the text that calls it.</li>
+<li><b>How the text was made:</b> the pages were read by OCR (Kraken); then every page was read against the scan
+for the Hebrew, Aramaic and Greek words, which the OCR loses, for the brackets and for the notes. Spelling is as
+printed.</li>
+<li><b>Rows:</b> one row for each printed paragraph; a long paragraph is divided into rows at sentence ends by
+the editor.</li>
+</ul>
+
+<h2>Method</h2>
+<ul>
+<li><b>English.</b> Close to the German, and literal. Hebrew and Greek words stand in their own letters, with a
+transliteration or gloss in gray brackets where it helps. Zunz's references are kept as he gives them, with
+English words for the German abbreviations; a reference to the Bible or the Babylonian Talmud opens the passage
+from Sefaria.</li>
+<li><b>Brackets.</b> <span class="ref">[Gray brackets]</span> are the translator's. Plain square brackets are
+those of the print.</li>
+<li><b>Uncertain renderings and readings</b> have the mark ⚠ and a note at the end of the page.</li>
+<li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
+</ul>"""
+
+WORK = {"schema": 1, "slug": SLUG, "order": 41, "kind": "translation",
+        "title": "Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*",
+        "short_title": "*Die gottesdienstlichen Vorträge der Juden*", "title_he": "",
+        "author": "Leopold Zunz (1794–1886)",
+        "source_lang": "German",
+        "status_label": "In progress · chapter 1 of 24 (pp. 1–13)",
+        "start": "part-01.html", "start_label": "Chapter 1",
+        "summary": "The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with "
+                   "an English translation.",
+        "base_edition": {"label": "2nd edition, Frankfurt am Main 1892; scan of the Harvard copy (archive.org)",
+                         "scan_url": IA,
+                         "scan_rights": {"name": "public domain"}},
+        "method": "German at the left and English at the right in aligned rows, each note under the row that "
+                  "calls it; German from OCR, with the Hebrew and Greek words, the brackets and the notes read "
+                  "from the scan.",
+        "cite": "Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*, German text with English "
+                "translation, ed. Ezra Brand. Open Seforim",
+        "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
+        "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
