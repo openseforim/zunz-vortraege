@@ -15,6 +15,14 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
   html.os-sent main .row.segd .os-pair > p.he.src{grid-column:2}
   html.os-sent main .row.segd .os-pair > p.en{grid-column:3}
 }
+/* Phone (the columns stack): a clear space between the German and its English, and a larger space with a line
+   before the next sentence pair, so that the eye sees which English belongs to which German (owner, 14-Dec-2026) */
+@media (max-width:760px){
+  main .row > p.en,main .row .os-pair > p.en{margin-top:.7em!important}
+  main .row > p.he.src,main .row .os-pair > p.he.src{margin-bottom:0!important}
+  html.os-sent main .row.segd .os-pair + .os-pair{margin-top:1.15em!important;padding-top:1.05em!important}
+  main .row{padding-top:.9em;padding-bottom:.9em}
+}
 /* the notes, after the text of the part: smaller */
 .row.fnrow b.mk .pg{font-style:normal;font-weight:400;color:var(--os-muted,var(--muted,#6b665e))}
 h2.fnhead{margin-top:2.2em}
