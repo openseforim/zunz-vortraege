@@ -46,7 +46,9 @@ NOTE_LINE = re.compile(r"^([a-z]{1,3}|\d{1,2})\)\s+(.*)")
 FN_HEAD = re.compile(r"^(\d+|[IVXLC]+)(?:\.(\d{1,2})|([a-z]{1,3}))\)\s+")
 HEB = re.compile(r"[֑-ׇא-ת][֑-ׇא-ת׳״'\" ־]*[֑-ׇא-ת׳״]|[א-ת]")
 GRK = re.compile(r"[Ͱ-Ͽἀ-῿’]*[Ͱ-Ͽἀ-῿]+(?:[ ,][Ͱ-Ͽἀ-῿’]+)*")
-PARTS = C.PARTS
+# a part is built when the English of all its units is there (an agent's check uses C.PARTS)
+PARTS = {k: v for k, v in C.PARTS.items() if all(
+    (ROOT / "data" / "work" / f"u{n:02d}" / "en.txt").exists() for n, u in C.UNITS.items() if u[0] == k)}
 PRINTED = {}  # page file -> printed page number (from the first line '@ N')
 
 sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
@@ -142,6 +144,8 @@ def _work(kind, name):
             if "(" in p.stem:
                 continue
             _works[kind][_plain_name(p.stem[len(pre):] if p.stem.startswith(pre) else p.stem)] = p
+    if kind == "Mishnah" and _plain_name(name) == "avot":
+        name = "Pirkei Avot"      # the file of Mishnah Avot
     p = _works[kind].get(_plain_name(name))
     if not p:
         return None, None
@@ -337,7 +341,10 @@ def check_english(name, units, notes, order, en, fn_en, warn):
 def unit_slice(n):
     """The German units and notes of an agent's unit: the units of its part that begin on its pages."""
     part, a, b = C.UNITS[n]
-    stems = [s for s in PARTS[part][2] if int(split_spec(s)[0][1:]) <= b]
+    PARTS.setdefault(part, C.PARTS[part])
+    # all the pages of the part that are there: the last paragraph of a unit can run over many pages (in
+    # chapter 2 one paragraph runs from p. 22 to p. 29)
+    stems = PARTS[part][2]
     units, notes, order = parse_pages(stems, upto=True)
     mine = [u for u in units if a <= int(u[2][1:]) <= b]
     return mine, notes, order
@@ -372,6 +379,19 @@ def assemble(num):
         fn += [shift(x) for x in b]
         warn.update({str(int(k) + off): v for k, v in w.items()})
         off += max([int(k) for k in w] or [0])
+    # the notes in the order of the print (page, then place on the page): a paragraph of one unit can call notes
+    # on a page whose other notes belong to the next unit
+    units, notes, order = parse_pages(PARTS[num][2])
+    called = {k for _, h, _ in units for k in CALL_KEY.findall(h)}
+    want = [(page_label(st), lab) for st, lab in order if (st, lab) in called]
+    have = {}
+    for x in fn:
+        k = fn_key(x)[0]
+        if k in have:
+            sys.exit(f"part {num}: two units have a note block {k[0]}{k[1]})")
+        have[k] = x
+    if set(have) == set(want):
+        fn = [have[k] for k in want]
     out = ROOT / "data" / "en"
     out.mkdir(parents=True, exist_ok=True)
     (out / f"part-{num:02d}.en.txt").write_text("\n\n".join(en) + "\n", encoding="utf-8")

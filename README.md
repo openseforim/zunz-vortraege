@@ -11,10 +11,10 @@ midrash and of the synagogue sermon, with an English translation beside it, row 
 | Scan | archive.org [bub_gb_INgLAAAAYAAJ](https://archive.org/details/bub_gb_INgLAAAAYAAJ) (Harvard copy, Google scan, 8-bit greyscale, about 2500 px wide, 537 images). Printed page = image − 17. On disk: `openseforim-scans\scans\zunz-gottesdienstliche-vortraege\`. |
 | Raw text | Kraken OCR of all 546 page files: `D:\Claude\judaica\openseforim-scans\kaggle\merged\vortraege\`. The German is good; the Hebrew and Greek words, the brackets and some call marks are lost. |
 | Scan test | See "Scan test" below. |
-| Checked German | Chapter 1, pp. 1–13 (`data/de/p018.txt`–`p030.txt`), read against the scan. |
-| Translation | Chapter 1 (Part 1). |
+| Checked German | Chapters 1 and 2, pp. 1–36 (`data/de/p018.txt`–`p053.txt`), read against the scan. |
+| Translation | Chapter 1 (Part 1) and chapter 2 (Part 2, 14-Dec-2026: five Opus agents for pp. 13–36, about 1.2 million tokens, 7 to 12 minutes each; one more for the sentence pairs). Plain modern English by the owner's rules (last sections of `scripts/BRIEF.md`). |
 | Notes | The notes follow the text of the part on the same page (owner, 14-Dec-2026: not mixed into the text); a call jumps to its note and ↩ goes back. |
-| Sentence view | Part 1 (`data/seg/`, `scripts/seg_align.py`, `scripts/seg_agent.py`). |
+| Sentence view | Parts 1 and 2 (`data/seg/`, `scripts/seg_align.py`, `scripts/seg_agent.py`; brief `data/seg/AGENT_BRIEF.md`). |
 | Page images | `docs/scans/pNNN.jpg`: 900 px wide, greyscale, made by `scripts/make_scans.py` from the zip. |
 | References | `scripts/refcheck.py` → `data/REFCHECK.md` (pp. 1–5: 18 of 18 at the place). References to the Babylonian Talmud and the Bible are links to Sefaria (`scripts/cite.py`); references to the Jerusalem Talmud, the Mishnah, the Tosefta and tractate Soferim too (`link_more` in `scripts/build_site.py`: chapter, and the halakhah where Sefaria has it; 31 in chapter 1). |
 | Second reading | Chapter 1, 14-Dec-2026, by two fresh agents (German against the scan enlarged from the zip, English against the German): 7 changes in the German, 6 in the English. Reports: `data/work/review-u01.md`, `review-u02.md`. The brief is the last section of `scripts/BRIEF.md`. |
@@ -50,6 +50,20 @@ its IIIF images, on pp. 3, 4 and 8 (its image number = printed page + 20):
 
 Result: the Google scan stays the base (the OCR is made from it). For a doubtful word, look at both scans. Address
 of a region of the second scan: `https://iiif.archive.org/image/iiif/3/diegottesdienstl0000zunz%2Fdiegottesdienstl0000zunz_jp2.zip%2Fdiegottesdienstl0000zunz_jp2%2Fdiegottesdienstl0000zunz_NNNN.jp2/pct:x,y,w,h/max/0/default.jpg`.
+
+## Lessons of chapter 2 (14-Dec-2026)
+
+- One paragraph runs from p. 22 to p. 29. The rule "a unit translates each paragraph that begins on its pages, to
+  its end" then gives one unit eight pages and the next unit nothing. Before the units of a chapter are cut, look
+  for the paragraph breaks in the OCR (a short last line, an indented first line). Where a paragraph is longer than
+  a unit, each agent translates its own pages of it, and the editor joins the pieces into one block
+  (`data/work/join_u04.py` is the record of how it was done here).
+- Two agents can read a paragraph break differently (p. 34): the scan decides; the build refuses a note that two
+  units translate.
+- `scripts/refcheck_words.py` (Hebrew words against the verses of their sentence) gives too many false misses to be
+  a check; it found two real points: "Neh 7:73" is 7:72 in Sefaria's count, and "2 Chr 16:27" is a slip of the
+  print for 1 Chr 16:27 (marked ⚠).
+- `scripts/crop.py` cuts a region from either scan at full size; the second scan is `--scan 2`.
 
 ## Method
 

@@ -1,0 +1,22 @@
+{
+ "1": {
+  "de": "κατταβαλλόμενος",
+  "note": "Read on the scan enlarged from the zip: the print has a double tau (κατταβαλλόμενος); the Septuagint text of 2 Macc 2:13 has καταβαλλόμενος. Kept as printed; probably a misprint. The print also has τα αὐτὰ and και without accent, and Δαβιδ without accent."
+ },
+ "2": {
+  "de": "Esra 8. 2 τὰ ἐν βάσιλικαῖς βίβλοις ἱεροφαντηθέντα",
+  "note": "The print has βάσιλικαῖς with an accent on the first alpha (for βασιλικαῖς), and 8. 2 with a point, not a comma. Kept as printed. The passage of Philo (ed. Mangey vol. 1 p. 379) was not checked."
+ },
+ "3": {
+  "de": "vergl. I. Chr. Chr. 6, 54",
+  "note": "The print repeats \"Chr.\" over the line break (\"I. Chr.\" at the end of one line, \"Chr. 6, 54\" at the start of the next): a misprint, kept."
+ },
+ "4": {
+  "de": "Nur dem Chronisten gehören [אלגמים] … תלמיד; also the lists of Daniel words",
+  "note": "The Hebrew word lists of this note (pp. 33–34 of the print) follow the German page files p050 and p051 of the next unit. The place of the square brackets inside the lists is hard to see on the scan (the bracket after צֶפֶת has no visible opening partner). My own reading of the scan differs in places: I read the Daniel list as סליחות, לכלה, מדע, ממשל, אלף אלפים [הֵיךְ … מַרְעִיד, עצר כח], and the Chronicler list as set left to right in alphabetical order. Not resolved."
+ },
+ "5": {
+  "de": "נוּפָה גַּנְזַךְ",
+  "note": "The first word may be גופה (1 Chr 10:12, \"body\"), a word found only in Chronicles; the scan is not clear between ג and נ. Kept as in the German page file."
+ }
+}

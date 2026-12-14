@@ -1,7 +1,7 @@
-# Brief: sentence alignment of one part of Rapoport's *Toladot* (Claude Code subagent)
+# Brief: sentence alignment of one part of Zunz, *Die gottesdienstlichen Vorträge* (Claude Code subagent)
 
-Repo: the folder `rapoport-toladot` (the path is in your task). Run commands from it with `py -3.13 -I`.
-Text: S. J. Rapoport, the biography of Nathan of Rome (Hebrew, Warsaw 1913) and its English translation. You pair Hebrew sentences with the
+Repo: `C:\Users\ezrab\Ezra Brandt\Claude\judaica\zunz-vortraege`. Run commands from it with `py -3.13 -I`.
+Text: Leopold Zunz, German (1892), and its English translation. The source side is GERMAN here: the pieces "H1.." of the dump are German sentences (the letter H is kept from the Hebrew readers). You pair German sentences with the
 English sentences that translate them. Do not change any text file; do not commit; no web, no API.
 
 ## Step 1: groups (`data/seg/part-NN.align.txt`)
@@ -46,3 +46,15 @@ in the text (for example English that does not match the Hebrew). Under 150 word
   may begin with `—`. Hebrew footnote calls are `⟦N⟧`, English ones `{N}` (same N).
 - The English sometimes cuts at a dash inside a quotation where the Hebrew has none: merge those E pieces.
 - Do the parts you are given one after the other, the whole procedure for each.
+
+## Notes on Zunz (14-Dec-2026)
+
+- Wherever this brief says "Hebrew", read "German" (the source side). In step 2, after `>` copy the first 4 to 6
+  GERMAN words of the passage exactly as written (Latin letters; Hebrew words inside the German also as written).
+- The English is a modern rewording: it often cuts one long German sentence into two or three English sentences,
+  and sometimes moves a clause. So most groups are "H1=E1-2" or "H2=E3-5"; make a larger group where a clause moved.
+- The rows are of two kinds: rows of the text and rows of notes (short references). In a note row the pieces are
+  cut at full stops inside references; pair them by the numbers and names, and merge when in doubt.
+- The German calls are `⟦p035:a⟧` or `⟦1⟧`, the English calls `{a}`, `{1}`.
+- After your last `apply`, run `py -3.13 -I data/work/pairs.py NN`: it lists pairs whose lengths differ much.
+  Look at each one and correct the line if the pair is wrong (a long Hebrew quotation with its English gloss is fine).

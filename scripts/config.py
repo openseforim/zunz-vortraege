@@ -13,7 +13,7 @@ SCAN_NAME = "the scan of the Harvard copy (archive.org)"
 LANGS = "German and English"
 SRC_NAME = "German"
 NOTES_HEAD = "Zunz's notes"
-REST = "Chapters 2 to 24, the two prefaces and the registers"
+REST = "Chapters 3 to 24, the two prefaces and the registers"
 
 # Page files: data/de/pNNN.txt and docs/scans/pNNN.jpg = image NNN of the archive.org scan (leaves count from 0).
 # Printed page = image - 17 (image 18 = p. 1).
@@ -36,11 +36,16 @@ PARTS = {
         "The synagogue as the bearer of Jewish nationality; the readings from the Torah and the Prophets, their "
         "translation and their exposition; the written and the oral Torah; the task of the book",
         _pages(18, 29) + ["p030-1"]),
+    2: ("Chapter 2: Divrei ha-Yamim, or the Books of Chronicles",
+        "The books of Chronicles, Ezra and Nehemiah as one work; its age, its sources and its manner; the "
+        "beginnings of the midrash in the Bible itself",
+        ["p030+1"] + _pages(31, 53)),
 }
 
 # The agents' units: number -> (part, first page image, last page image). A unit has the paragraphs that begin
 # on its pages; its English is in data/work/uNN/ and build_site.py joins the units of a part.
-UNITS = {1: (1, 18, 22), 2: (1, 23, 30)}
+UNITS = {1: (1, 18, 22), 2: (1, 23, 30),
+         3: (2, 30, 34), 4: (2, 35, 39), 5: (2, 40, 44), 6: (2, 45, 49), 7: (2, 50, 53)}
 
 ABOUT = """Leopold Zunz (1794–1886), the founder of the academic study of Judaism (<i>Wissenschaft des
 Judentums</i>), published this book in Berlin in 1832. It is a history of the public teaching of the synagogue:
@@ -90,7 +95,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 41, "kind": "translation",
         "short_title": "*Die gottesdienstlichen Vorträge der Juden*", "title_he": "",
         "author": "Leopold Zunz (1794–1886)",
         "source_lang": "German",
-        "status_label": "In progress · chapter 1 of 24 (pp. 1–13)",
+        "status_label": "In progress · chapters 1–2 of 24 (pp. 1–36)",
         "start": "part-01.html", "start_label": "Chapter 1",
         "summary": "The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with "
                    "an English translation.",

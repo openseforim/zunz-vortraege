@@ -1,0 +1,18 @@
+{
+ "4": {
+  "de": "sichtbar horvortritt",
+  "note": "The print has \"horvortritt\", a misprint for \"hervortritt\"; kept as printed in the German."
+ },
+ "5": {
+  "de": "8, 10 vgl. 2 Chr. 16, 27",
+  "note": "2 Chronicles 16 has 14 verses; the verse with חדוה is 1 Chr 16:27 (עז וחדוה במקמו). Kept as printed."
+ },
+ "6": {
+  "de": "אני אובין (ע״ן c. 3)",
+  "note": "The second letter of the abbreviation has a descender (ן) on the enlarged scan; ע״ז (Avodah Zarah) would be expected, but a zayin is not what is printed. Not resolved."
+ },
+ "7": {
+  "de": "[jedoch ben Sima und Eden ben Joach (1, 6. 5, 6)]",
+  "note": "The print has \"jedoch\" (\"however\"); the sense and 2 Chr 29:12 (יואח בן זמה ועדן בן יואח) require the name Joach (Joah): a misprint, kept in the German. \"(1, 6. 5, 6)\" is as printed; it seems to mean 1 Chr 6:5, 6."
+ }
+}

@@ -1,5 +1,5 @@
 """data/abbreviations.json: Zunz's short references and abbreviations, the English short forms that the translation
-uses, and what each one is. The table is kept here by hand and grows chapter by chapter (now: chapter 1).
+uses, and what each one is. The table is kept here by hand and grows chapter by chapter (now: chapters 1 and 2).
 basis: 'certain' (a standard work or a form that the text itself explains), 'probable' (the editor's
 identification, not yet checked against a catalogue), 'guess'.
 
@@ -118,6 +118,32 @@ T = [
  ("scholars", "Wetzstein (in Orient 1842)", "Wetzstein (in *Orient* 1842)", "in the periodical Der Orient, 1842, no. 2", P, []),
  ("scholars", "Rapoport ר׳ חננאל", "Rapoport, *R. Ḥananel*", "S. J. Rapoport's biography of Rabbenu Ḥananel", C, []),
  ("scholars", "H. J. Michael", "H. J. Michael", "Heimann Joseph Michael of Hamburg, who sent Zunz notes", P, []),
+ # ---- added with chapter 2 (from the reports of the agents of units 3 to 7) ----
+ ("bible", "Jos., Josua; I. Reg., Reg. I.; Jerem.; Jona; Habacuc; Maleachi", "Josh; 1 Kgs; Jer; Jonah; Habakkuk; Malachi", "", C, []),
+ ("bible", "Kohel., Koheleth", "Eccl; Ecclesiastes", "", C, []),
+ ("bible", "Chronik I. / II.; Chr.", "1 Chr / 2 Chr", "Chronicles, which Zunz also calls Dibre hajamim (*Divrei ha-Yamim*)", C, []),
+ ("bible", "Sirach", "Sirach", "the Wisdom of Ben Sira (Ecclesiasticus)", C, []),
+ ("bible", "III. Esra", "3 Ezra [1 Esdras]", "the Greek book of Ezra of the Septuagint", C, []),
+ ("bible", "LXX", "the Septuagint", "", C, []),
+ ("rabbinic", "Aboth R. Nathan", "*Avot de-Rabbi Natan*", "", C, []),
+ ("rabbinic", "Midr. Prov.; Midr. Cant.", "Midrash Proverbs; Midrash Song of Songs", "", C, []),
+ ("rabbinic", "Kidduschin", "Kiddushin", "", C, []),
+ ("rabbinic", "Tanchuma", "*Tanḥuma*", "", C, []),
+ ("ancient", "Josephus Archäol.", "Josephus, *Antiquities*", "Jewish Antiquities", C, []),
+ ("ancient", "Origenes bei Eichhorn", "Origen in Eichhorn", "", P, []),
+ ("ancient", "Philo ed. Mangey", "Philo, ed. Mangey", "Thomas Mangey's edition of Philo (London 1742)", P, []),
+ ("hebrew", "חמדת ימים", "*Ḥemdat Yamim*", "", P, []),
+ ("scholars", "Eichhorn Einl., Einleitung", "Eichhorn, *Einleitung*", "J. G. Eichhorn, Einleitung in das Alte Testament", P, []),
+ ("scholars", "Eichhorn orient. Biblioth.", "Eichhorn, *Orient. Biblioth.*", "a periodical of J. G. Eichhorn; the exact title is not checked", G, []),
+ ("scholars", "Hitzig Begriff der Kritik", "Hitzig, *Begriff der Kritik*", "F. Hitzig, Begriff der Kritik am Alten Testamente", P, []),
+ ("scholars", "Bretschneider capita theol. jud.", "Bretschneider, *Capita theologiae Judaeorum*", "K. G. Bretschneider", P, []),
+ ("scholars", "Hartmann die enge Verbindung", "Hartmann, *Die enge Verbindung*", "A. T. Hartmann, Die enge Verbindung des Alten Testaments mit dem Neuen", P, []),
+ ("scholars", "Winer bibl. Realwb.", "Winer, *Biblisches Realwörterbuch*", "G. B. Winer, 2nd edition", P, []),
+ ("scholars", "de Wette, Beiträge", "de Wette, *Beiträge*", "W. M. L. de Wette, Beiträge zur Einleitung in das Alte Testament", P, []),
+ ("scholars", "Gramberg die Chronik", "Gramberg, *Die Chronik*", "C. P. W. Gramberg, on the historical character and the age of Chronicles", P, []),
+ ("scholars", "Wilkins", "Wilkins", "probably David Wilkins, who edited the Targum of Chronicles", G, []),
+ ("scholars", "Gesenius Geschichte der hebr. Sprache", "Gesenius, *Geschichte der hebräischen Sprache*", "W. Gesenius, Geschichte der hebräischen Sprache und Schrift", P, []),
+ ("scholars", "Vatke B. 1", "Vatke, vol. 1", "W. Vatke, probably Die biblische Theologie, vol. 1", G, []),
 ]
 out = [{"group": g, "zunz": z, "en": en, "full": full, "basis": b, "variants": v} for g, z, en, full, b, v in T]
 (ROOT / "data" / "abbreviations.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

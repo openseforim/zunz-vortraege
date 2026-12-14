@@ -1,0 +1,1241 @@
+# Part 2: Chapter 2: Divrei ha-Yamim, or the Books of Chronicles
+# Write the alignment to part-02.align.txt (see scripts/seg_align.py)
+
+======== u3  (2 H, 4 E)
+H1: Nachdem der jüdische Staat durch die Babylonier aufgelöst, und die Juden nach einem fremden Lande verpflanzt wurden, von woher sie nach geraumer Zeit, als persische Unterthanen, mit zum Theil neuen Ideen, nach ihrem Vaterlande zurückkehrten, verlor sich nach und nach das Prophetenthum, dessen Mitglieder und Jünger die politische und religiöse Erziehung der Nation gelenkt hatten, die seine Orakel und seine Geschichtschreiber waren.
+H2: Die letzten Klänge prophetischer Begeisterung vernehmen wir in Maleachi; aus seiner Rede quillt nicht mehr jene energische Fülle, wir horchen vergebens auf den alten Bardenton.
+
+E1: The Jewish state was dissolved by the Babylonians, and the Jews were transplanted to a foreign land; after a considerable time they returned from there to their homeland as Persian subjects, with ideas that were in part new.
+E2: After this, prophecy gradually died out.
+E3: Its members and disciples had guided the political and religious education of the nation, and they were its oracles and its historians.
+E4: We hear the last sounds of prophetic inspiration in Malachi; that energetic fullness no longer flows from his speech, and we listen in vain for the old bardic tone.
+
+======== u4  (5 H, 5 E)
+H1: Aber als letzter Prophet verkündet er uns den Elia, der noch die Gottheit vernahm in ihrem stillen Wehen, dass er vor dem grossen Tage des Ewigen uns werde wieder gesendet werden.
+H2: Ob nach Maleachi noch im Geiste der Propheten gedichtet worden, oder ob dergleichen irgendwo unter den Werken anderer Propheten (etwa im 9. Capitel des Zacharia) stecken, weiss ich nicht.
+H3: Allein wenn es Arbeiten der Art oder Männer von prophetischer Begeisterung noch damals gegeben hätte, so wären sie uns sicherlich nicht vorenthalten worden, oder ihre Spur so ganz und gar verschwunden.
+H4: Hier aber stimmt die Aussage der Tradition, die Maleachi als den letzten Propheten nennt, vollkommen mit den Ergebnissen der Kritik überein.
+H5: Mit Maleachi oder wenigstens kurz nach ihm verhallte das prophetische Wort: nur noch aus den sorgfältig gesammelten Ueberbleibseln von den Werken jener Volk belehrenden Redner konnte die jüngere Generation Unterricht, Trost und Stärke schöpfen.
+
+E1: But as the last prophet he announces to us that Elijah, who still perceived the Godhead in its still breath, will be sent to us again before the great day of the Lord [Mal 3:23].
+E2: I do not know whether poems were still composed in the spirit of the prophets after Malachi, or whether such pieces lie hidden somewhere among the works of other prophets (perhaps in the 9th chapter of Zechariah).
+E3: But if there had still been works of this kind, or men of prophetic inspiration, at that time, they would surely not have been withheld from us, or their trace would not have vanished so completely.
+E4: Here, however, the statement of tradition, which names Malachi as the last prophet, agrees completely with the results of criticism.
+E5: With Malachi, or at least shortly after him, the prophetic word died away: only from the carefully collected remains of the works of those speakers who taught the people could the younger generation still draw instruction, comfort and strength.
+
+======== u5  (4 H, 4 E)
+H1: Da Maleachi, nach Ton nnd Inhalt zu urtheilen, in die Zeit des Esra (A. 450), oder doch in eine von dieser nur wenig entfernte Zeit fällt, so dürfte der Irrthum unbedeutend sein, wenn wir das Prophetenthum 1 bis 2 Generationen nach Nehemia
+H2: — der fast nur noch Afterpropheten⟦p031:a⟧ kennt
+H3: — also 400 Jahre vor unserer Zeitrechnung, als erloschen betrachten.
+H4: Wenn Josephus von Hyrcanus berichtet⟦p031:b⟧, ihm sei die Regierung, das Hohepriester-Amt und das Prophetenthum zuerkannt worden so ist dies, wenn nicht ein leerer Ehrentitel, entweder eine rhetorische Floskel des Josephus⟦1⟧ oder die Meinung einer Sage, die gleich darauf von Josephus hinzugefügt wird,⟦2⟧ dass Hyrcan nämlich wohl gewusst habe, dass seine Söhne nicht lange regieren würden.
+
+E1: To judge by his tone and⚠1 content, Malachi belongs to the time of Ezra (the year 450 [BCE]), or at least to a time not far from it.
+E2: So the error will be small if we regard prophecy as extinct 1 to 2 generations after Nehemiah, who knows almost only false prophets,{a} that is, 400 years before the common era.
+E3: Josephus reports of Hyrcanus{b} that rule, the office of high priest and prophecy were granted to him.
+E4: If this is not an empty title of honour, it is either a rhetorical flourish of Josephus{1} or the opinion of a legend, which Josephus adds immediately afterwards,{2} namely that Hyrcanus knew well that his sons would not reign long.
+
+======== u6  (1 H, 1 E)
+H1: Neh. 6. 7 bis 14.
+
+E1: Neh 6:7–14.
+
+======== u7  (1 H, 1 E)
+H1: Archäol. 13, 10 § 7 . . . . ἀρχῆς τοῦ ἔθνους καὶ τῆς ἀρχιερατικῆς τιμῆς καὶ προφητείας.
+
+E1: *Antiquities* 13:10 §7 . . . . ἀρχῆς τοῦ ἔθνους καὶ τῆς ἀρχιερατικῆς τιμῆς καὶ προφητείας [*archēs tou ethnous kai tēs archieratikēs timēs kai prophēteias*, "the rule of the nation, the honour of the high priesthood, and prophecy"].
+
+======== u8  (1 H, 1 E)
+H1: [Berichterstatters.]
+
+E1: ⟨of the reporter.⟩
+
+======== u9  (1 H, 1 E)
+H1: [f. Sage — wird: gleich darauf von Josephus hinzugefügten Sage.]
+
+E1: ⟨for "a legend, which Josephus adds immediately afterwards": "a legend added by Josephus immediately afterwards".⟩
+
+======== u10  (3 H, 3 E)
+H1: Vielmehr berichtet das erste Buch der Maccabäer: „Und es beschlossen die Juden und die Priester, dass Simon Lehrer und Hoherpriester auf immer sein solle, bis ein wahrhafter Prophet auftreten werde“⟦p031:c⟧.
+H2: Dass schon unter Antiochus Epiphanes das Prophetenthum längst aufgehört hatte, bezeugt dasselbe Buch⟦p031:d⟧.
+H3: Josephus selber setzt das Ende des Prophetenthums in die Regierungszeit des Artaxerxes I.
+
+E1: Rather, the first book of Maccabees reports: "And the Jews and the priests resolved that Simon should be teacher and high priest for ever, until a true prophet should arise."{c}
+E2: The same book testifies that prophecy had long since ceased already under Antiochus Epiphanes.{d}
+E3: Josephus himself puts the end of prophecy in the reign of Artaxerxes I.
+
+======== u11  (1 H, 1 E)
+H1: 1. Macc. 14, 41. Vgl. 13, 42.
+
+E1: 1 Macc 14:41. Cf. 13:42.
+
+======== u12  (1 H, 1 E)
+H1: 4, 46. 9, 27.
+
+E1: 4:46; 9:27.
+
+======== u13  (3 H, 5 E)
+H1: Wenige Generationen nach Nehemia mussten diejenigen heiligen Bücher, welche das Gesetz und die Propheten ausmachen, bereits gesammelt sein.
+H2: Ihr Alter geht weit über jene Epoche hinaus, und ihr Inhalt bildete ein Ganzes: Gesetz, Geschichte und gewissermassen auch Zukunft des Volkes Israel.
+H3: Eine und dieselbe Stimme ertönt von Moses bis Maleachi: die des Ewigen, welcher gebietet, lenkt, droht, straft und tröstet; der entschiedene Vorzug, der noch in später Zeit und bei allen Institutionen zum Vortheil dieses Theils der biblischen Bücher sichtbar wird, muss mit dadurch erklärt werden, dass man dieselben als das einzige Denkmal des untergegangenen jüdischen Staats schon lange verehrt hatte, als andere vaterländische Schriften älterer uud jüngerer Zeit die Aufmerksamkeit auf sich lenkten.
+
+E1: A few generations after Nehemiah, the holy books that make up the Torah and the Prophets must already have been collected.
+E2: Their age goes far beyond that epoch, and their content formed a whole: the law, the history and, in a sense, also the future of the people of Israel.
+E3: One and the same voice sounds from Moses to Malachi: the voice of the Eternal, who commands, guides, threatens, punishes and comforts.
+E4: This part of the biblical books enjoys a decided preference, which is visible even in late times and in all institutions.
+E5: It must be explained in part by the fact that people had long revered these books as the only monument of the fallen Jewish state when other national writings, of older and⚠2 younger date, drew attention to themselves.
+
+======== u14  (3 H, 3 E)
+H1: Unter diesen letzteren verstehe ich die sogenannten Hagiographen
+H2: — Kethubim — die nicht als durch Offenbarung, sondern durch den heiligen Geist eingegeben angesehen wurden.
+H3: Dem hohen Liede z. B. fehlt der Charakter der prophetischen Begeisterung, darum gehört es eben so wohl als die Sprüche den Kethubim⟦p032:a⟧ an, obgleich beide Bücher den Namen Salomo’s an der Spitze haben: Ruth und die Klagelieder scheint man erst in späterer Zeit aus den Propheten entfernt zu haben⟦p032:b⟧.
+
+E1: By these latter I mean the so-called Writings, the Ketuvim, which were regarded as inspired not by revelation but by the holy spirit.
+E2: The Song of Songs, for example, lacks the character of prophetic inspiration; therefore it belongs to the Ketuvim{a} just as Proverbs does, although both books bear the name of Solomon at their head.
+E3: Ruth and Lamentations, it seems, were removed from the Prophets only at a later time.{b}
+
+======== u15  (1 H, 1 E)
+H1: Vgl. Aboth R. Nathan c. 1 [und Midr. Prov. c. 25]: Die Sprüche, das hohe Lied und Kohelet seien verborgen gehalten und nicht den Kethubim gleichgestellt, und zuerst von den Männern der grossen Synagoge erklärt worden.
+
+E1: Cf. *Avot de-Rabbi Natan* 1 ⟨and Midrash Proverbs 25⟩: Proverbs, the Song of Songs and Kohelet were kept hidden and not put on a level with the Ketuvim, and were first interpreted by the men of the Great Assembly.
+
+======== u16  (2 H, 1 E)
+H1: s. die Stellen bei Eichhorn, Einleitung Th.
+H2: I. S. 126—134 [וכן יש בספר ירמיה Ps. Midr. 121 wird Thren. citirt].
+
+E1: See the passages in Eichhorn, *Einleitung*, part I, pp. 126–134 ⟨וכן יש בספר ירמיה ["and so it is in the book of Jeremiah"]: so Midrash Psalms 121 cites Lamentations⟩.
+
+======== u17  (6 H, 4 E)
+H1: Was die 5 Werke: Hiob, Koheleth, Esther, die Chronik und Daniel anbelangt, so entbehren sie entweder
+H2: — wie Hiob und Koheleth
+H3: — jeder Beziehung auf Judenthum, oder sie gehören, wie über die andern 3 von den genannten kein Zweifel mehr obwalten kann, einer Zeit an, die jünger als das Aufhören des Prophetenthums ist.
+H4: Namentlich bleibt das Buch Esther ein merkwürdiges Denkmal unprophetischen Geistes.
+H5: Denn obwohl es Raum hat, den persischen König 187 mal und sein Königthum 26 mal zu nennen, so fand es doch keine Gelegenheit, Gottes auch nur ein einziges Mal zu gedenken.
+H6: Nur die Psalmen und Esra⟦p032:c⟧ geben in Bezug auf Alter und Stellung zu einer näheren Betrachtung Anlass.
+
+E1: As for the 5 works Job, Kohelet, Esther, Chronicles and Daniel: either they lack any relation to Judaism, like Job and Kohelet, or they belong to a time later than the end of prophecy, as can no longer be doubted for the other 3 of those named.
+E2: The book of Esther in particular remains a remarkable monument of an unprophetic spirit.
+E3: For although it has room to name the Persian king 187 times and his kingship 26 times, it found no occasion to mention God even a single time.
+E4: Only the Psalms and Ezra{c} call for a closer look at their age and position.
+
+======== u18  (1 H, 2 E)
+H1: Unter Esra wird hier auch Nehemia verstanden, welcher mit jenem eigentlich nur ein einziges Buch ausmacht. s. Baba bathra f. 15. Sanhedr. 93 b. Eichhorn l. l. I. S. 131.
+
+E1: By Ezra, Nehemiah is also meant here; together with Ezra it really makes up only a single book.
+E2: See Bava Batra 15; Sanhedrin 93b; Eichhorn, loc. cit., I, p. 131.
+
+======== u19  (4 H, 4 E)
+H1: Es kann wohl das hohe Alter mehrerer einzelner Psalmen nicht in Frage gestellt werden.
+H2: Ein grosser Theil⟦p033:a⟧ gehört unstreitig der Zeit des ersten Tempels an.
+H3: Schon [das Buch] Jeremia⟦p033:b⟧ citirt Psalmverse, und im Jona⟦p033:c⟧ erscheint ein ganzes Gebet nach dem Muster der Psalmen gearbeitet.
+H4: Dahingegen tragen mehrere durch künstlich alphabetische Anordnung den Stempel der Jugend⟦p033:d⟧; mehrere sind erst nach der Wegführung ins Exil gedichtet⟦p033:e⟧, und einige⟦p033:f⟧, worin namentlich über das Aufhören des Prophetenthums geseufzt wird⟦p033:g⟧, wird man versucht, sogar in die Epoche der Syrer-Herrschaft zu verlegen.
+
+E1: The great age of several individual psalms cannot be questioned.
+E2: A large part{a} undoubtedly belongs to the time of the First Temple.
+E3: ⟨The book of⟩ Jeremiah{b} already quotes verses of psalms, and in Jonah{c} a whole prayer appears, written on the model of the psalms.
+E4: On the other hand, several psalms bear the stamp of youth through an artificial alphabetical arrangement;{d} several were composed only after the deportation into exile;{e} and some,{f} in which the end of prophecy in particular is lamented,{g} one is tempted to place even in the epoch of Syrian rule.
+
+======== u20  (1 H, 1 E)
+H1: Ps. 2, 3, 16, 18, 20, 21, 23, 24, 26 [del.]—29, 31, 45, 61, [31—61 del.] 68, 72, 110 u. A. [72—A. del.]
+
+E1: Ps 2, 3, 16, 18, 20, 21, 23, 24, 26 ⟨delete⟩–29, 31, 45, 61, ⟨delete 31–61⟩ 68, 72, 110 and others ⟨delete 72–others⟩.
+
+======== u21  (2 H, 2 E)
+H1: Jerem. 33, 10 [l. 11].
+H2: Vergl. Ps. 100, 1. 106, 1.
+
+E1: Jer 33:10 ⟨read: 11⟩.
+E2: Cf. Ps 100:1; 106:1.
+
+======== u22  (1 H, 1 E)
+H1: Vergl. Jona 2, 3—10 mit Ps. 5, 8. 18, 5, 7. 31, 7, 23. 42, 8. 103, 4. 116, 3. 17. 18. 142, 4.
+
+E1: Cf. Jonah 2:3–10 with Ps 5:8; 18:5, 7; 31:7, 23; 42:8; 103:4; 116:3, 17, 18; 142:4.
+
+======== u23  (2 H, 1 E)
+H1: Ps. 9. 10 (?).
+H2: 25. 34. 37; 111. 112. 119. 145.
+
+E1: Ps 9, 10 (?), 25, 34, 37; 111, 112, 119, 145.
+
+======== u24  (4 H, 2 E)
+H1: Ps. 14. 44. 51. 77 (defect).
+H2: 85. 89 [l. 82].
+H3: 102. 106 im Exil: Ps. 126 unter Serubabel; Ps. 137 nach dem Exil; Ps. 147 vielleicht unter Nehemia.
+H4: S. Midr. Cant. 23 b, dass Esra einige Psalmen verfasst habe.
+
+E1: Ps 14, 44, 51, 77 (defective), 85, 89 ⟨read: 82⟩, 102, 106 in the exile: Ps 126 under Zerubbabel; Ps 137 after the exile; Ps 147 perhaps under Nehemiah.
+E2: See Midrash Song of Songs 23b, that Ezra composed some psalms.
+
+======== u25  (1 H, 1 E)
+H1: Ps. 74. 76. 79. 80. 83.
+
+E1: Ps 74, 76, 79, 80, 83.
+
+======== u26  (1 H, 1 E)
+H1: Ps. 74, Vers 9: אין עוד נביא ולא אתנו יודע עד מה; s. *Hitzig* Begriff der Kritik etc. S. 93.
+
+E1: Ps 74, verse 9: אין עוד נביא ולא אתנו יודע עד מה ["there is no longer any prophet, and there is none among us who knows how long"]; see Hitzig, *Begriff der Kritik* etc., p. 93.
+
+======== u27  (3 H, 3 E)
+H1: Wenn demnach auch einzelne Psalmen von Propheten, mindestens aus der Propheten-Epoche herstammen, so konnte doch unsere gegenwärtige Sammlung erst nach dieser Epoche in Umlauf gebracht worden sein.
+H2: Dies erhält durch die Beschaffenheit der Bestandtheile dieser Sammlung mehrfache Bestätigung.
+H3: Die Eintheilung des Psalters in 5 Bücher erscheint nämlich nicht als spätere Willkür, sondern als aus der Geschichte dieses Buches hervorgegangen.
+
+E1: So even if individual psalms come from prophets, or at least from the epoch of the prophets, our present collection can have been put into circulation only after this epoch.
+E2: The nature of the parts of this collection confirms this in several ways.
+E3: For the division of the Psalter into 5 books does not appear as a later arbitrary act, but as the result of the history of this book.
+
+======== u28  (5 H, 5 E)
+H1: In dem ersten Buche treffen wir die meisten ältesten Stücke, sie gelten alle⟦p033:h⟧ für Davidisch, nur bei dreien⟦p033:i⟧ ist eine geschichtliche Ueberschrift vorhanden, und wenn diese dem Sammler angehört, so hat er noch Quellen benutzt, die uns unzugänglich sind⟦p034:a⟧.
+H2: In dem zweiten Buche finden sich zwei Psalmen des ersten Buches⟦p034:b⟧, mehrere von jüngerem Alter und nur 19 Davidische.
+H3: Demnach kann die Nachschrift dieses Buches: „Vollendet sind die Gebete Davids, Sohnes Isai“ nicht auf das zweite Buch allein
+H4: — das bereits einen gleichen Schlussvers als das erste hat,
+H5: — sondern muss auf beide Bücher bezogen werden, so dass folglich die Sammlung damals, [als neue Collectionen veranstaltet wurden], aus diesen beiden Büchern bestand.
+
+E1: In the first book we meet most of the oldest pieces.
+E2: All of them{h} count as Davidic; only three{i} have a historical heading, and if this belongs to the collector, he still used sources that are not accessible to us.{a}
+E3: In the second book there are two psalms of the first book,{b} several of a younger age, and only 19 Davidic ones.
+E4: Therefore the postscript of this book, "The prayers of David, the son of Jesse, are ended" [Ps 72:20], cannot refer to the second book alone, which already has a closing verse like that of the first; it must be referred to both books.
+E5: So at that time ⟨when new collections were made⟩ the collection consisted of these two books.
+
+======== u29  (4 H, 5 E)
+H1: Der 10. Psalm gehört vielleicht zu Ps. 9. Ps. 33, dessen Antang sich an den Schluss des vorhergehenden Verses anknüptt, sollte man eigentlich im 4. oder im 5. Buche erwarten; vielleicht eine spätere Einschaltung.
+H2: Vergl. כֹנֵס, das nur in den jüngsten Schriften angetroffen wird.
+H3: Ps. 1. ist als allgemeine Einleitung zu betrachten.
+H4: Ps. 2 wurde schon im Alterthume nicht mitgezählt (j. Taanith 2, 2), vermuthlich weil er zu dem ersten Psalm geschlagen wurde (Berach. f. 9 b. Origenes bei Eichhorn III, S. 504).
+
+E1: The 10th Psalm perhaps belongs to Ps 9.
+E2: Ps 33, whose beginning⚠3 connects with the end of the preceding verse, one would really expect in the 4th or the 5th book; perhaps a later insertion.
+E3: Cf. כֹנֵס⚠4 [*kones*, "gathers", Ps 33:7], which is found only in the latest writings.
+E4: Ps 1 is to be regarded as a general introduction.
+E5: Ps 2 was not counted even in antiquity (Jerusalem Talmud, Ta'anit 2:2), presumably because it was joined to the first psalm (Berakhot 9b; Origen in Eichhorn III, p. 504).
+
+======== u30  (1 H, 2 E)
+H1: Ps. 3. 7. 34. Ps. 18 ist aus Samuel [od. einer ähnlichen Quelle] eingerückt.
+
+E1: Ps 3, 7, 34.
+E2: Ps 18 is inserted from Samuel ⟨or a similar source⟩.
+
+======== u31  (1 H, 1 E)
+H1: Ps. 7, 1.
+
+E1: Ps 7:1.
+
+======== u32  (1 H, 1 E)
+H1: Ps. 53 (Ps. 14) und 70 (Ps. 40, 14—18).
+
+E1: Ps 53 (Ps 14) and 70 (Ps 40:14–18).
+
+======== u33  (2 H, 3 E)
+H1: In dem dritten Buche, das mithin später der vorhergehenden Sammlung angefügt wurde, befindet sich nur ein einziges Davidisches Gebet (Ps. 86), alles übrige wird [Assaph, Ethan und Heman] den Levitischen Sängern, die bereits im zweiten Buche auftreten, zugeschrieben.
+H2: Sehr späte Psalmen werden in dieser Sammlung sichtbar, auch Wiederholungen aus der ältern⟦1⟧⟦p034:c⟧.
+
+E1: The third book was thus added later to the preceding collection.
+E2: In it there is only a single Davidic prayer (Ps 86); all the rest is ascribed ⟨to Asaph, Ethan and Heman⟩ to the Levitical singers, who already appear in the second book.
+E3: Very late psalms become visible in this collection, and also repetitions from the older one.{1}{c}
+
+======== u34  (1 H, 1 E)
+H1: [Auch — ältern c) del.]
+
+E1: ⟨delete "also … older one", with note c.⟩
+
+======== u35  (1 H, 1 E)
+H1: Ps. 108 besteht aus Ps. 57, 8—12 und Ps. 60, 7—14 [A. c entfällt an dieser Stelle].
+
+E1: Ps 108 consists of Ps 57:8–12 and Ps 60:7–14 ⟨note c does not belong at this place⟩.
+
+======== u36  (5 H, 4 E)
+H1: Das 4. und 5. Buch, die ursprünglich wohl nur eine einzige Rolle ausgemacht haben, sondern sich in mehrfacher Rücksicht von jenen ersten drei Büchern ab.
+H2: Von Levitischen Dichtern ist in den Ueberschriften keine Spur, nur eine kleine Sammlung Davidischer Gedichte erscheint, alles übrige
+H3: — bis auf den 90. Psalm, der Moses zugeschrieben wird
+H4: — ist anonym, was in den ersten 3 Büchern fast bei keinem einzigen Stücke der Fall ist.
+H5: Diese Namenlosigkeit halte ich für ein Merkmal der Jugend, sie scheint anzudeuten, dass die Sammler nicht viel jünger als die Verfasser waren.
+
+E1: The 4th and 5th books, which originally perhaps formed only a single scroll, stand apart in several respects from those first three books.
+E2: In the headings there is no trace of Levitical poets; only a small collection of Davidic poems appears, and all the rest, except for the 90th Psalm, which is ascribed to Moses, is anonymous.
+E3: In the first 3 books this is the case with hardly a single piece.
+E4: I regard this namelessness as a mark of youth; it seems to indicate that the collectors were not much younger than the authors.
+
+======== u37  (6 H, 8 E)
+H1: In diesen beiden letzten Büchern wird auch, bis auf 2 Ausnahmen (Ps. 140 und 143), das bekannte סלה gänzlich vermisst, welches in 9 Capiteln des ersten [Ps. 3. 4. 7. 9. 20. 21. 24. 32. 39.], aber in 28 der beiden folgenden Bücher (Ps. 44. 46—50. 52. 54. 55. 57. 59—62. 66—68. 75—77. 81—85. 87—89) vorkommt, dessgleichen in dem Psalm des Habacuc (cap. 3) und zwar niemals in einem Psalm ohne musikalische Ueberschrift⟦p034:d⟧.
+H2: Vielleicht haben wir in den Sela-Psalmen die Ueberbleibsel einer ältern Sammlung, die indess auch erst später angelegt sein muss, da sich das Sela auch in jüngeren Stücken (Ps. 9. 44. 77. 85. 89)⟦1⟧ findet.
+H3: In jeder Beziehung darf man daher das 4. und 5. Buch der Psalmen als den zweiten Theil unserer Psalmen-Sammlung betrachten; wir haben darin die⟦2⟧ [Wiederholungen aus der älteren⟦p035:aa⟧ und nächst den] eigentlichen Fest- und Opfergesänge des zweiten Tempels⟦p035:b⟧, eine alphabetisch eingerichtete Gnomologie (Ps. 119), und Nachträge zu den Davidischen Gesängen.
+H4: Auch verdient es bemerkt zu werden, dass in diesem zweiten Theile nur ein einziger Psalm (142) eine jener ungewöhnlichen Bezeichnungen (משכיל) hat, die in dem ersten Theile häufiger auftreten und selbst diese wird hier noch durch das gewöhnliche תפלה erläutert.
+H5: Was endlich die Ueberschriften überhaupt betrifft, so beurkunden sie sich als in später Zeit hinzugethan, nicht nur, weil die meisten der historischen Angaben nicht passen, sondern mehr noch durch den liturgisch-musikalischen Charakter derselben, der an die späten Tempeleinrichtungen und namentlich an die Chronik erinnert⟦p035:c⟧.
+H6: Demnach dürfte die letzte Redaction der Psalmen wenig älter oder selbst noch jünger als das eben genannte Buch sein.
+
+E1: In these two last books, too, the well-known סלה [*selah*] is entirely missing, with 2 exceptions (Ps 140 and 143).
+E2: It occurs in 9 chapters of the first book ⟨Ps 3, 4, 7, 9, 20, 21, 24, 32, 39⟩, but in 28 of the two following books (Ps 44, 46–50, 52, 54, 55, 57, 59–62, 66–68, 75–77, 81–85, 87–89), and likewise in the psalm of Habakkuk (ch. 3), and never in a psalm without a musical heading.{d}
+E3: Perhaps we have in the *selah* psalms the remains of an older collection; but this collection too must have been made only later, since the *selah* is found also in younger pieces (Ps 9, 44, 77, 85, 89).{1}
+E4: In every respect, then, we may regard the 4th and 5th books of the Psalms as the second part of our collection of Psalms.
+E5: In it we have the{2} ⟨repetitions from the older one,{aa} and next to them the⟩ actual festival and sacrificial songs of the Second Temple,{b} an alphabetically arranged gnomology (Ps 119), and supplements to the Davidic songs.
+E6: It also deserves notice that in this second part only a single psalm (142) has one of those unusual designations (משכיל [*maskil*]) that occur more often in the first part, and even this one is explained here by the usual תפלה [*tefillah*, "prayer"].
+E7: Finally, as for the headings in general, they show themselves to have been added at a late time: not only because most of the historical statements do not fit, but even more through their liturgical and musical character, which recalls the late arrangements of the Temple and Chronicles in particular.{c}
+E8: Accordingly the last redaction of the Psalms may be little older than the book just named, or even younger.
+
+======== u38  (1 H, 1 E)
+H1: 27 Psalmen Mismor oder Schir, 6 Maskil, 3 Michtam, 2 Schigajon, 2 blos Lamnazeach mit Angabe des Instruments (Ps. 61, 81).
+
+E1: 27 psalms *Mizmor* or *Shir*, 6 *Maskil*, 3 *Mikhtam*, 2 *Shiggayon*, 2 only *La-menatzeaḥ* with the name of the instrument (Ps 61, 81).
+
+======== u39  (1 H, 1 E)
+H1: [del.]
+
+E1: ⟨delete.⟩
+
+======== u40  (1 H, 1 E)
+H1: [del.]
+
+E1: ⟨delete.⟩
+
+======== u41  (1 H, 1 E)
+H1: [Ps. 108 besteht aus Ps. 57, 8—12 und Ps. 60, 7—14.]
+
+E1: ⟨Ps 108 consists of Ps 57:8–12 and Ps 60:7–14.⟩ ⚠5
+
+======== u42  (1 H, 1 E)
+H1: 11 Hodu (הודו Ps. 95—100. 105. 106. 107. 118. 136), 13 Hallelujah (Ps. 111—117. 135. 146—150), 15 Stufenlieder (Ps. 120—134), von denen 5 auch Namen an der Spitze tragen [s. Mischna Succa 5, 4].
+
+E1: 11 *Hodu* הודו ["give thanks"] (Ps 95–100, 105, 106, 107, 118, 136), 13 *Hallelujah* (Ps 111–117, 135, 146–150), 15 Songs of Ascents (Ps 120–134), of which 5 also bear names at their head ⟨see Mishnah Sukkah 5:4⟩.
+
+======== u43  (2 H, 2 E)
+H1: Vgl. Ps. 92 (Sabbath), 100 (Dankopfer).
+H2: Die Zurückführungen auf David, die Korahiten, Assaph, Heman, Ethan, Jeduthun sind auch in der Chronik (I. 6, 16. 18. 24. 29. 15, 16 etc., 16, 4—7. 41. 42 [II. 20, 19]; עלמות (Ps. 46, 1) und שמינית (Ps. 6, 1. 12, 1) nur noch in der Chronik (I. 15, 20. 21); desgl. die Epiloge Ps. 41, 14. 106, 48 (Chronik I. 16, 36). למנצח in dieser Bedeutung (es kommt 55 Mal vor) ist nächst der Unterschrift am Schlusse des Habacuc nur dem Chronisten bekannt. להזכיר als liturgischer Ausdruck (Ps. 38, 1. 70, 1) findet sich nur in der Chronik (I. 17 [l. 16], 4), und שגיון (Ps. 7, 1) nur noch in der Ueberschrift des Psalms bei Habacuc (3, 1).
+
+E1: Cf. Ps 92 (Sabbath), 100 (thank offering).
+E2: The ascriptions to David, the Korahites, Asaph, Heman, Ethan and Jeduthun are also in Chronicles (1 Chr 6:16, 18, 24, 29; 15:16 etc.; 16:4–7, 41, 42 ⟨2 Chr 20:19⟩); עלמות [*alamot*] (Ps 46:1) and שמינית [*sheminit*] (Ps 6:1; 12:1) occur elsewhere only in Chronicles (2 Chr⚠6 15:20, 21); likewise the epilogues Ps 41:14; 106:48 (1 Chr 16:36). למנצח [*la-menatzeaḥ*] in this sense (it occurs 55 times) is known, apart from the subscription at the end of Habakkuk, only to the Chronicler. להזכיר [*le-hazkir*] as a liturgical term (Ps 38:1; 70:1) is found only in Chronicles (1 Chr 17 ⟨read: 16⟩, 4), and שגיון [*shiggayon*] (Ps 7:1) only in the heading of the psalm in Habakkuk (3:1).
+
+======== u44  (2 H, 3 E)
+H1: Was nun das Buch Esra betrifft, so kommt zwar in selbigem weder etwas von Propheten noch von Prophezeiungen vor; indess wird des Haggai und des Zacharia gedacht und das ganze Buch tritt gewissermassen als Fortsetzung der Bücher der Könige auf, so dass es seinem geschichtlichen Charakter nach wohl hätte zu den prophetischen Büchern gezählt werden können, zumal bei dem hohen Ansehen des Verfassers, der von Späteren sogar für eine Person mit Maleachi gehalten wurde⟦p036:a⟧.
+H2: Es könnte unter diesen Umständen die Stellung des Esra in den Kethubim einigermassen befremden.
+
+E1: As for the book of Ezra, it says nothing at all about prophets or prophecies; but Haggai and Zechariah are mentioned, and the whole book appears in a certain sense as a continuation of the books of Kings.
+E2: So by its historical character it could well have been counted among the prophetic books, especially given the high standing of its author, whom later writers even took to be one and the same person as Malachi.{a}
+E3: Under these circumstances the place of Ezra among the Ketuvim could seem somewhat strange.
+
+======== u45  (1 H, 2 E)
+H1: Targum Maleachi 1, 1. Megilla f. 15 a, namentlich von R. Josua b. Corcha [l. Korcha] und R. Nachman.
+
+E1: Targum Malachi 1:1.
+E2: Megillah 15a, namely by R. Joshua b. Corcha ⟨read: Korcha⟩ [R. Joshua ben Korḥa] and R. Naḥman.
+
+======== u46  (3 H, 4 E)
+H1: Hier dürfte der Einwurf gemacht werden, dass die jetzige Klassificirung der Hagiographischen Bücher erst eine spätere sei, dass wir nicht wüssten, was man etwa unter den Hasmonäern zu den Propheten gezählt habe, und dass sogar Philo und Josephus⟦p036:b⟧ namentlich Esra, letzterer sogar Esther, Daniel und die Chronik zu den prophetischen Schriften zu zählen scheinen.
+H2: Hiergegen ist folgendes in Erwägung zu ziehen: Weder Philo noch Josephus theilen ein authentisches Verzeichniss der heiligen Schriften mit.
+H3: Ersterer bedient sich, so wie die neutestamentlichen und ältesten jüdischen Autoren, ohne weiteren Unterschied jedes biblischen Buches, dessen Inhalt in seine Darstellung gehört, und seine stilistischen Ausschmückungen bei der Anführung jener Bücher beweisen für ihre Stellung und Autorität nicht das Mindeste.
+
+E1: Here one might object that the present classification of the books of the Ketuvim is a later one; that we do not know what was counted among the Prophets, for example, under the Hasmoneans; and that even Philo and Josephus{b} seem to count Ezra in particular, and the latter even Esther, Daniel and Chronicles, among the prophetic writings.
+E2: Against this the following must be considered.
+E3: Neither Philo nor Josephus gives an authentic list of the holy scriptures.
+E4: The former, like the New Testament authors and the oldest Jewish authors, uses every biblical book whose content belongs in his account, without further distinction, and his stylistic embellishments when he cites those books prove nothing at all about their place and their authority.
+
+======== u47  (2 H, 1 E)
+H1: s. die Stellen bei Eichhorn l. l. Th.
+H2: 1. S. 87—99, 105—125.
+
+E1: See the passages in Eichhorn, loc. cit., part 1, pp. 87–99, 105–125.
+
+======== u48  (6 H, 4 E)
+H1: So wird z. B. das erste Buch der Könige mehrmals angeführt, stets ohne weiteren Beisatz, während es von dem ersten Buche Samuel
+H2: — welches mit jenem damals in Alexandrien als Ein Werk betrachtet wurde
+H3: — heisst: „wie die heilige Schrift sagt“.
+H4: David, [der schon in der Bibel als gottbegeistert, Mann Gottes und dergl. vorkommt] wird von Philo ein Prophet, ein Freund Mosis genannt; darf man hieraus schliessen, dass damals die Psalmen zu den Propheten gereihet worden seien?
+H5: Eben so wenig, als man behaupten wird, der Targumist der Psalmen habe dieses Buch als einen Theil der Propheten gekannt, weil er hin und wieder (z. B. Ps. 103, 1) einen Davidischen Psalm mittelst Prophezeiung verkündet nennt.
+H6: Und gerade die Psalmen zählt Josephus ausdrücklich zu den nicht-prophetischen Schriften.
+
+E1: Thus, for example, he cites the first book of Kings several times, always without any addition, while of the first book of Samuel, which at that time in Alexandria was regarded as one work together with Kings, he says: "as the holy scripture says".
+E2: David ⟨who already in the Bible appears as inspired by God, a man of God and the like⟩ is called by Philo a prophet, a friend of Moses; may one conclude from this that the Psalms were placed among the Prophets at that time?
+E3: No more than one will claim that the targumist of the Psalms knew this book as a part of the Prophets because now and then (for example Ps 103:1) he calls a psalm of David proclaimed through prophecy.
+E4: And it is precisely the Psalms that Josephus expressly counts among the non-prophetic writings.
+
+======== u49  (4 H, 4 E)
+H1: Josephus, um den Römern die Glaubwürdigkeit der alten israelitischen Geschichte darzuthun, bemerkt, dass von Moses Tod bis auf Artaxerxes (Langhand), die nach Mose lebenden Propheten die Ereignisse in 13 Büchern aufgezeichnet haben.
+H2: Die übrigen 4 Bücher (Psalter, Sprüche, Koheleth, hohes Lied) enthielten Hymnen und Lebensregeln.
+H3: Offenbar will Josephus den gesammten historischen Inhalt der heiligen Schriften als prophetisch geltend machen; die nicht historischen Bücher werden von ihm entweder ganz mit Stillschweigen übergangen oder nur kurz erwähnt.
+H4: Er bemerkt selber, dass seit Artaxerxes keine ordentliche Prophetenfolge war, und blos weil er die heiligen historischen Bücher für älter als jene Zeit hielt, klassificirte er sie sammt und sonders unter die Propheten [⟦p037:a⟧].
+
+E1: Josephus, in order to show the Romans the credibility of the ancient history of Israel, remarks that from the death of Moses to Artaxerxes (Longimanus) the prophets who lived after Moses recorded the events in 13 books.
+E2: The remaining 4 books (Psalms, Proverbs, Ecclesiastes, Song of Songs) contained hymns and rules of life.
+E3: Clearly Josephus wants to claim the whole historical content of the holy scriptures as prophetic; the non-historical books he either passes over in complete silence or mentions only briefly.
+E4: He himself remarks that since Artaxerxes there was no proper succession of prophets, and only because he held the holy historical books to be older than that time did he class them all together among the Prophets ⟨{a}⟩.
+
+======== u50  (1 H, 1 E)
+H1: [Inwiefern Josephus *alle* heiligen Bücher prophetisch nennt, vergl. Bretschneider capita theol. jud. p. 8 ff. Hartmann die enge Verbindung S. 21 ff. 31 ff. Siehe Sirach 39, 1.]
+
+E1: ⟨On the extent to which Josephus calls *all* the holy books prophetic, cf. Bretschneider, *Capita theologiae Judaeorum*, p. 8 ff.; Hartmann, *Die enge Verbindung*, p. 21 ff., 31 ff. See Sirach 39:1.⟩
+
+======== u51  (1 H, 2 E)
+H1: Dahingegen kann schon vor Josephus, zur Zeit des Jonathan ben Uṣiel, weder Esra, noch Daniel, noch die Chronik zu den Propheten gezählt worden sein, da die Jonathansche Uebersetzung zu den 8 prophetischen Büchern oft von den Alten erwähnt wird und noch vorhanden ist, während ein Targum jener 3 Bücher, nicht nur ein Jonathansches [⟦p037:b⟧] sondern überhaupt ein Targum, dem ganzen Alterthume völlig fremd war, und nur über die Chronik ist in späterer Zeit eins angefertigt worden.
+
+E1: On the other hand, even before Josephus, in the time of Jonathan ben Uzziel, neither Ezra nor Daniel nor Chronicles can have been counted among the Prophets.
+E2: For Jonathan's translation of the 8 prophetic books is often mentioned by the ancients and still exists, while a Targum of those 3 books, not only one by Jonathan ⟨{b}⟩ but any Targum at all, was completely unknown to all antiquity; only for Chronicles was one made at a later time.
+
+======== u52  (1 H, 1 E)
+H1: [S. Megilla 3 a, dass Jonathan kein Targum der Kethubim geliefert, weil Messias darin bestimmt; dies geht offenbar auf Daniel.]
+
+E1: ⟨See Megillah 3a: Jonathan did not produce a Targum of the Ketuvim because [the time of] the Messiah is fixed in it; this clearly refers to Daniel.⟩
+
+======== u53  (1 H, 1 E)
+H1: [Vor der Zerstörung des Tempels galten Esra, Daniel und die Chronik gleich Hiob als hagiographische Schriften⟦p037:c⟧.] Wenn übrigens (ausser Ruth und den Klageliedern, deren Stellung schon früh schwankte und die bald, in Folge des liturgischen Gebrauchs, unter die 5 Megilloth und so unter die Kethubim gestellt wurden) je ein Buch in später Zeit dislocirt wurde, so hätte man eher die Versetzung von Esra (und wohl auch von Daniel und der Chronik) aus den Kethubim in die Propheten als das Umgekehrte erwarten dürfen.
+
+E1: ⟨Before the destruction of the Temple, Ezra, Daniel and Chronicles were regarded, like Job, as writings of the Ketuvim.{c}⟩ Moreover, if any book was moved to another place at a late time (apart from Ruth and Lamentations, whose place wavered early and which, as a result of their liturgical use, were soon put among the 5 Megillot and so among the Ketuvim), one would rather have expected Ezra (and probably also Daniel and Chronicles) to be moved from the Ketuvim to the Prophets than the reverse.
+
+======== u54  (1 H, 1 E)
+H1: [S. Mischna Joma 1 gegen Ende.]
+
+E1: ⟨See Mishnah Yoma 1, toward the end.⟩
+
+======== u55  (4 H, 4 E)
+H1: Allein bei einer sorgfältigern Betrachtung unseres Esra werden eigene, auffallende Erscheinungen sichtbar.
+H2: Schon ältere Forscher haben auf Theile dieses Buches, die durchaus nicht von Esra oder Nehemia herrühren können, aufmerksam gemacht, und dieselben als Interpolationen oder Einschaltungen späterer Verfasser betrachtet, ohne doch über die eigentliche Oekonomie des Werkes ins Reine zu kommen.
+H3: Gleich der Anfang erregt durch seine Identität mit dem Schlusse der Chronik besondere Aufmerksamkeit, und das ganze 3. Capitel Verdacht durch ausserordentliche Aehnlichkeit mit dem Stil und den Lieblingsmeldungen eben dieses Buches; dasselbe gilt von den letzten 4 Versen des 6. Capitels.
+H4: In den ersten 11 Versen des 7. Capitels ist von Esra in der dritten Person und auf eine Weise die Rede, die nicht ihn zum Urheber haben kann; Gleiches findet in der ersten Hälfte des 10. Capitels statt, anderer unwahrscheinlicher Dinge zu geschweigen.
+
+E1: But a more careful study of our Ezra brings to light peculiar and striking features.
+E2: Earlier scholars have already drawn attention to parts of this book that cannot possibly come from Ezra or Nehemiah, and have regarded them as interpolations or insertions by later authors, without, however, reaching clarity about the real structure of the work.
+E3: The very beginning draws special attention by being identical with the end of Chronicles, and the whole of chapter 3 arouses suspicion by its extraordinary likeness to the style and the favourite reports of that very book; the same holds for the last 4 verses of chapter 6.
+E4: In the first 11 verses of chapter 7 Ezra is spoken of in the third person and in a way that cannot have him as its author; the same is the case in the first half of chapter 10, to say nothing of other improbable things.
+
+======== u56  (4 H, 3 E)
+H1: Im 8. und 9. Capitel des Nehemia werden Begebenheiten, die bereits früher (Esra c. 3 und c. 9) und zum Theil aus einer ganz andern Zeit vorkommen, mit Ausschmückungen wiederholt, und gegen die wahre Geschichte Esra und Nehemia als gleichzeitig und gemeinschaftlich handelnd aufgeführt.
+H2: Im 11. und 12. Capitel stösst man theils auf dieselben Fehler (12, 26. 36), theils auf ungehörige Einschiebsel (11, 3 etc.) und endlich auf Geschlechtsregister (12, 10 etc., 22 etc.) und Notizen, die einer spätern Zeit, als in der Nehemia blühete, angehören.
+H3: Das 13. Capitel steht mit sich selbst (Vers 3 mit 23) in Widerspruch und der Anfang desselben erscheint nach Esra 9 und Neh.
+H4: 9, 2 sogar überflüssig.
+
+E1: In chapters 8 and 9 of Nehemiah, events that occur earlier (Ezra ch. 3 and ch. 9), and in part from an entirely different time, are repeated with embellishments, and, against true history, Ezra and Nehemiah are presented as contemporaries acting together.
+E2: In chapters 11 and 12 one meets partly the same errors (12:26, 36), partly inserted passages that do not belong there (11:3 etc.), and finally genealogies (12:10 etc., 22 etc.) and notices that belong to a later time than the one in which Nehemiah flourished.
+E3: Chapter 13 contradicts itself (verse 3 with 23), and its beginning even seems superfluous after Ezra 9 and Neh 9:2.
+
+======== u57  (3 H, 5 E)
+H1: Anderntheils finden sich wiederum Stücke, die, wenn auch mit Esra gleichzeitig, ihm doch abgesprochen werden müssen.
+H2: Esra c. 2. muss älter als Esra sein: möglich, dass er dasselbe in sein Buch mit aufgenommen, allein Nehemia sagt nichts davon, sondern führt es (7, 5) als Geschlechts-Verzeichniss an.
+H3: Die in Esra cap. 4 bis 7 befindlichen aramäischen Stücke sind gleichfalls älter als Esra; doch selbst zugegeben, dass dieser sie in seine Erzählung einrückte, ist doch nicht abzusehen, weshalb er diese Erzählung (4, 24. 5, 1—5. 6, 13—28) mitunter auch in aramäischer Sprache fortführt, oder er müsste auch diese einem ältern Berichterstatter nachschreiben, was freilich der Ausdruck אמרנא „wir sagten“ (5, 4) wahrscheinlich macht.
+
+E1: On the other hand there are again pieces that, though contemporary with Ezra, must nevertheless be denied to him.
+E2: Ezra ch. 2 must be older than Ezra.
+E3: It is possible that he took it into his book, but Nehemiah says nothing of this; he cites it (7:5) as a genealogical register.
+E4: The Aramaic pieces in Ezra ch. 4 to 7 are likewise older than Ezra.
+E5: But even granted that he inserted them into his narrative, one cannot see why he at times (4:24; 5:1–5; 6:13–28⚠7) also continues this narrative in Aramaic, unless he had to copy this too from an older reporter; the expression אמרנא [*amarna*] "we said" (5:4) does indeed make this probable.
+
+======== u58  (1 H, 2 E)
+H1: Demnach würde dem Esra in dem nach ihm benannten Buche höchstens der achte Theil gehören, und das übrige unter ältere und jüngere Schriftsteller, vorzüglich Nehemia, zu vertheilen sein, so dass wir anstatt Interpolationen im Esra vielmehr ein Buch von unbekannter Zeit und unbekannten Verfassern haben würden, in dem sich wenige Fragmente des Esra eingeschaltet finden.
+
+E1: Accordingly, at most an eighth part of the book named after him would belong to Ezra, and the rest would have to be divided among older and younger writers, chiefly Nehemiah.
+E2: So instead of interpolations in Ezra we would rather have a book of unknown date and unknown authors, in which a few fragments of Ezra are found inserted.
+
+======== u59  (5 H, 3 E)
+H1: Diesen gordischen Knoten aber löst der eine Ausspruch: dass wir die *Chronik* und das *Buch Esra* als zwei zusammengehörige Theile *eines und desselben Werkes* ansehen.
+H2: Wir haben alsdann in dem Buche Esra gleichfalls den Chronisten vor uns, mit seinen Berichten von Volksversammlungen, Festesfeierlichkeiten und Gesetzes-Vorlesungen, seinen Lobpreisungen der Leviten und insonderheit der Sänger, mit seiner ausserordentlichen Fürsorge für die Opfer-Ordnungen, seiner Vorliebe für Geschlechtstafeln, seinen Uebertreibungen in Zahlen, seinen Anführungen des Pentateuch und der Psalmen, seiner historischen Unwissenheit, seinem ausschmückenden Stil und den ihm eigenen Wortformen.
+H3: Diese Merkmale der Feder des Chronisten lassen sich in den als spätere Theile des Esra bezeichneten Stellen
+H4: — während die echten ganz davon frei sind
+H5: — in folgender Art nachweisen:
+
+E1: But this Gordian knot is cut by one statement: that we regard *Chronicles* and *the book of Ezra* as two parts, belonging together, of *one and the same work*.
+E2: We then have the Chronicler before us in the book of Ezra as well, with his reports of popular assemblies, festive celebrations and readings of the Torah, his praises of the Levites and especially of the singers, his extraordinary care for the orders of sacrifice, his fondness for genealogical tables, his exaggerations in numbers, his citations of the Pentateuch and the Psalms, his historical ignorance, his embellishing style and the word forms peculiar to him.
+E3: These marks of the Chronicler's pen can be shown in the following way in the passages that have been described as later parts of Ezra, while the genuine ones are entirely free of them:
+
+======== u60  (3 H, 5 E)
+H1: Das erste Capitel des Esra beginnt mit den Schlussworten der Chronik; dieser Schluss aber reicht nur bis in die Mitte des 3. Verses, unterbricht sogar den Zusammenhang, so dass wir in jedem Falle Vers 1 bis 3 dem Chronisten zuschreiben müssen, auch ist die Art der Bekanntmachung des Cyrus gegen die echten Quellen.
+H2: In dem fortlaufenden Berichte erkenne ich keinen verschiedenen Verfasser, die ganze Erzählung ist ein Auszug aus Esra 5, 13—16, 6, 3—5. Die Zahlen Vers 9—11, welche die Menge der kostbaren Geräthe angeben, sind wohl übertrieben, wenigstens die Angabe von 5400 Gefässen (Vers 11).
+H3: Der dem Chronisten eigene substantivische Gebrauch des Infinitivs⟦p039:a⟧ findet sich Vers 6 und Vers 11.
+
+E1: The first chapter of Ezra begins with the closing words of Chronicles; but this ending reaches only to the middle of verse 3 and even breaks the connection, so that in any case we must ascribe verses 1 to 3 to the Chronicler.
+E2: Moreover, the manner of Cyrus's proclamation goes against the genuine sources.
+E3: In the narrative that follows I see no different author; the whole account is an extract from Ezra 5:13–16, 6:3–5.
+E4: The numbers in verses 9–11, which give the quantity of the precious vessels, are probably exaggerated, at least the figure of 5400 vessels (verse 11).
+E5: The substantival use of the infinitive that is peculiar to the Chronicler{a} is found in verse 6 and verse 11.
+
+======== u61  (2 H, 4 E)
+H1: I. Chron. 5, 20. 1. 23, 31. 25, 3. II.
+H2: 31, 19. 33, 19. [Vgl. 1, 28.]
+
+E1: 1 Chr 5:20.
+E2: 1.⚠8 23:31. 25:3.
+E3: 2 Chr 31:19.
+E4: 33:19. ⟨Cf. 1:28.⟩
+
+======== u62  (3 H, 3 E)
+H1: Das 3. Capitel beginnt mit einer allgemeinen Volksversammlung in Jerusalem; eine solche veranstaltet der Chronist⟦p039:b⟧, wenn er von Bundschliessungen des Mosaischen Gesetzes erzählt, die niemals stattgefunden haben.
+H2: Im zweiten und dritten Verse wird der Pentateuch citirt.
+H3: Nächst zwei dergleichen Anführungen im Buche der Könige⟦p040:a⟧, einigen in dem spät verfassten Josua⟦p040:b⟧ und zwei allgemeinen Hinweisungen, die bei dem ächten Nehemia vorkommen⟦p040:c⟧, ist nur der Chronist⟦p040:d⟧ an solchen Citaten reich und dasselbe ist mit den unächten Stücken des Buches Esra der Fall⟦p040:e⟧.
+
+E1: Chapter 3 begins with a general popular assembly in Jerusalem; the Chronicler arranges such an assembly{b} when he tells of covenants made for the Mosaic law that never took place.
+E2: In the second and third verses the Pentateuch is cited.
+E3: Apart from two such citations in the book of Kings,{a} some in the late-composed Joshua{b} and two general references that occur in the genuine Nehemiah,{c} only the Chronicler{d} is rich in such quotations, and the same is the case with the spurious pieces of the book of Ezra.{e}
+
+======== u63  (1 H, 2 E)
+H1: II. Chron. 15, 9. 20, 4. 30, 5. 13.
+
+E1: 2 Chr 15:9.
+E2: 20:4. 30:5, 13.
+
+======== u64  (1 H, 2 E)
+H1: Reg. I. 2, 3. II. 14, 6.
+
+E1: 1 Kgs 2:3.
+E2: 2 Kgs 14:6.
+
+======== u65  (1 H, 1 E)
+H1: Jos. 1, 8. 8, 34. 31. 23, 6.
+
+E1: Josh 1:8. 8:34, 31. 23:6.
+
+======== u66  (1 H, 1 E)
+H1: Neh. 10, 35. 37 (בתורה).
+
+E1: Neh 10:35, 37 (בתורה ["in the Torah"]).
+
+======== u67  (2 H, 4 E)
+H1: Chr. I. 16, 40. II.
+H2: 23, 18. 25, 4. 30, 5. 18. 31, 3. 35, 12. 26.
+
+E1: 1 Chr 16:40.
+E2: 2 Chr 23:18.
+E3: 25:4. 30:5, 18.
+E4: 31:3. 35:12, 26.
+
+======== u68  (2 H, 2 E)
+H1: Esra 3, 2. 4. Neh.
+H2: 8, 14. 15. 10, 35. 13, 1.
+
+E1: Ezra 3:2, 4.
+E2: Neh 8:14, 15. 10:35. 13:1.
+
+======== u69  (3 H, 3 E)
+H1: Vers 3 erinnert der Ausdruck [כי באימה und das] עמי הארצות an den Chronisten⟦p040:f⟧, obwohl auch an den echten Esra (9, 1. 2. 11); jedoch darf nicht ausser Acht gelassen werden, dass gerade bei dem Chronisten eine Verbindung zweier Pluralformen, die dem feinen Sprachgebrauche widerstreitet, üblich ist⟦p040:g⟧.
+H2: Von der im 4. Verse gedachten Feier wird weiter unten die Rede sein.
+H3: Das Wort רשיון (Vers 7) erinnert an צרכך (Chron. II. 2, 15); beides sind späte Ausdrücke.
+
+E1: In verse 3 the expression ⟨כי באימה [*ki be-eimah*, "for in fear"] and the⟩ עמי הארצות [*ammei ha-aratzot*, "the peoples of the lands"] recalls the Chronicler,{f} although it also recalls the genuine Ezra (9:1, 2, 11); yet it must not be overlooked that precisely with the Chronicler a combination of two plural forms, which goes against refined usage, is common.{g}
+E2: The celebration mentioned in verse 4 will be discussed below.
+E3: The word רשיון [*rishyon*, "permission"] (verse 7) recalls צרכך [*tzorkekha*, "your need"] (2 Chr 2:15); both are late expressions.
+
+======== u70  (2 H, 1 E)
+H1: [I. Chron. 7, 23 כי ברעה.] II.
+H2: Chr. 13, 9. 17, 10.
+
+E1: ⟨1 Chr 7:23: כי ברעה ["for in misfortune"].⟩ 2 Chr 13:9. 17:10.
+
+======== u71  (1 H, 1 E)
+H1: גבורי חילים Chron. I. 7, 5. 7. 11. 40.
+
+E1: גבורי חילים [*gibborei ḥayalim*, "mighty men of valour"], 1 Chr 7:5, 7, 11, 40.
+
+======== u72  (6 H, 7 E)
+H1: Vers 8 etc. wird das Tempelamt der Leviten und insonderheit der Sänger (נַצֵּחַ) aus Assaphs Familie auf dieselbe Weise herausgehoben, als wir dies in der Chronik gewohnt sind⟦p040:h⟧, so wie denn auch der Chronik die Anführung von Lob-Psalmen⟦p040:i⟧, der Ausdruck הלל והודות⟦p040:k⟧ und מצלתים⟦p040:l⟧ und die gleiche Berufung auf David⟦p040:m⟧ eigen ist.
+H2: Die grossen Freudenbezeugungen des Volkes (V. 11—13), namentlich bei Tempel- und Sänger-Feierlichkeiten, sind ein Lieblings-Artikel bei dem Chronisten⟦p040:n⟧.
+H3: Endlich ist der erwähnte Gebrauch der Infinitiv-Form auch in diesem Capitel (Vers 11) sichtbar.
+H4: Der Abschnitt Esra c. 6, 19 bis c. 7, 11, worin vier mal Esra citirt wird, fängt mit einer Passahfeier an (wovon unten ein Mehreres), deren begleitende Umstände zur Lobpreisung der Leviten, stark an den Bericht des Chronisten von der Feier unter Hiskia⟦p041:a⟧ erinnern.
+H5: Im 21. Verse mahnt uns das לדרש לה׳ wiederum an die Chronik.
+H6: In den ältesten Schriften heisst dieser Ausdruck: Gott (den Priester, den Propheten) anfragen [⟦1⟧], die Anfangs seltnere bildliche Bedeutung „des Strebens, nach den göttlichen Vorschriften zu wandeln, und eines solchen Wandels selber“, wird bei den nachexilischen Schriftstellern gewöhnlich und zuerst bei dem Chronisten finden wir sie im alltäglichen, prosaischen Gebrauche.
+
+E1: In verse 8 etc. the Temple office of the Levites, and especially of the singers (נַצֵּחַ [*natze'aḥ*, "to lead"]) of Asaph's family, is brought out in the same way as we are used to in Chronicles;{h} and the citation of psalms of praise,{i} the expressions הלל והודות [*hallel ve-hodot*, "praise and thanksgiving"]{k} and מצלתים [*metziltayim*, "cymbals"]{l} and the same appeal to David{m} are likewise peculiar to Chronicles.
+E2: The great expressions of joy by the people (verses 11–13), especially at celebrations of the Temple and of the singers, are a favourite topic of the Chronicler.{n}
+E3: Finally, the use of the infinitive form mentioned above is also visible in this chapter (verse 11).
+E4: The section Ezra 6:19 to 7:11, in which Ezra is cited four times, begins with a Passover celebration (more on this below); its accompanying circumstances, down to the praise of the Levites, strongly recall the Chronicler's account of the celebration under Hezekiah.{a}
+E5: In the 21st verse the phrase לדרש לה׳ [*lidrosh la-Shem*, "to seek the Lord"] again reminds us of Chronicles.
+E6: In the oldest writings this expression means: to inquire of God (of the priest, of the prophet) ⟨{1}⟩.
+E7: The figurative meaning, rare at first, "of striving to walk according to the divine precepts, and of such a walk itself", becomes common in the post-exilic writers, and in the Chronicler we find it for the first time in everyday, prosaic use.
+
+======== u73  (2 H, 5 E)
+H1: Chron. 1. 6, 24. 15, 17. 19. 16, 5. 7. 37. 25, 1. 2. 9. II.
+H2: 5, 12. 20, 14. 29, 13. 30. 35, 15.
+
+E1: 1 Chr 6:24.
+E2: 15:17, 19. 16:5, 7, 37.
+E3: 25:1, 2, 9.
+E4: 2 Chr 5:12.
+E5: 20:14. 29:13, 30. 35:15.
+
+======== u74  (2 H, 4 E)
+H1: I. 16, 8—36. 41. II.
+H2: 5, 13. 7, 3. 6. 20, 21. Vergl. I. 29, 10.
+
+E1: 1 Chr 16:8–36, 41.
+E2: 2 Chr 5:13.
+E3: 7:3, 6. 20:21.
+E4: Cf. 1 Chr 29:10.
+
+======== u75  (1 H, 2 E)
+H1: II. Chron. 5, 13. 7, 3. 6. I. 23, 30.
+
+E1: 2 Chr 5:13.
+E2: 7:3, 6. 1 Chr 23:30.
+
+======== u76  (2 H, 4 E)
+H1: I. 13, 8. 15, 16. 19. 28. 16, 5. 42. 25, 1. 6. II.
+H2: 5, 12. 13. 29, 25.
+
+E1: 1 Chr 13:8.
+E2: 15:16, 19, 28.
+E3: 16:5, 42. 25:1, 6.
+E4: 2 Chr 5:12, 13. 29:25.
+
+======== u77  (2 H, 3 E)
+H1: I. Chr. 9, 22. 25, 6. II.
+H2: 8, 14. 23, 18. 29, 25. 35, 4 (wo sogar Davids Schriften citirt werden), 15.
+
+E1: 1 Chr 9:22.
+E2: 25:6. 2 Chr 8:14.
+E3: 23:18. 29:25. 35:4 (where even David's writings are cited), 15.
+
+======== u78  (1 H, 3 E)
+H1: II. Chr. 15, 15. 20, 27. 23, 18. 29, 30. 30, 21. 26. [שמח שמחה גדולה ausser I. Reg. 1, 40 nur noch bei Jona, dem Chronisten und älteren Baraitha’s (Kidduschin 66 a, Aboth R. Nathan c. 1 gegen Ende, 2 Mitte. Megilla 13 b, [בשמחה רבה im Abendgebet der Geula, ומשמחתך ששמחת im Frühgebet], auch in der Geschichte bei Tanchuma 86 d oben, שמח שמחה רבה Midrasch bei חמדת ימים I 92 b].
+
+E1: 2 Chr 15:15.
+E2: 20:27. 23:18. 29:30.
+E3: 30:21, 26. ⟨שמח שמחה גדולה ["he rejoiced with great joy"]: besides 1 Kgs 1:40, only in Jonah, in the Chronicler and in older baraitot (Kiddushin 66a; Avot de-Rabbi Natan ch. 1, toward the end, ch. 2, middle. Megillah 13b; ⟨בשמחה רבה ["with much joy"] in the evening prayer of the Ge'ulah [the blessing of redemption], ומשמחתך ששמחת ⚠9 in the morning prayer⟩; also in the story in *Tanḥuma* 86d, top; שמח שמחה רבה ["he rejoiced with much joy"], a midrash in חמדת ימים [*Ḥemdat Yamim*] I 92b⟩.
+
+======== u79  (1 H, 1 E)
+H1: II. Chron. 30, 15—25.
+
+E1: 2 Chr 30:15–25.
+
+======== u80  (1 H, 1 E)
+H1: befragen.
+
+E1: to consult.
+
+======== u81  (4 H, 4 E)
+H1: Vers 22. beschreibt abermals eine „Freude“ bei der Passahfeier; eben daselbst wird der König von Persien
+H2: — der Vers 14 in dem aramäischen Actenstücke richtig bezeichnet wird
+H3: — „König von Assur“⟦p041:b⟧ genannt, und erinnert dies an [jüngeren Sprachgebrauch, besonders an] II.
+H4: Chron. 33, 11. Die Geschlechtstafel 7, 1—5 stimmt fast mit der I. Chron. 6, 35—38 überein, aber nicht mit ib. 5, 34—37; hieraus erhellt, dass die Uebereinstimmung des Geistes und der Ausdrücke hier mehr zu beachten ist, als ein Widerspruch in Namen und Zahlen, der bei dem compilirenden Chronisten gewöhnlich ist⟦p041:c⟧.
+
+E1: Verse 22 again describes a "joy" at the Passover celebration.
+E2: In the same place the king of Persia, who is correctly named in verse 14 in the Aramaic document, is called "king of Assur",{b} and this recalls ⟨later usage, especially⟩ 2 Chr 33:11.
+E3: The genealogy 7:1–5 agrees almost entirely with 1 Chr 6:35–38, but not with ibid. 5:34–37.
+E4: From this it is clear that the agreement of spirit and of expressions matters more here than a contradiction in names and numbers, which is usual with the compiling Chronicler.{c}
+
+======== u82  (1 H, 1 E)
+H1: Dass *Assur* (אשור) bei den jüngeren biblischen Schriftstellern *Syrien* bedeute, beweist Hitzig l. l. S. 98 etc. [f. dass — etc. l. Vergl. Winer bibl. Realwb. 2. Aufl. S. 117.]
+
+E1: That *Assur* (אשור) means *Syria* in the later biblical writers is proved by Hitzig, loc. cit., p. 98 etc. ⟨For "That … etc." read: Cf. Winer, *Biblisches Realwörterbuch*, 2nd ed., p. 117.⟩
+
+======== u83  (1 H, 1 E)
+H1: Gegen *de Wette*, Beiträge S. 48.
+
+E1: Against *de Wette*, *Beiträge*, p. 48.
+
+======== u84  (4 H, 5 E)
+H1: Die Lobeserhebungen Esra’s (V. 6. 10. 11) können nicht blos nicht diesem Manne, sondern selbst nicht einmal seiner Zeit angehören, da sie (V. 11) eine Erläuterung des Ausdrucks ספר geben, die obendrein unrichtig ist.⟦2⟧ Das Wort בקשה (V. 6) kommt nur noch im Buche Esther, המעלה (V. 9) nur noch in der Chronik (I. 17, 17) vor.
+H2: Ist letzteres Wort ein Infinitiv, so erinnert es an die ähnlichen Formen des Chronisten⟦p041:d⟧.
+H3: Vers 7 werden nach den Israeliten Priester und Leviten und vor den Nethinim, „die Sänger und die Wächter“, wie in der Chronik oft, aufgeführt.
+H4: V. 10 hat die Phrase: לדרש את תורת ה׳ und sogar nach dem Periodenbau von Chronik II. 30, 19.
+
+E1: The praises of Ezra (vv. 6, 10, 11) not only cannot belong to this man, but cannot even belong to his time, since they (v. 11) give an explanation of the expression ספר [*sofer*, "scribe"] that is, moreover, incorrect.{2}
+E2: The word בקשה [*bakkashah*, "request"] (v. 6) occurs elsewhere only in the book of Esther, and המעלה [*ha-ma'alah*, "the going up"] (v. 9) only in Chronicles (1 Chr 17:17).
+E3: If the latter word is an infinitive, it recalls the similar forms of the Chronicler.{d}
+E4: In verse 7, after the Israelites, the priests and Levites and, before the Nethinim, "the singers and the gatekeepers" are listed, as often in Chronicles.
+E5: Verse 10 has the phrase לדרש את תורת ה׳ [*lidrosh et torat ha-Shem*, "to seek the Torah of the Lord"], and even in the sentence structure of 2 Chr 30:19.
+
+======== u85  (1 H, 1 E)
+H1: f. die — ist l. einem jüngeren Sprachgebrauch (ספר lehren) gehört.
+
+E1: for "that is, moreover, incorrect": "that belongs to a later usage (ספר, "to teach")".
+
+======== u86  (1 H, 1 E)
+H1: I. Chron. 6, 16. II. 8, 16.
+
+E1: 1 Chr 6:16; 2 Chr 8:16.
+
+======== u87  (3 H, 4 E)
+H1: Das Stück cap. 10, 1—17, gehört dem Chronisten; Esra wird in demselben sechs mal citirt, auch hat der Chronist ohne Zweifel Esranische Nachrichten benutzt.
+H2: Zu Anfang dieses Capitels wird von dem heftigen Weinen der Zuschauer berichtet, und V. 6 begiebt sich Esra in das Gemach des Jehochanan ben Eljaschib, obgleich dieser Hohepriester lange nach Nehemia lebte⟦p042:a⟧.
+H3: Das Wort מרעיד (V. 9) ist nur noch in dem spätesten Stücke des⟦1⟧ Daniel (10, 11) zu finden.
+
+E1: The piece 10:1–17 belongs to the Chronicler.
+E2: Ezra is cited six times in it, and the Chronicler no doubt used reports about Ezra.
+E3: At the beginning of this chapter the violent weeping of the onlookers is reported, and in v. 6 Ezra goes into the chamber of Jehohanan son of Eliashib, although this high priest lived long after Nehemiah.{a}
+E4: The word מרעיד [*mar'id*, "trembling"] (v. 9) is found elsewhere only in the latest piece of{1} Daniel (10:11).
+
+======== u88  (1 H, 1 E)
+H1: Nehem. 12, 22. 23.
+
+E1: Neh 12:22, 23.
+
+======== u89  (1 H, 1 E)
+H1: [dem — des, del.]
+
+E1: ⟨delete "the latest piece of".⟩
+
+======== u90  (2 H, 3 E)
+H1: Nehem. 7, 73 bilden die 6 Schlussworte den Anfang einer die nächstfolgenden beiden Capitel umfassenden Erzählung, welche nach Esra c. 3, 1—3 und c. 9 gearbeitet ist, theils schon Erzähltes ausschmückend, theils von Esra und Nehemia das schon von Serubabel berichtete wiederholend.
+H2: Der Inhalt dieser beiden Capitel verbreitet sich über folgende Gegenstände: 1) Vorlesung des Gesetzes durch Esra, 2) Feier des Laubhüttenfestes, 3) Busstag bei Gelegenheit der Ausstossung fremder Frauen, 4) Gebet der Leviten.
+
+E1: In Neh 7:73 the 6 closing words form the beginning of a narrative that covers the next two chapters.
+E2: It is modelled on Ezra 3:1–3 and ch. 9, partly embellishing what has already been told, partly repeating about Ezra and Nehemiah what had already been reported about Zerubbabel.
+E3: The content of these two chapters covers the following subjects: 1) the reading of the Torah by Ezra, 2) the celebration of Sukkot, 3) a day of penitence on the occasion of the expulsion of the foreign wives, 4) the prayer of the Levites.
+
+======== u91  (4 H, 3 E)
+H1: Der ganze Ton, ja jede Reihe dieser Beschreibung erinnert an den Verfasser der Chronik; verdächtig wird sie aber hauptsächlich dadurch, dass Nehemia von diesen Geschichten, die dem echten Esra so wie dem echten Nehemia sogar widersprechen, nichts weiss, obwohl ihn der Berichterstatter zum Collegen des Esra gemacht hat, und dass aus der Erzählung die Nachahmung und das Unterschieben sichtbar horvortritt.
+H2: Wie überall bei dem Chronisten wird der Leser auch hier mit Volksversammlungen (8, 1) agirenden Leviten (8, 4. 7. 9. 11. 13. 9, 4. 5), grosser Festesfreude (8, 17. 12) und der Beschreibung Mosaischer Festfeier (8, 14—18), wie sie seit undenklicher Zeit
+H3: — hier seit Josua
+H4: — nicht stattgefunden habe⟦p042:b⟧, unterhalten.
+
+E1: The whole tone, indeed every line of this description, recalls the author of Chronicles.
+E2: But it becomes suspect chiefly because Nehemiah knows nothing of these stories, which even contradict the genuine Ezra as well as the genuine Nehemiah, although the narrator has made him Ezra's colleague; and because the imitation and the substitution stand out ⚠10 visibly from the narrative.
+E3: As everywhere in the Chronicler, here too the reader is entertained with popular assemblies (8:1), active Levites (8:4, 7, 9, 11, 13; 9:4, 5), great festive joy (8:17, 12) and the description of a Mosaic festival (8:14–18) such as had not taken place since time immemorial (here: since Joshua).{b}
+
+======== u92  (2 H, 1 E)
+H1: Vgl. Chr. II. 7, 9 (Berichtigung von I. Reg. 8, 65).
+H2: 8, 13. 30, 1 bis 5. 13—26. 35, 1—19.
+
+E1: Cf. 2 Chr 7:9 (a correction of 1 Kgs 8:65); 8:13; 30:1–5, 13–26; 35:1–19.
+
+======== u93  (2 H, 3 E)
+H1: Was in den früheren unechten Theilen (Esra 6, 19 bis 22) nur kurz berichtet wurde, das wird hier nach der Erzählungsweise des Chronisten ausgeschmückt, der solche Beschreibungen für wichtiger als die Wiederherstellung des Monotheismus hält⟦p043:a⟧.
+H2: In dem Munde eines solchen Erzählers, den offenbar bestimmte Zwecke leiten, und der die Ideen und Bedürfnisse seiner Zeit in die ältere Geschichte überträgt, kann daher der Bericht von Esra’s Vorlesungen aus dem Gesetz keine sichere Gewähr sein, und müssten wir uns schon damit begnügen, höchstens die nackte Thatsache des Vorlesens an den Festen des 7. Monats zu retten, sollten auch alle einer spätern Zeit erborgte Zuthaten verloren gehen.
+
+E1: What was reported only briefly in the earlier spurious parts (Ezra 6:19–22) is embellished here in the narrative manner of the Chronicler, who considers such descriptions more important than the restoration of monotheism.{a}
+E2: In the mouth of such a narrator, who is plainly guided by definite purposes and who carries the ideas and needs of his own time into older history, the report of Ezra's readings from the Torah can therefore be no sure guarantee.
+E3: We would have to be content to save at most the bare fact of the reading at the festivals of the 7th month, even if all the additions borrowed from a later time should be lost.
+
+======== u94  (1 H, 1 E)
+H1: Die Abschaffung des Götzendienstes durch Josia, die im Buche der Könige 18 Verse einnimmt, wird von dem Chronisten in 6 abgemacht (Vergl. II. Reg. 23, 4—20. 24 mit II. Chron. 34, 3—7. 33); aber die Passahfeier, dort nur 3 Verse ausfüllend, hier zu 19 ausgedehnt (Vergl. II. Reg. 23, 21—23 mit II. Chron. 35, 1—19).
+
+E1: Josiah's abolition of idolatry, which takes up 18 verses in the book of Kings, is dealt with by the Chronicler in 6 (cf. 2 Kgs 23:4–20, 24 with 2 Chr 34:3–7, 33); but the Passover celebration, which fills only 3 verses there, is expanded here to 19 (cf. 2 Kgs 23:21–23 with 2 Chr 35:1–19).
+
+======== u95  (1 H, 1 E)
+H1: Eben so ist es dem Charakter des Chronisten angemessen, dass er das Volk auf den Versöhnungstag, der doch 5 Tage vor dem Hüttenfeste eintritt, aufmerksam machen zu lassen vergisst, dass er seinem eigenen Berichte der frühern Hüttenfeier (Esra 3, 4) geradezu widerspricht (V. 17) und (V. 15) sogar Stellen aus dem Pentateuch citirt, die gar nicht darin vorkommen.
+
+E1: It is likewise in keeping with the character of the Chronicler that he forgets to have the people reminded of the Day of Atonement, which after all falls 5 days before Sukkot; that he flatly contradicts (v. 17) his own account of the earlier celebration of Sukkot (Ezra 3:4); and that (v. 15) he even cites passages from the Pentateuch that do not occur in it at all.
+
+======== u96  (5 H, 5 E)
+H1: Einzelne diesem Schriftsteller eigene Ausdrücke und Wendungen sind: [מקרא, die heilige Schrift (8, 8)] מבינים „Lehrer“ (8, 3. 7. 8. 9) wie in der Chronik⟦p043:b⟧; השכיל (Vers 13) oder שום שכל, Verständniss des Gesetzes bekommen oder gewähren, gleichfalls wie bei dem Chronisten⟦p043:c⟧ und im Daniel⟦p043:d⟧.
+H2: Chronistisch sind die Hinweisungen auf den Pentateuch (8, 14. 18), ist ferner die Bemerkung (Vers 17), dass dergleichen „seit Josua“⟦p043:e⟧ nicht gefeiert worden, die Form מֹעַל (8, 6)⟦p043:f⟧, die Verwechselung von ויעמדו und ויקומו (9, 2. 3)⟦p043:g⟧, [das aram. חדוה (8, 10 vgl. 2 Chr. 16, 27)] und der Infinitiv דבר (9, 13).
+H3: Die Persischen Könige werden wiederum (9, 32) durch „Könige von Assur“ bezeichnet.
+H4: Das Gebet der Leviten besteht, ausser den letzten Versen fast nur aus Reminiscenzen des Pentateuch⟦p044:a⟧ und an den Chronisten erinnernden Wiederholungen⟦p044:b⟧.
+H5: Die ersten drei Namen in c. 9, 4, die an Esra 3, 9 erinnern, machen die übrigen Namen verdächtig; erdichtete Namen scheint auch der Chronist aufzuführen⟦p044:c⟧.
+
+E1: Expressions and turns of phrase peculiar to this writer are: ⟨מקרא [*mikra*], Holy Scripture (8:8)⟩; מבינים [*mevinim*] "teachers" (8:3, 7, 8, 9), as in Chronicles;{b} השכיל [*haskil*] (verse 13) or שום שכל [*som sekhel*], to gain or to give understanding of the Torah, likewise as in the Chronicler{c} and in Daniel.{d}
+E2: Characteristic of the Chronicler are the references to the Pentateuch (8:14, 18), and further the remark (verse 17) that such a thing had not been celebrated "since Joshua",{e} the form מֹעַל [*mo'al*, "lifting"] (8:6),{f} the confusion of ויעמדו [*va-ya'amdu*, "they stood"] and ויקומו [*va-yakumu*, "they rose"] (9:2, 3),{g} ⟨the Aramaic חדוה [*ḥedvah*, "joy"] (8:10, cf. 2 Chr 16:27 ⚠11)⟩ and the infinitive דבר [*dabber*, "to speak"] (9:13).
+E3: The Persian kings are again (9:32) called "kings of Assur".
+E4: Apart from the last verses, the prayer of the Levites consists almost only of reminiscences of the Pentateuch{a} and of repetitions that recall the Chronicler.{b}
+E5: The first three names in 9:4, which recall Ezra 3:9, make the other names suspect; the Chronicler, too, seems to list invented names.{c}
+
+======== u97  (2 H, 2 E)
+H1: I. Chron. 25, 8 (ספרא im Targum, d. i. Lehrer, nicht Schreiber, wie *Wilkins* übersetzt) [vgl. Targ. Ezech. 7, 25 אולפן וספר].
+H2: II. 26, 5. 35, 3. מבין וסופר ib. I. 27, 32. [Daher noch אני אובין (ע״ן c. 3) nach aram. Conjugation.]
+
+E1: 1 Chr 25:8 (ספרא [*safra*] in the Targum, that is, teacher, not scribe, as *Wilkins* translates) ⟨cf. Targum Ezek 7:25 אולפן וספר [*ulpan ve-safar*, "teaching and teacher"]⟩; 2 Chr 26:5; 35:3. מבין וסופר [*mevin ve-sofer*, "a man of understanding and a scribe"], ibid. 1 Chr 27:32.
+E2: ⟨Hence still אני אובין ["I teach"] (ע״ן ⚠12 ch. 3) after the Aramaic conjugation.⟩
+
+======== u98  (1 H, 1 E)
+H1: II. Chr. 30, 22: הלוים המשכילים שכל טוב לה׳.
+
+E1: 2 Chr 30:22: הלוים המשכילים שכל טוב לה׳ ["the Levites who taught good understanding of the Lord"].
+
+======== u99  (1 H, 1 E)
+H1: Dan. 11, 33. 35. 12, 3. 10.
+
+E1: Dan 11:33, 35; 12:3, 10.
+
+======== u100  (1 H, 1 E)
+H1: „Seit Samuel“ II. Chron. 35, 18; „seit Salomo“ ib. 30, 26.
+
+E1: "Since Samuel", 2 Chr 35:18; "since Solomon", ibid. 30:26.
+
+======== u101  (1 H, 1 E)
+H1: Vergl. [l. Dan. 8, 25 vgl.] מנוח I. Chron. 6, 16. מוסד II. Chron. 8, 16.
+
+E1: Cf. ⟨read: Dan 8:25; cf.⟩ מנוח [*mano'aḥ*, "rest"] 1 Chr 6:16; מוסד [*musad*, "foundation"] 2 Chr 8:16.
+
+======== u102  (1 H, 1 E)
+H1: Vergl. Gramberg die Chronik S. 43. [20, 4. 21, 1.]
+
+E1: Cf. Gramberg, *Die Chronik*, p. 43. ⟨20:4; 21:1.⟩
+
+======== u103  (6 H, 3 E)
+H1: Vers 5 ist Ps. 106, 48, vergl. II.
+H2: Chron. 29, 20. Vers.
+H3: 6=II. Reg. 19, 15; Vers 8=Gen. 15, 18; Vers 9=Exod.
+H4: 3, 7; [V. 10 cf. Jerem. 32, 20.] Verse 11. 12. 18=Exod.
+H5: 14, 22. 15, 5. 13, 21. 32, 8; Verse 21. 25. 32=Deuteron.
+H6: 8, 4. 6, 11. 7, 9. Im 22. Verse sind die Worte ואת ארץ hinter סיחון vielleicht ein Fehler.
+
+E1: Verse 5 is Ps 106:48, cf. 2 Chr 29:20.
+E2: Verse 6 = 2 Kgs 19:15; verse 8 = Gen 15:18; verse 9 = Exod 3:7; ⟨v. 10 cf. Jer 32:20.⟩ Verses 11, 12, 18 = Exod 14:22; 15:5; 13:21; 32:8; verses 21, 25, 32 = Deut 8:4; 6:11; 7:9.
+E3: In the 22nd verse the words ואת ארץ ["and the land of"] after סיחון [Sihon] are perhaps an error.
+
+======== u104  (1 H, 1 E)
+H1: Vergleiche die Verse 12 und 19, 13 und 14, 16 und 17 (s. II. Chr. 30, 8), 18 und 26, 19, 27 und 31, 32 und 34.
+
+E1: Compare verses 12 and 19, 13 and 14, 16 and 17 (see 2 Chr 30:8), 18 and 26, 19, 27 and 31, 32 and 34.
+
+======== u105  (3 H, 5 E)
+H1: Machath ben Amasai und Joel ben Asaria treten als Hemans Vorfahren (I. Chron. 6, 20) und unter Hiskia auf (II. Chron. 29, 12).
+H2: Aehnliches ist mit Kisch ben Abdi [jedoch ben Sima und Eden ben Joach (1, 6. 5, 6)] der Fall (ib. I. 6, 29. II. 29, 12).
+H3: Vergl. auch Gramberg a. a. O. S. 69, 130, 156, 193. [Ib. 29, 13 vgl. mit I. 9, 15. I. 6, 24 ist Assaph ein Abkömmling von גרשן und so versteht man die Verfälschung aus II. Reg. 18, 37.]
+
+E1: Mahath son of Amasai and Joel son of Azariah appear as ancestors of Heman (1 Chr 6:20) and under Hezekiah (2 Chr 29:12).
+E2: The same is the case with Kish son of Abdi ⟨but also Joah ⚠13 son of Zimmah and Eden son of Joah (1, 6. 5, 6)⟩ (ibid. 1 Chr 6:29; 2 Chr 29:12).
+E3: Cf. also Gramberg, loc. cit., pp. 69, 130, 156, 193.
+E4: ⟨Ibid. 29:13, compared with 1 Chr 9:15.
+E5: In 1 Chr 6:24 Asaph is a descendant of גרשן [Gershon], and so one understands the falsification from 2 Kgs 18:37.⟩
+
+======== u106  (2 H, 2 E)
+H1: Der 29. Vers des Cap. 10 stört den Zusammenhang, soll aber die gesammte Gemeinde zu dem Vertrage solidarisch verpflichten.
+H2: Kennzeichen der Chronistischen Feder sind „die Sänger und die Wächter“ und die Ausdrücke עמי הארצות und כל ידע מבין.
+
+E1: Verse 29 of ch. 10 disturbs the context, but it is meant to bind the whole community jointly to the covenant.
+E2: Marks of the Chronicler's pen are "the singers and the gatekeepers" and the expressions עמי הארצות [*ammei ha-aratzot*] and כל ידע מבין [*kol yode'a mevin*, "everyone who has knowledge and understanding"].
+
+======== u107  (4 H, 4 E)
+H1: In dem elften Capitel schreibe ich 5 Verse (11. 17. 22. 23. 24) dem Verfasser der Chronik zu.
+H2: Den 11. Vers, der in seiner jetzigen Fassung keinen Sinn giebt, kann man zum Theil nach der Chronik selber (I. 9, 11) berichtigen⟦p044:d⟧.
+H3: Vers 17 wird durch 5 Worte⟦p044:e⟧ verdächtig.
+H4: Die drei störenden Verse 22—24 erwähnen des Assaph, und namentlich verfällt in den beiden letzten der Interpolator in den Ton seiner Beschreibungen⟦p044:f⟧ von den Anordnungen des Königs David.
+
+E1: In the eleventh chapter I ascribe 5 verses (11, 17, 22, 23, 24) to the author of Chronicles.
+E2: The 11th verse, which makes no sense in its present wording, can be corrected in part from Chronicles itself (1 Chr 9:11).{d}
+E3: Verse 17 becomes suspect through 5 words.{e}
+E4: The three disturbing verses 22–24 mention Asaph, and in the last two especially the interpolator falls into the tone of his descriptions{f} of the arrangements of King David.
+
+======== u108  (1 H, 1 E)
+H1: Nämlich statt Seraja (der zu Jeremia’s Zeiten lebte): Asaria.
+
+E1: Namely, instead of Seraiah (who lived in Jeremiah's time): Azariah.
+
+======== u109  (2 H, 3 E)
+H1: אסף, התחלה wahrscheinlich התהלה, לתפלה, ידיתון erinnern an die Chronik und die Psalm-Ueberschriften; יְהוּדָה ist beachtenswerth.
+H2: Von allen diesen Sachen ist bei den LXX nichts zu finden [auch nicht I. Chr. 9, 15 und 16. Hartmann (die enge Verbindung S. 243, 344) glaubt, dass hier ein Vorsänger bezeichnet werde.]
+
+E1: אסף [Asaph], התחלה [*ha-teḥillah*, "the beginning"], probably התהלה [*ha-tehillah*, "the praise"], לתפלה [*la-tefillah*, "for prayer"], ידיתון [Jeduthun] recall Chronicles and the headings of the Psalms; יְהוּדָה [*Yehudah*] is noteworthy.
+E2: None of all these things is found in the Septuagint ⟨nor in 1 Chr 9:15 and 16.
+E3: Hartmann (*Die enge Verbindung*, pp. 243, 344) believes that a precentor is meant here.⟩
+
+======== u110  (2 H, 1 E)
+H1: I. Chron. cap. 24 bis 26. II.
+H2: 7, 6. 8, 14. 23, 18. 29, 25. 27. 30. 35, 15.
+
+E1: 1 Chr chs. 24 to 26; 2 Chr 7:6; 8:14; 23:18; 29:25, 27, 30; 35:15.
+
+======== u111  (3 H, 4 E)
+H1: In dem zwölften Capitel schreibe ich die Hälfte dem Verfasser der Chronik zu, nämlich: Vers 10—26, 27 von ושמחה an, 30 wahrscheinlich, 35, 36, [einige Worte in 42] 43, 44 von וכי[⟦1⟧] an, 45—47. Selbst über die ersten 9 Verse dieses Capitels möchten Zweifel entstehen: Die Verse 1 bis 7 und 13 bis 21 liefern, vielleicht nach echten Geschlechtsregistern, 22 Namen von Priesterfamilien, von denen
+H2: — zum Theil variirend
+H3: — 16 in dem Actenstücke des Nehemia (10, 8—9) gleichfalls gelesen werden; statt der 5 aber, die ausserdem in diesem Documente vorkommen, giebt das zwölfte Capitel 6 andere, die vielleicht späterhin an die Stelle jener getreten sein mögen.
+
+E1: In the twelfth chapter I ascribe half to the author of Chronicles, namely: verses 10–26, 27 from ושמחה [*ve-simḥah*, "and joy"] on, probably 30, 35, 36, ⟨some words in 42⟩ 43, 44 from וכי⟨{1}⟩ on, and 45–47.
+E2: Doubts could arise even about the first 9 verses of this chapter.
+E3: Verses 1 to 7 and 13 to 21 give 22 names of priestly families, perhaps from genuine genealogical lists.
+E4: Of these names, 16 are also read, some with variations, in the document of Nehemiah (10:8–9); but in place of the 5 others that occur in that document, the twelfth chapter gives 6 different ones, which may perhaps have taken their place later.
+
+======== u112  (1 H, 1 E)
+H1: [כי.]
+
+E1: ⟨כי.⟩
+
+======== u113  (4 H, 6 E)
+H1: Vers 10. 11. 22 wird die hohepriesterliche Geschlechtsfolge bis Alexanders Zeitgenossen, Jaddua, herabgeführt, und zwar Vers 10 und 11: Jojakim, Eljaschib (Nehemia’s Zeitgenoss), Jojada (dessen Kinder Nehemia 13, 28 erwähnt), Jonathan, Jaddua.
+H2: Vers 22 wird zwischen Jojada und Jaddua, Jochanan genannt, und bei den LXX liest man vor letzterm Namen noch Ιωα.
+H3: Mir scheinen zwischen Jojada und Jaddua zwei Hohepriester: Jonathan und Jochanan, gelebt zu haben.
+H4: Alsdann reicht Jaddua’s Zeitalter ganz angemessen bis in die Regierung „Darius des Persers“, wie der Berichterstatter hinzufügt, welches Niemand anders sein kann als der letzte Persische König, wie denn schon diese Bezeichnungsart einen unter nicht-persischer Herrschaft schreibenden Autor verräth.
+
+E1: Verses 10, 11 and 22 bring the line of the high priests down to Jaddua, the contemporary of Alexander.
+E2: Verses 10 and 11 give Joiakim, Eliashib (Nehemiah's contemporary), Joiada (whose children Nehemiah mentions in 13:28), Jonathan and Jaddua.
+E3: Verse 22 names Johanan between Joiada and Jaddua, and in the Septuagint one also reads Ιωα [*Iōa*] before the latter name.
+E4: It seems to me that two high priests, Jonathan and Johanan, lived between Joiada and Jaddua.
+E5: Jaddua's time then reaches, quite fittingly, into the reign of "Darius the Persian", as the reporter adds.
+E6: This can be no one but the last Persian king, and this way of naming him already betrays an author who writes under non-Persian rule.
+
+======== u114  (7 H, 7 E)
+H1: Vers 23 wird sogar das Buch Dibre hajamim (die Chronik) citirt und hinzugefügt, dass diese Berichte der Leviten-Familien aus der Zeit des Hohenpriesters Jochanan herrühren; vielleicht ein Fingerzeig, dass die vielen Leviten-Namen Männern und Familien, die bis zu dem angegebenen Zeitabschnitte geblühet haben, angehören.
+H2: In Vers 24 und 25 sind die dem Chronisten⟦p045:a⟧ eigenen Ausdrücke משמר und באספי zu bemerken; auch hat Vers 24 [einige] bekannte Chronistische Phrasen⟦p045:b⟧, und die Namen beider Verse laufen denen aus V. 8 und 9 parallel.
+H3: Vers 26 schliesst sich an Vers 12 an, aber mit dem schon Cap. 8 Vers 9 vorkommenden Anachronismus, nach welchem Esra und Nehemia als gemeinschaftlich thätige Zeitgenossen dargestsllt werden.
+H4: Dasselbe wird Vers 36 wiederholt; Esra muss sogar bei der Prozession vorangehen.
+H5: Im 27. Verse erscheinen die Worte von ושמחה an verdächtig, auch gehört vermuthlich Vers 30 dem Chronisten.
+H6: Vers 35 und 36 treten wieder Assaph und „David, der göttliche Mann“ auf.
+H7: [Vers 42 ist wegen des Schlusses⟦p046:a⟧ verdächtig.]
+
+E1: Verse 23 even cites the book *Divrei ha-Yamim* (Chronicles) and adds that these reports of the Levite families come from the time of the high priest Johanan; this is perhaps a sign that the many Levite names belong to men and families that flourished up to that period.
+E2: In verses 24 and 25 we should note the expressions משמר [*mishmar*, "watch"] and באספי [*ba-asuppei*, "at the storehouses of"], which are peculiar to the Chronicler;{a} verse 24 also has ⟨some⟩ well-known phrases of the Chronicler,{b} and the names of both verses run parallel to those of verses 8 and 9.
+E3: Verse 26 follows on from verse 12, but with the anachronism that already occurs in ch. 8, verse 9, by which Ezra and Nehemiah are presented ⚠14 as contemporaries who work together.
+E4: The same is repeated in verse 36; Ezra even has to walk at the head of the procession.
+E5: In verse 27 the words from ושמחה on seem suspect, and verse 30 probably belongs to the Chronicler too.
+E6: In verses 35 and 36 Asaph and "David, the man of God" appear again.
+E7: ⟨Verse 42 is suspect because of its ending.{a}⟩
+
+======== u115  (1 H, 1 E)
+H1: I. Chr. 26, 12. 15—17.
+
+E1: 1 Chr 26:12, 15–17.
+
+======== u116  (1 H, 1 E)
+H1: להלל להודות במצות דויד איש האלהים.
+
+E1: להלל להודות במצות דויד איש האלהים ["to praise and to give thanks, by the commandment of David the man of God"].
+
+======== u117  (1 H, 1 E)
+H1: [וישמיעו המשררים, dieser Ausdruck nur noch I. Chr. 15, 19, 28. 16, 5. 42.]
+
+E1: ⟨וישמיעו המשררים [*va-yashmi'u ha-meshorerim*, "and the singers sounded"]: this expression occurs elsewhere only in 1 Chr 15:19, 28; 16:5, 42.⟩
+
+======== u118  (5 H, 5 E)
+H1: Vers 43 meldet fünf mal die „Freude“, und von dem Worte כי des Verses 44 bis einschliesslich Vers 47 wird vollends das ganze Chronistische Geschütz aufgefahren: Freude an den Leviten, Sänger, Thorhüter, Assaph, Davids Vorschriften, Fürsorge für die Sporteln, auch wird Nehemia citirt und der bekannte Infinitiv הודות nicht vergessen.
+H2: Endlich dürften auch die, den erwähnten sich dicht anschliessenden drei ersten Verse des 13. Capitels Eigenthum des Verfassers der Chronik sein.
+H3: Nicht nur, weil Vers 2 eine Reminiscenz aus dem 5. Buch Mose⟦p046:b⟧ ist, sondern weil die Bezeichnung ספר משה dem Chronisten⟦p046:c⟧ gehört, und Vers 3 dem Inhalt von Nehem.
+H4: 13, 23—27 geradezu widerspricht.
+H5: Aus dem bisher Gesagten erhellt, dass in dem Buche Esra (und Nehemia) folgende Theile der Feder des Chronisten vindizirt werden müssen:
+
+E1: Verse 43 reports the "joy" five times.
+E2: From the word כי of verse 44 up to and including verse 47, the whole artillery of the Chronicler is brought up: joy in the Levites, singers, gatekeepers, Asaph, David's ordinances, care for the dues; Nehemiah is cited too, and the well-known infinitive הודות [*hodot*, "to give thanks"] is not forgotten.
+E3: Finally, the first three verses of chapter 13, which follow closely on those just mentioned, are probably also the property of the author of Chronicles.
+E4: This is not only because verse 2 is a reminiscence of Deuteronomy,{b} but because the term ספר משה [*sefer Mosheh*, "the book of Moses"] belongs to the Chronicler,{c} and verse 3 directly contradicts the content of Neh 13:23–27.
+E5: From what has been said so far it is clear that the following parts of the book of Ezra (and Nehemiah) must be claimed for the pen of the Chronicler:
+
+======== u119  (1 H, 1 E)
+H1: Deuter. 23, 4—6.
+
+E1: Deut 23:4–6.
+
+======== u120  (1 H, 2 E)
+H1: II. Chr. 25, 4. 35, 12. Vielleicht gehört ihm auch der aramäische Schluss in Esra 6, 18: ככתב ספר משה.
+
+E1: 2 Chr 25:4; 35:12.
+E2: Perhaps the Aramaic ending of Ezra 6:18 also belongs to him: ככתב ספר משה ["as it is written in the book of Moses"].
+
+======== u121  (2 H, 1 E)
+H1: *Esra* cap. 1. cap. 3. cap. 6, 18 Schluss bis cap. 7, 11. cap. 10, 1 bis 17, *Nehem.* cap. 7, 73 von ויגע an. cap. 8. cap. 9. cap. 10, 29. cap. 11, 11. 17. 22 bis 24. cap. 12, 10 bis 26. 27 von ושמחה an.
+H2: 30 (wahrsch.). 35. 36. [die letzten zwei oder vier Worte] 43. 44 von כי an bis 47. cap. 13, 1 bis 3.
+
+E1: *Ezra* ch. 1; ch. 3; ch. 6:18, end, to ch. 7:11; ch. 10:1 to 17; *Nehemiah* ch. 7:73 from ויגע [*va-yigga'*, "and … came"] on; ch. 8; ch. 9; ch. 10:29; ch. 11:11, 17, 22 to 24; ch. 12:10 to 26; 27 from ושמחה [*ve-simḥah*, "and with gladness"] on; 30 (probably); 35; 36; ⟨the last two or four words⟩ 43; 44 from כי [*ki*, "for"] on to 47; ch. 13:1 to 3.
+
+======== u122  (3 H, 3 E)
+H1: Es ist wahrscheinlich, dass auch an anderen Stellen des Buches, insonderheit bei Namens-Verzeichnissen, der Chronist Wörter geändert oder eingeschaltet hat.
+H2: Im Ganzen genommen lässt sich jedoch von dem Reste des Buches sagen, dass er uns beglaubigte Geschichte gebe, aus Actenstücken⟦p046:d⟧ und eigenen Berichten des Esra⟦p047:a⟧ und des Nehemia⟦p047:b⟧ bestehend, die der Verfasser der Chronik in sein Werk
+H3: — welches, wenn es nicht Sagen und Erdichtungen folgt, selbst aus beglaubigten Quellen schöpft — aufgenommen hat.
+
+E1: It is probable that the Chronicler also changed or inserted words in other places of the book, especially in the lists of names.
+E2: On the whole, however, one can say of the rest of the book that it gives us authentic history, made up of documents{d} and of the own reports of Ezra{a} and of Nehemiah,{b} which the author of Chronicles took into his work.
+E3: This work itself draws on authentic sources where it does not follow legends and inventions.
+
+======== u123  (1 H, 1 E)
+H1: Esra cap. 2. cap. 4, 7 bis cap. 6, 18 und cap. 7, 12 bis 26, beides aramäisch.
+
+E1: Ezra ch. 2; ch. 4:7 to ch. 6:18 and ch. 7:12 to 26, both Aramaic.
+
+======== u124  (1 H, 1 E)
+H1: Esra 4, 1—6. 7, 27—9, 15. 10, 18—44.
+
+E1: Ezra 4:1–6; 7:27–9:15; 10:18–44.
+
+======== u125  (3 H, 1 E)
+H1: Nehem. 1. 1 bis 7, 73 בעריהם.
+H2: 10, 1—28. 30—40. 11, 1—10. 12—16. 18—21. 25—36. 12, 1—9. 27 (bis חנכה).
+H3: 28. 29. 31—34. [ausser 2 oder 4 Worte Vers 42] 37—42. 44 (bis וללוים). 13, 4—31.
+
+E1: Neh 1:1 to 7:73 בעריהם ["in their cities"]; 10:1–28, 30–40; 11:1–10, 12–16, 18–21, 25–36; 12:1–9, 27 (to חנכה ["dedication"]), 28, 29, 31–34, ⟨except 2 or 4 words of verse 42⟩ 37–42, 44 (to וללוים ["and for the Levites"]); 13:4–31.
+
+======== u126  (4 H, 4 E)
+H1: Als die griechische Uebersetzung des sogenannten apokryphischen oder dritten Buches Esra angefertigt wurde, waren unsere Bücher der Chronik nebst Esra und Nehemia sonder Zweifel noch ein einziges ungetheiltes Werk.
+H2: Besagtes apokryphisches Buch nämlich beginnt mit dem 35. Capitel aus dem zweiten Buche der Chronik, giebt dieses und das darauf folgende Schlusscapitel derselben, jedoch ohne die beiden letzten Verse des Buches, mit denen bekanntlich Esra anhebt, fügt hierauf das ganze Buch Esra an, nur mit der Veränderung, dass das Stück: Esra cap. 2 bis cap. 4 Vers 5, erst nach dem Rest des cap. 4 steht und von diesem überdies durch einen apokryphischen Zusatz von Serubabels Weisheit (III. Esra c. 3 bis cap. 5, Vers 6) gesondert ist.
+H3: Auf den Inhalt des kanonischen Esra folgt alsdann Nehem.
+H4: 7, 73 bis 8, 13, wo das Werk fragmentarisch mit dem Worte נאספו⟦p047:c⟧ abbricht, so dass sicherlich die fehlenden sieben Capitel, Neh. cap. 1 bis cap. 7, weiterhin zu lesen waren.
+
+E1: When the Greek translation of the so-called apocryphal or third book of Ezra [1 Esdras] was made, our books of Chronicles together with Ezra and Nehemiah were without doubt still one single undivided work.
+E2: For this apocryphal book begins with the 35th chapter of the second book of Chronicles and gives this chapter and the closing chapter that follows it, but without the last two verses of the book, with which, as is well known, Ezra begins.
+E3: Then it adds the whole book of Ezra, with only this change: the piece Ezra ch. 2 to ch. 4, verse 5, stands only after the rest of ch. 4, and is moreover separated from it by an apocryphal addition on the wisdom of Zerubbabel (3 Ezra ch. 3 to ch. 5, verse 6).
+E4: After the content of the canonical Ezra there follows Neh 7:73 to 8:13, where the work breaks off as a fragment with the word נאספו [*ne'esfu*, "were gathered"],{c} so that certainly the missing seven chapters, Neh ch. 1 to ch. 7, were to be read further on.
+
+======== u127  (1 H, 1 E)
+H1: καὶ ἐπισυνήχθησαν.
+
+E1: καὶ ἐπισυνήχθησαν [*kai episynēchthēsan*, "and they were gathered together"].
+
+======== u128  (2 H, 3 E)
+H1: Es ist wohl möglich, dass selbst unser Nehemia ursprünglich vollständiger war, denn nicht blos giebt er gewisse Nachrichten nicht, von denen Josephus weiss, sondern die Hinweisungen des Chronisten auf sein eigenes Buch und die Erwähnung des Jaddua berechtigen zu der Annahme, dass derselbe seine Berichte noch weiter geführt habe, als bis zu dem plötzlich abbrechenden Fragment aus Nehemia.
+H2: Der kanonische und der apokryphische Esra beweisen, dass schon in früher Zeit die letzten Theile der Dibre hajamim, da wo die prophetischen Berichte aufhören, als eigenes Buch, das sogar mannigfache Bearbeitungen erfuhr, abgeschrieben und in Umlauf gesetzt wurden; vielleicht hat die Hochachtung vor Esra dem Sofer auch einigen Antheil daran.
+
+E1: It is quite possible that even our Nehemiah was originally more complete.
+E2: For not only does it lack certain reports that Josephus knows, but the Chronicler's references to his own book and the mention of Jaddua justify the assumption that he carried his reports further than the fragment from Nehemiah that breaks off so suddenly.
+E3: The canonical and the apocryphal Ezra prove that already in early times the last parts of the Dibre ha-yamim, from where the prophetic reports stop, were copied and put into circulation as a book of their own, which even went through various revisions; perhaps the high regard for Ezra the scribe [*sofer*] also had some part in this.
+
+======== u129  (2 H, 2 E)
+H1: Um aber bei solcher Theilung den Zusammenhang in beiden Büchern zu retten, wurde bei unserm Esra, ein Stück vom Anfange noch als Schluss für die Chronik beibehalten, zumal da diese sonst sich mit Trauer-Ereignissen würde geendigt haben.
+H2: Aber schon vor Philo und⟦1⟧ Josephus [der den apokryphischen Esra kannte und benutzte⟦p048:a⟧] war jene Theilung sammt der ursprünglichen Beschaffenheit dieser Bücher vergessen, und nur Spuren davon haben sich in der griechischen Uebersetzung des Esra, im zweiten Buche der Maccabäer⟦p048:b⟧ [bei Philo⟦p048:bb⟧] und im Talmud⟦p048:c⟧ erhalten.
+
+E1: But in order to preserve the connection between the two books in such a division, a piece of the beginning of our Ezra was also kept as the end of Chronicles, especially since Chronicles would otherwise have ended with mournful events.
+E2: But already before Philo and{1} Josephus ⟨who knew and used the apocryphal Ezra{a}⟩ that division, together with the original form of these books, had been forgotten, and only traces of it have survived, in the Greek translation of Ezra, in the second book of Maccabees{b} ⟨in Philo{bb}⟩ and in the Talmud.{c}
+
+======== u130  (1 H, 1 E)
+H1: [Philo und del.]
+
+E1: ⟨delete "Philo and".⟩
+
+======== u131  (1 H, 1 E)
+H1: [Eichhorn Einl. S. 347.]
+
+E1: ⟨Eichhorn, *Einleitung*, p. 347.⟩
+
+======== u132  (1 H, 1 E)
+H1: Cap. 2. Vers 13: Ἐξηγοῦντο δέ καὶ ἐν ταῖς ἀναγραφαῖς καὶ ἐν τοῖς ὑπομνηματισμοῖς τοῖς κατὰ τὸν Νεεμίαν τα αὐτὰ, και ὡς κατταβαλλόμενος βιβλιοθήκην, ἐπισυνήγαγε τὰ περὶ τῶν βασιλέων καὶ προφητῶν, καὶ τά τοῦ Δαβιδ, καὶ ἐπιστολὰς βασιλέων περὶ ἀναθημάτων.
+
+E1: Ch. 2, verse 13: Ἐξηγοῦντο δέ καὶ ἐν ταῖς ἀναγραφαῖς καὶ ἐν τοῖς ὑπομνηματισμοῖς τοῖς κατὰ τὸν Νεεμίαν τα αὐτὰ, και ὡς κατταβαλλόμενος ⚠15 βιβλιοθήκην, ἐπισυνήγαγε τὰ περὶ τῶν βασιλέων καὶ προφητῶν, καὶ τά τοῦ Δαβιδ, καὶ ἐπιστολὰς βασιλέων περὶ ἀναθημάτων ["The same things were reported also in the records and in the memoirs of Nehemiah, and how he, founding a library, collected the books about the kings and prophets, and those of David, and letters of kings about votive offerings"].
+
+======== u133  (1 H, 2 E)
+H1: [Der den Inhalt Esra 8. 2 τὰ ἐν βάσιλικαῖς βίβλοις ἱεροφαντηθέντα nennt (ed. Mangey B. 1 p. 379)].
+
+E1: ⟨Who calls the content of Ezra 8.
+E2: 2 τὰ ἐν βάσιλικαῖς βίβλοις ἱεροφαντηθέντα [*ta en basilikais biblois hierophantēthenta*, "the things revealed in the royal books"] (ed. Mangey, vol. 1, p. 379)⟩. ⚠16
+
+======== u134  (1 H, 1 E)
+H1: Esra wird als Verfasser eines Theils der Chronik betrachtet (Baba bathra f. 15 a).
+
+E1: Ezra is regarded as the author of a part of Chronicles (Bava Batra 15a).
+
+======== u135  (5 H, 4 E)
+H1: Nunmehr erhält die Oekonomie der Dibre hajamim
+H2: — welche die Chronik, Esra, Nehemia und vermuthlich noch mehreres Verlorene aus späterer Zeit umfassten
+H3: — neues Licht. Das Werk will die Geschichte von Judäa, in welcher die Davidische Dynastie und das durch den Tempeldienst befestigte Mosaische Gesetz die wichtigsten Momente sind, darstellen.
+H4: Der Anfang dieser Geschichte ist der Untergang des Saulschen Herrscherhauses (1. Chr. 10).
+H5: Alles, was diesem vorangeht, ist Einleitung und meist nur Genealogie, die aber bestimmten Zwecken dient.
+
+E1: Now the plan of the Dibre ha-yamim, which comprised Chronicles, Ezra, Nehemiah and probably several more lost writings of a later time, appears in a new light.
+E2: The work sets out to present the history of Judaea, in which the Davidic dynasty and the Mosaic law, made firm by the Temple service, are the most important elements.
+E3: The beginning of this history is the fall of the royal house of Saul (1 Chr 10).
+E4: Everything that comes before it is introduction, and mostly only genealogy, but genealogy that serves definite purposes.
+
+======== u136  (2 H, 3 E)
+H1: Zuvörderst bedurfte der Chronist der Geschlechts-Verzeichnisse des Stammes Juda und des Davidischen Hauses (I. Chr. cap. 2, 3—cap. 4, 23) und vornehmlich Levitischer Geschlechtstafeln (5, 27—6, 38) nebst topographischen Nachweisungen (6, 39—66).
+H2: Der Stamm Juda veranlasste ihn vermuthlich, auch von dem enclavirten Stamme Simeon (4, 24—43) und dem mit jenem ein Schicksal theilenden Stamme Binjamin (7, 6—12. 8, 1—40. 9, 35—44) Nachrichten zu geben, zumal da die Binjaminschen Verzeichnisse ungezwungen auf Saul führten; denn mit dem Untergange dieser Dynastie sollte die Blüthe und Geschichte des Mosaischen Dienstes und des Davidischen Hauses (Vergl. I. Chr. 10, 14) beginnen.
+
+E1: First of all, the Chronicler needed the genealogical lists of the tribe of Judah and of the house of David (1 Chr ch. 2:3 to ch. 4:23), and above all Levitical genealogical tables (5:27–6:38) together with topographical information (6:39–66).
+E2: The tribe of Judah probably led him to give reports also on the enclosed tribe of Simeon (4:24–43) and on the tribe of Benjamin, which shared one fate with Judah (7:6–12; 8:1–40; 9:35–44).
+E3: This was all the more natural because the lists of Benjamin led without effort to Saul; for the flourishing and the history of the Mosaic worship and of the house of David were to begin with the fall of Saul's dynasty (cf. 1 Chr 10:14).
+
+======== u137  (6 H, 4 E)
+H1: Andrerseits sah der Chronist sich genöthigt, der Einwohner Jerusalems (ib. 8, 28. 9, 3—9. 34) und der Levitischen Familien nach ihren Aemtern (9, 10—34) zu gedenken.
+H2: Dies und ein Bestreben, in den Gechlechtsnachrichten vollständig zu erscheinen, vielleicht selbst die Anfeindung des durch Götzendienst untergegangenen Reiches Israel (5, 25), mochte den Verfasser bewogen haben, auch über sieben andere Stämme kurze Notizen dieser Art (5, 1—26. 7, 1—40; zusammen 66 Verse) mitzutheilen, wobei aber *Sebulan* und *Dan*⟦p049:a⟧ übergangen werden.
+H3: So war denn eine allgemeine Einleitung von Adam an wie von selbst da und mit dieser die äussere Form einer ab ovo beginnenden Geschichte, wiewohl die Namen einer weit spätern Epoche auch in die früheste Geschichte hineingetragen werden⟦p049:b⟧.
+H4: Bei den in den Büchern der Chronik herrschenden Wiederholungen in Bezug auf Namen und Geschlechtstafeln kann solch zwiefaches Einrücken von
+H5: — wahren oder erdichteten
+H6: — Verzeichnissen nicht auffallen.
+
+E1: On the other hand, the Chronicler saw himself obliged to record the inhabitants of Jerusalem (ibid. 8:28; 9:3–9, 34) and the Levitical families according to their offices (9:10–34).
+E2: This, and an effort to appear complete in the genealogical reports, perhaps even hostility to the kingdom of Israel, which had perished through idolatry (5:25), may have moved the author to give short notes of this kind about seven other tribes as well (5:1–26; 7:1–40; together 66 verses); but *Zebulun* and *Dan*{a} are passed over.
+E3: So a general introduction from Adam onward came about as if by itself, and with it the outward form of a history that begins *ab ovo*, although the names of a much later epoch are also carried into the earliest history.{b}
+E4: Given the repetitions with regard to names and genealogical tables that prevail in the books of Chronicles, such a double insertion of lists, true or invented, cannot be surprising.
+
+======== u138  (5 H, 4 E)
+H1: Besonders scheint er *Dan* geflissentlich zu übergehen, vergl. I. Chr.
+H2: Chr. 6, 54 mit Josua 21, 23. 24; vielleicht des goldenen Kalbes wegen (s. I. Reg. 12, 29).
+H3: Nur ein einziges Mal (I. Chr. 12, 35) wird, zum Ruhme Davids, dieses Stammes mit wenigen Worten gedacht.
+H4: Lebte damals vielleicht noch Danitischer Götzendienst unter den Cuthäern oder im nördlichen Palästina?
+H5: Die Tosefta (Sabb. c. 8) [s. j. Sab. 6, 9. Sab. f. 67 b] spricht von einem Amoritischen Aberglauben דני, der von dem Götzen Dan hergeleitet wurde.
+
+E1: He seems to pass over *Dan* in particular on purpose; cf. 1 Chr Chr ⚠17 6:54 with Josh 21:23, 24; perhaps because of the golden calf (see 1 Kgs 12:29).
+E2: Only a single time (1 Chr 12:35) is this tribe mentioned, in a few words, to the glory of David.
+E3: Was Danite idolatry perhaps still alive at that time among the Cutheans [Samaritans] or in northern Palestine?
+E4: The Tosefta (Shabbat 8) ⟨see Jerusalem Talmud, Shabbat 6:9; Shabbat 67b⟩ speaks of an Amorite superstition, דני [*dani*, "my Dan"], which was derived from the idol Dan.
+
+======== u139  (3 H, 2 E)
+H1: Die Nachweisung von den Bewohnern Jerusalems I. Chr.
+H2: 9, 2—17, ist nach Nehem.
+H3: 11, 3—19 angefertigt. Vgl. oben S. 26.
+
+E1: The account of the inhabitants of Jerusalem, 1 Chr 9:2–17, is made after Neh 11:3–19.
+E2: Cf. above, p. 26.
+
+======== u140  (2 H, 2 E)
+H1: Das Zeitalter des Chronisten ist nunmehr innerhalb engerer Grenzen, als sich bis jetzt der Kritik dargeboten hatten, festzustellen verstattet.
+H2: Sein Standpunkt als Bearbeiter der alten beglaubigten Geschichte, der Geist dieser Arbeit, der [Hass gegen Israel und die Samaritaner, der] hervortretende Eifer für Gesetzkunde und Tempeldienst, welchem Esra bereits eine Art von Heros geworden war, setzen ihn um wenigstens ein Jahrhundert tiefer als Esra.
+
+E1: We may now fix the age of the Chronicler within narrower limits than criticism has found so far.
+E2: His standpoint as a reviser of the old authentic history, the spirit of this work, the ⟨hatred of Israel and of the Samaritans, the⟩ conspicuous zeal for knowledge of the Torah and for the Temple service, and the fact that for him Ezra had already become a kind of hero, place him at least one century later than Ezra.
+
+======== u141  (8 H, 8 E)
+H1: Seine Begriffe (z. B. von Satan), seine Irrthümer in der Zeitfolge und Alterthumskunde, seine Ausschmückungen der Geschichte und der Mangel an prophetischer Begeisterung und Wahrheit⟦p049:c⟧, entfernen ihn um eine geraume Strecke von der Zeit des Prophetenthums.
+H2: Ueberall sind Leviten, nirgends Propheten, im Vordergrunde; älteren Propheten legt er Titel bei⟦p050:a⟧, die niemals oder selten bei den echten Historikern vorkommen.
+H3: Ja, er spricht bereits von *Midrasch* oder *Auslegungen* des Propheten Iddo⟦p050:b⟧[⟦1⟧].
+H4: Seine bis wenigstens 100 Jahre nach Nehemia reichenden Familiennachrichten⟦p050:c⟧, lassen vermuthen, dass er noch später gelebt habe, welcher Schluss seine Kraft behält, selbst wenn jene Nachrichten erdichtet wären.
+H5: Es ist bereits erinnert, dass die Erwähnung des Jaddua und die Hinweisung auf Darius den Perser einen Zeitgenossen der Syrer-Herrschaft bekundet; die Benennung Assur für Syrien bestätigt dies.
+H6: Seine [Unkenntniss des alten Hebraismus, seine] Ungewandtheit in dem hebräischen Stil erinnert nur noch an Daniel, und in dem Gebrauch aramäischer Formen und späterer Ausdrücke, ist er fast nur Esther und Koheleth an die Seite zu setzen⟦p050:d⟧.
+H7: Auch scheint er [⟦1⟧] schon jüngere Psalm-Sammlungen, sammt Ueber- und Nachschriften vor sich gehabt zu haben⟦p051:a⟧.
+H8: [Ja es ist ziemlich sicher, dass ihm die älteren Werke in der Quadratschrift vorgelegen⟦p051:aa⟧.] Demnach ist der Anfang der Seleucidischen Aere (A. 312[v. Chr.]) unstreitig die fernste Grenze für die Epoche des Chronisten.
+
+E1: His ideas (for example, of Satan), his errors in chronology and in antiquities, his embellishments of history and his lack of prophetic inspiration and truth{c} set him a long way apart from the time of prophecy.
+E2: Everywhere Levites, nowhere prophets, stand in the foreground; he gives the older prophets titles{a} that never or rarely occur in the genuine historians.
+E3: Indeed, he already speaks of *midrash*, or *expositions*, of the prophet Iddo.{b}{1}
+E4: His family reports, which reach to at least 100 years after Nehemiah,{c} suggest that he lived still later; and this conclusion keeps its force even if those reports were invented.
+E5: It has already been pointed out that the mention of Jaddua and the reference to Darius the Persian show a contemporary of Syrian rule; the name Assur [Assyria] for Syria confirms this.
+E6: His ⟨ignorance of the old Hebrew, his⟩ clumsiness in Hebrew style recalls only Daniel, and in his use of Aramaic forms and of later expressions he can be compared almost only with Esther and Ecclesiastes (Koheleth).{d}
+E7: He also seems{1} already to have had before him younger collections of psalms, together with headings and postscripts.{a}
+E8: ⟨Indeed, it is fairly certain that he had the older works before him in the square script.{aa}⟩ Accordingly, the beginning of the Seleucid era (312 ⟨BCE⟩) is without question the most distant limit for the epoch of the Chronicler.
+
+======== u142  (2 H, 3 E)
+H1: Nach 3 Capiteln voll von Dichtungen und Zusätzen sagt er: אחרי הדברים והאמת האלה (II. Chron. 32, 1).
+H2: Etwas ähnliches bei Daniel 10, 1. [„Dichtungen und“ del.]
+
+E1: After 3 chapters full of inventions and additions he says: אחרי הדברים והאמת האלה ["After these things and this faithfulness"] (2 Chr 32:1).
+E2: Something similar in Daniel 10:1.
+E3: ⟨delete "inventions and".⟩
+
+======== u143  (3 H, 2 E)
+H1: ראה oder חזה (der Seher) s. II.
+H2: Chr. 9, 29. 12, 15. 19, 2. I. 9, 22. 26, 28. 29, 29; II.
+H3: 16, 7. 10. Selbst Assaph und Jeduthun macht er zu חזה (II. Chr. 29, 30. 35, 15).
+
+E1: ראה [*ro'eh*] or חזה [*ḥozeh*] (the seer): see 2 Chr 9:29; 12:15; 19:2; 1 Chr 9:22; 26:28; 29:29; 2 Chr 16:7, 10.
+E2: He even makes Asaph and Jeduthun into a חזה (2 Chr 29:30; 35:15).
+
+======== u144  (2 H, 2 E)
+H1: II. 13, 22: במדרש הנביא עדו.
+H2: Vgl. [l. ib.] 24, 27 [על מדרש ספר המלכים beide Male als schriftliche (כתובים) Werke].
+
+E1: 2 Chr 13:22: במדרש הנביא עדו ["in the midrash of the prophet Iddo"].
+E2: Cf. ⟨read: ibid.⟩ 24:27 ⟨על מדרש ספר המלכים ["in the midrash of the book of the kings"]; both times as written (כתובים) works⟩.
+
+======== u145  (1 H, 1 E)
+H1: [des — Iddo del.]
+
+E1: ⟨delete "of the prophet Iddo".⟩
+
+======== u146  (3 H, 2 E)
+H1: Wenn I. Chr. 3, 21—24 von Jesaia bis Jochanan *neun* Geschlechter enthält (wie bei den LXX und nach der Meinung des R. Binjamin bei R. Azaria [l. Asaria] de Rossi in meor enajim f. 123 a), so müsste der leztgedachte circa 270 Jahre vor Chr. gelebt haben; wenn aber nur *sechs*, so würde er doch bis zum Jahre 350 hinabreichen.
+H2: Nach der letztern Annahme fiele (Vers 22) Schemaja ben Schechanja, übereinstimmend mit Neh.
+H3: 3, 29, in Nehemia’s Zeit.
+
+E1: If 1 Chr 3:21–24 contains *nine* generations from Jeshaiah to Johanan (as in the Septuagint, and according to the opinion of R. Benjamin in R. Azaria ⟨read: Asaria⟩ de' Rossi, *Me'or Einayim* 123a), then the last-named must have lived about 270 BCE; but if only *six*, he would still reach down to the year 350.
+E2: On the latter assumption, Shemaiah son of Shecaniah (verse 22) would fall in the time of Nehemiah, in agreement with Neh 3:29.
+
+======== u147  (4 H, 3 E)
+H1: סוף [del.], חשבון sind [l. ist] nur in Koheleth, בַּקָּשָׁה [דחף] nur in Esther, הֵיךְ מְמַנֶּה מַרְעִיד [אלף אלפים, ממשל, מדע (scientia), לכלה, סליחות, עצר כח] nur in Daniel, [נִבְעַת in Esther und Daniel, מלְאֲכות nur in dem späten Ps. 73] noch zu finden. אגרטל scheint, wie כפור, אדרכן und אחשדרפן, schon im echten Esra vorgekommen zu sein (vergl. Eichhorn orient. Biblioth. Th. I. S. 229) [תורת אמת findet sich auch bei Maleachi].
+H2: Nur dem Chronisten gehören [אלגמים] אֲסֻפִּים אַרְגָּוָן [בדק], נוּפָה גַּנְזַךְ, [הזניח (verwerfen), חבתים, חזות, יסד, יצִאים, כבש, כרבל] כַּרְמִיל [מבין (Lehrer)], מִדְרָשׁ [מכלות, מעל, מערמים, מפלגות, מפשעה, מצלתים, מקח, מִרְשַׁעַת], נְדָן, [נסבה], סוֹפֵר (Schriftkundiger [l. Schriftgelehrter]), ספָר (II. 2, 16), ספר משה, פלֻגות, צעצועים, צֶפֶת], צֶרֶךְ, חבְתים, בדק, כבש, (ח׳ כ׳ ב׳ del.) [רפסד], רִשְׁיוֹן, [שֶׁקֶט שפוט], תְבוּסָה, תלמיד.
+H3: Vgl. hiermit *Gesenius* Geschichte der hebr.
+H4: Sprache S. 38 etc., *Gramberg* a. a. O. S. 5—10 [40—44].
+
+E1: סוף ["end"] ⟨delete⟩, חשבון ["reckoning"] are ⟨read: is⟩ found only in Koheleth; בַּקָּשָׁה ["request"] ⟨דחף ["hasten"]⟩ only in Esther; הֵיךְ מְמַנֶּה מַרְעִיד ⟨אלף אלפים, ממשל, מדע (*scientia*), לכלה, סליחות, עצר כח⟩ only in Daniel; ⟨נִבְעַת in Esther and Daniel, מלְאֲכות only in the late Ps 73⟩. אגרטל seems, like כפור, אדרכן and אחשדרפן, to have occurred already in the genuine Ezra (cf. Eichhorn, *Orient. Biblioth.*, part I, p. 229) ⟨תורת אמת is found also in Malachi⟩.
+E2: Only to the Chronicler belong ⚠18 ⟨אלגמים⟩ אֲסֻפִּים אַרְגָּוָן ⟨בדק⟩, נוּפָה גַּנְזַךְ ⚠19, ⟨הזניח (to reject), חבתים, חזות, יסד, יצִאים, כבש, כרבל⟩ כַּרְמִיל ⟨מבין (teacher)⟩, מִדְרָשׁ ⟨מכלות, מעל, מערמים, מפלגות, מפשעה, מצלתים, מקח, מִרְשַׁעַת⟩, נְדָן, ⟨נסבה⟩, סוֹפֵר (*Schriftkundiger* ["one versed in writing"] ⟨read: *Schriftgelehrter* ["scribe"]⟩), ספָר (2 Chr 2:16), ספר משה, פלֻגות, צעצועים, צֶפֶת⟩, צֶרֶךְ, חבְתים, בדק, כבש, (ח׳ כ׳ ב׳ ⟨delete⟩) ⟨רפסד⟩, רִשְׁיוֹן, ⟨שֶׁקֶט שפוט⟩, תְבוּסָה, תלמיד.
+E3: Cf. with this Gesenius, *Geschichte der hebräischen Sprache*, pp. 38 etc.; Gramberg, loc. cit., pp. 5–10 ⟨40–44⟩.
+
+======== u148  (1 H, 1 E)
+H1: [f. Auch scheint er: Er citirt bereits unseren Jesaia (c. 36—39) und scheint.]
+
+E1: ⟨for "He also seems": "He already cites our Isaiah (ch. 36–39) and seems".⟩
+
+======== u149  (1 H, 2 E)
+H1: s. oben S. 17. 18. 22. Vgl. I. Chr. 16, 8 etc.
+
+E1: See above, pp. 17, 18, 22.
+E2: Cf. 1 Chr 16:8 etc.
+
+======== u150  (1 H, 1 E)
+H1: [Gramberg S. 36 ff.]
+
+E1: ⟨Gramberg, pp. 36 ff.⟩
+
+======== u151  (2 H, 3 E)
+H1: Dahingegen erscheint er älter als Juda Maccabi, da er von dem Chanuka-Feste nichts weiss⟦p051:b⟧; überhaupt älter als die Periode der syrischen Verfolgungen, indem sein Buch eine ruhige Zeit beurkundet, in welcher man der Befestigung des Tempeldienstes und dem Gesetzes-Studium ungestörte Musse widmen durfte.
+H2: Er schweigt von Sirachs älterm Zeitgenossen, dem Hohenpriester Simon dem Gerechten, den er als Tempel-Restaurator gewiss nicht würde unerwähnt gelassen haben; es möchte wohl auch sein Verbleiben in der Zahl der heiligen Schriften ein Zeichen sein, dass Sirach später als der Chronist geblühet.
+
+E1: On the other hand, he appears to be older than Judah Maccabee, since he knows nothing of the festival of Hanukkah;{b} in general he appears older than the period of the Syrian persecutions, since his book bears witness to a quiet time, in which people could devote undisturbed leisure to the consolidation of the Temple service and to the study of the Torah.
+E2: He is silent about Sirach's older contemporary, the high priest Simon the Just, whom he would certainly not have left unmentioned, since Simon restored the Temple.
+E3: The fact that his book remained in the number of the holy writings may well also be a sign that Sirach flourished later than the Chronicler.
+
+======== u152  (1 H, 2 E)
+H1: s. Esra 10, 9 (am 20. des neunten Monats) und ib. 16 (am 1. des zehnten Monats); bekanntlich dauert jenes Fest vom 25. des neunten bis zum 2. oder 3. des zehnten Monats, und wenn es auch zur Zeit des Esra noch nicht vorhanden gewesen, so hätte der Chronist doch desselben Erwähnung gethan oder darauf Rücksicht genommen.
+
+E1: See Ezra 10:9 (on the 20th of the ninth month) and ibid. 16 (on the 1st of the tenth month).
+E2: As is well known, that festival lasts from the 25th of the ninth month to the 2nd or 3rd of the tenth month; and even if it did not yet exist in Ezra's time, the Chronicler would still have mentioned it or taken it into account.
+
+======== u153  (1 H, 1 E)
+H1: [In der That hat Sirach bereits die chronistischen Ansichten von David’s Tempel-Einrichtungen⟦p051:c⟧.] So wäre denn die nächste Grenze der Anfang des zweiten Jahrhunderts der Seleucidischen Aere, und die mittlere kaum um 2 Generationen fehlende, Zeitbestimmung für die Abfassung der Chronik das Jahr 260 vor Chr.
+
+E1: ⟨In fact Sirach already has the Chronicler's views of David's arrangements for the Temple.{c}⟩ So the nearest limit would be the beginning of the second century of the Seleucid era [c. 212 BCE]; and the middle dating for the composition of Chronicles, which can hardly be off by more than 2 generations, would be the year 260 BCE.
+
+======== u154  (1 H, 1 E)
+H1: [47, 11 ff.]
+
+E1: ⟨[Sir] 47:11 ff.⟩
+
+======== u155  (5 H, 5 E)
+H1: Durch eine von dem bisherigen unabhängige Betrachtung werden wir in Bezug auf das Alter des Chronisten auf denselben Zeitpunkt⟦2⟧ hingewiesen.
+H2: Der unter dem Namen der *grossen* *Synagoge*⟦p052:a⟧ bekannte Verein von Priestern und Gesetzlehrern, an dessen Existenz und stiller, daher wohl den Zeitgenossen unbemerkt vorübergegangener, Wirksamkeit, kein erheblicher Grund zu zweifeln ist[⟦p052:aa⟧], kann nicht später als 240 bis 220 J. vor Chr. geblühet haben.
+H3: Sei es, dass derselbe sich innerhalb einer bestimmten Periode organisirt, oder seit Esra als Schule oder Aufeinanderfolge der Soferim[⟦p052:ab⟧] gewirkt habe, immer muss er bald nach jener Zeit und kurz nach Simon dem Gerechten eingegangen sein.
+H4: Denn von dem gedachten Simon an ist uns die Reihenfolge der Lehrer in den Pirke Aboth namentlich aufbewahrt, und Simon wird als eines der letzten Mitglieder jenes Vereins
+H5: — der schon in die Zeit Esra’s, ja selbst Serubabels verlegt wird — genannt.
+
+E1: An observation independent of the preceding one points us to the same date{2} for the age of the Chronicler.
+E2: The association of priests and teachers of the Torah known by the name of the *Great Synagogue*{a} [the Great Assembly] cannot have flourished later than 240 to 220 BCE.
+E3: There is no serious reason to doubt its existence and its quiet activity, which therefore probably passed unnoticed by contemporaries ⟨{aa}⟩.
+E4: Whether it was organised within a fixed period, or worked from the time of Ezra on as a school or as a succession of the Soferim ⟨{ab}⟩ [scribes], it must in any case have come to an end soon after that time and shortly after Simon the Just.
+E5: For from this Simon on, the succession of the teachers is preserved for us by name in the *Pirkei Avot*, and Simon is named as one of the last members of that association, which is placed as early as the time of Ezra, and even of Zerubbabel.
+
+======== u156  (1 H, 1 E)
+H1: [Zeitpunct.]
+
+E1: ⟨*Zeitpunct* [another spelling of *Zeitpunkt*, "date"].⟩
+
+======== u157  (1 H, 1 E)
+H1: כנסת הגדולה.
+
+E1: כנסת הגדולה [*keneset ha-gedolah*, "the Great Assembly"].
+
+======== u158  (1 H, 1 E)
+H1: [S. Hartmann, die enge Verbindung S. 123, 127, 147. 148.]
+
+E1: ⟨See Hartmann, *Die enge Verbindung*, pp. 123, 127, 147, 148.⟩
+
+======== u159  (1 H, 1 E)
+H1: [סופרים γραμματεῖς I. Macc. 7, 12.]
+
+E1: ⟨סופרים [*soferim*], γραμματεῖς [*grammateis*, "scribes"], 1 Macc 7:12.⟩
+
+======== u160  (4 H, 4 E)
+H1: Der grossen Synagoge wird die Einführung der täglichen Gebete zugeschrieben.
+H2: In der That weiss Daniel schon von den dreimaligen täglichen Gebeten⟦p052:b⟧, allein der Chronist spricht weder von dergleichen Gebeten, noch von Synagogen, noch von Sabbats-Vorlesungen, wiewohl von ausserordentlichen und deutlichen Vorlesungen und Erläuterungen des Gesetzes an Festtagen.
+H3: Diese Betrachtung führt mithin gleichfalls zu dem Schluss, dass der Chronist älter als Simon und mindestens ein Zeitgenosse des Vereins gewesen sei.
+H4: Bemerkenswerth bleibt es immer, dass das Wort תלמיד (Schüler) zuerst in der Chronik und dem Wahlspruche der grossen Synagoge auftritt⟦p052:c⟧.
+
+E1: The introduction of the daily prayers is ascribed to the Great Synagogue.
+E2: In fact Daniel already knows of the prayers three times a day,{b} but the Chronicler speaks neither of such prayers, nor of synagogues, nor of Sabbath readings, though he does speak of extraordinary and clear readings and explanations of the Torah on festivals.
+E3: So this observation, too, leads to the conclusion that the Chronicler was older than Simon and at least a contemporary of the association.
+E4: It always remains remarkable that the word תלמיד [*talmid*] (pupil) first appears in Chronicles and in the motto of the Great Synagogue.{c}
+
+======== u161  (1 H, 1 E)
+H1: Dan. 6, 11.
+
+E1: Dan 6:11.
+
+======== u162  (1 H, 2 E)
+H1: I. Chron. 25, 8; Mischna Aboth c. 1 § 1. Sifri דברים Col. 120. Mechiltha f. 4 a.
+
+E1: 1 Chr 25:8; Mishnah Avot 1:1.
+E2: *Sifrei*, דברים [Deuteronomy], col. 120. Mekhilta 4a.
+
+======== u163  (5 H, 5 E)
+H1: Demnach ist das Werk des Chronisten in der nachprophetischen Zeit erschienen, als Gesetz und Propheten längst bekannt und als Erbthum der Vorzeit verehrt waren.
+H2: Mehreres, was in jener spätern Epoche bekannt und geschrieben wurde, zählte man zu den heiligen Schriften, wenn es der Aufmerksamkeit der Nation würdig erachtet wurde, so auch die Chronik; aber zu den Propheten, die längst aufgehört hatten, konnte sie nicht mehr gezählt werden.
+H3: Bald nach der Abfassungszeit der Chronik, als die Verehrung der älteren Schriften, deren Urheber in Vergessenheit geriethen, immer höher stieg, und die heiligen Nationalwerke so ziemlich ihren gegenwärtigen Umfang hatten, war es
+H4: — einzelne Gesänge etwa ausgenommen
+H5: — neueren Schriften nicht mehr möglich, jenen im Range gleichzukommen, selbst Sirach nicht, und nur einem einzigen Autor aus der Heldenepoche der, an Propheten-Begeisterung erinnernden, Maccabäer gelang es, doch nur unter der Hülle des Daniel, allmählig einen Platz unter den Hagiographen zu erhalten.
+
+E1: Accordingly, the work of the Chronicler appeared in the post-prophetic period, when the Torah and the Prophets had long been known and were revered as the heritage of former times.
+E2: Several things that became known and were written in that later epoch were counted among the holy writings, if they were judged worthy of the nation's attention, and so was Chronicles; but it could no longer be counted among the Prophets, who had long since ceased.
+E3: Soon after the time when Chronicles was composed, the veneration of the older writings, whose authors had been forgotten, rose ever higher, and the holy national works had more or less their present extent.
+E4: From then on it was no longer possible for newer writings (some single songs perhaps excepted) to equal them in rank, not even for Sirach.
+E5: Only a single author from the heroic age of the Maccabees, which recalls the inspiration of the prophets, succeeded in gradually gaining a place among the Ketuvim, and only under the cover of Daniel.
+
+======== u164  (2 H, 4 E)
+H1: Grösser als heutzutage war der Bestand der Kethubim (Schriften, Bücher) bei den Alten ohne Zweifel, da Koheleth auf vieles Bücherschreiben anspielt⟦p053:a⟧, dem Chronisten echte Quellen und jüngere Ueberlieferungeu vorlagen, Sirach noch späterhin zu den Kethubim gezählt wurde, die Maccabäischen Bücher sich auf Actenstücke und Geschichtswerke berufen und Josephus von Büchern spricht, die nach Artaxerxes geschrieben seien.
+H2: Allein die Obmacht der *heiligen* Schriften hat ihnen grossentheils den Untergang gebracht, manche sind vielleicht absichtlich unterdrückt worden⟦p053:b⟧, und da das Buch der Weisheit, Philo, Josephus und die ältesten Fragmente der hebräischen Literatur von keinem anderweitigen biblischen Buche wissen: so darf man annehmen, dass bereits geraume Zeit vor der Zerstörung des Tempels und wohl nicht lange nach Sirach dem Uebersetzer, die heiligen Schriften den gegenwärtigen Cyclus umfassten.
+
+E1: Without doubt the stock of the Ketuvim (writings, books) was larger among the ancients than today.
+E2: Ecclesiastes alludes to the writing of many books;{a} the Chronicler had genuine sources and later traditions⚠20 before him; Sirach was still counted among the Ketuvim later on; the books of Maccabees appeal to documents and historical works; and Josephus speaks of books written after Artaxerxes.
+E3: But the supremacy of the *holy* writings has brought most of them to ruin, and some were perhaps deliberately suppressed.{b}
+E4: And since the Book of Wisdom, Philo, Josephus and the oldest fragments of Hebrew literature know of no other biblical book, we may assume that the holy writings comprised their present cycle a considerable time before the destruction of the Temple, and probably not long after Sirach the translator.
+
+======== u165  (1 H, 1 E)
+H1: Kohel. 12, 12.
+
+E1: Eccl 12:12.
+
+======== u166  (3 H, 3 E)
+H1: Es ist bekannt, dass man Koheleth und Ezechiel dem Publikum zu entziehen Willens war.
+H2: Vermuthlich wurden die, von den meist Sadducäischen Hasmonäern und den edomitisch-heidnischen Herodäern ausgegangenen, Schriften von der Nationalpartei gehasst.
+H3: [Eben so vermuthet Vatke B. 1 S. 390, dass vom Standpunkte des Naturdienstes ausgehende Werke der älteren Zeit gewiss vorhanden gewesen, aber im nachexilischen Geiste ihren Untergang gefunden.]
+
+E1: It is well known that there was an intention to withdraw Ecclesiastes and Ezekiel from the public.
+E2: Presumably the national party hated the writings that came from the Hasmoneans, who were mostly Sadducees, and from the Edomite and pagan Herodians.
+E3: ⟨Vatke, vol. 1, p. 390, likewise supposes that works of the older period written from the standpoint of nature worship certainly existed, but perished in the post-exilic spirit.⟩

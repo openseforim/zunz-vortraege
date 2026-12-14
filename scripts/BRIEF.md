@@ -223,3 +223,22 @@ G. **References, short modern form:** Mishnah and Jerusalem Talmud by chapter an
    `18d`); "fol." only before a bare leaf number (`fol. 52`). `p.` and `col.` stay.
 H. Keep: the calls, the ` ¦ ` marks, `⟨ ⟩` and `[ ]`, the Hebrew and Greek with their glosses, the ⚠ marks, the
    italics of spaced-out words, and Zunz's own first person and his judgements. Do not soften what he says.
+
+## Several units at the same time (chapter 2 on, 14-Dec-2026)
+
+- Your unit has the page files of its pages (`UNITS` in `scripts\config.py`: part, first image, last image) and the
+  English of every paragraph that BEGINS on those pages. The last paragraph of your unit usually ends on the first
+  page of the next unit: read that page's crops, translate the paragraph to its end, and translate the notes that
+  its end calls there. You do not write that page file: the next agent does.
+- The lines at the top of YOUR first page that end a paragraph of the unit before go into your page file as its
+  first lines (no blank line after `@`), with their calls and with all the notes of the page. **Put no ` ¦ ` mark
+  in these top lines**: the agent before you translates them as the end of one piece.
+- So the English of your last paragraph has no ` ¦ ` after the last mark of your own last page.
+- The check `--check-unit NN` reads the first page of the next unit if its file is there. If it reports a
+  difference in the calls of your last paragraph, or a missing note of the page after your last page, and that
+  page file is not there yet or was just written, run the check again at the end of your work. If the difference
+  stays, say so in your report: do not edit the other agent's file.
+- New short references (an author, a book, a periodical that is not in `data\abbreviations.json`): list them in
+  your report with the English short form you used, so that the table of sources can grow.
+- Write the English in the plain modern style of the section "Plain modern English" from the start, and the
+  references in the short forms of its rule G.

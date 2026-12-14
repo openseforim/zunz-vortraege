@@ -798,5 +798,205 @@
   "full": "Heimann Joseph Michael of Hamburg, who sent Zunz notes",
   "basis": "probable",
   "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Jos., Josua; I. Reg., Reg. I.; Jerem.; Jona; Habacuc; Maleachi",
+  "en": "Josh; 1 Kgs; Jer; Jonah; Habakkuk; Malachi",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Kohel., Koheleth",
+  "en": "Eccl; Ecclesiastes",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Chronik I. / II.; Chr.",
+  "en": "1 Chr / 2 Chr",
+  "full": "Chronicles, which Zunz also calls Dibre hajamim (*Divrei ha-Yamim*)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Sirach",
+  "en": "Sirach",
+  "full": "the Wisdom of Ben Sira (Ecclesiasticus)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "III. Esra",
+  "en": "3 Ezra [1 Esdras]",
+  "full": "the Greek book of Ezra of the Septuagint",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "LXX",
+  "en": "the Septuagint",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Aboth R. Nathan",
+  "en": "*Avot de-Rabbi Natan*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Midr. Prov.; Midr. Cant.",
+  "en": "Midrash Proverbs; Midrash Song of Songs",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Kidduschin",
+  "en": "Kiddushin",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Tanchuma",
+  "en": "*Tanḥuma*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Josephus Archäol.",
+  "en": "Josephus, *Antiquities*",
+  "full": "Jewish Antiquities",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Origenes bei Eichhorn",
+  "en": "Origen in Eichhorn",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Philo ed. Mangey",
+  "en": "Philo, ed. Mangey",
+  "full": "Thomas Mangey's edition of Philo (London 1742)",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "חמדת ימים",
+  "en": "*Ḥemdat Yamim*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Eichhorn Einl., Einleitung",
+  "en": "Eichhorn, *Einleitung*",
+  "full": "J. G. Eichhorn, Einleitung in das Alte Testament",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Eichhorn orient. Biblioth.",
+  "en": "Eichhorn, *Orient. Biblioth.*",
+  "full": "a periodical of J. G. Eichhorn; the exact title is not checked",
+  "basis": "guess",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Hitzig Begriff der Kritik",
+  "en": "Hitzig, *Begriff der Kritik*",
+  "full": "F. Hitzig, Begriff der Kritik am Alten Testamente",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Bretschneider capita theol. jud.",
+  "en": "Bretschneider, *Capita theologiae Judaeorum*",
+  "full": "K. G. Bretschneider",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Hartmann die enge Verbindung",
+  "en": "Hartmann, *Die enge Verbindung*",
+  "full": "A. T. Hartmann, Die enge Verbindung des Alten Testaments mit dem Neuen",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Winer bibl. Realwb.",
+  "en": "Winer, *Biblisches Realwörterbuch*",
+  "full": "G. B. Winer, 2nd edition",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "de Wette, Beiträge",
+  "en": "de Wette, *Beiträge*",
+  "full": "W. M. L. de Wette, Beiträge zur Einleitung in das Alte Testament",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Gramberg die Chronik",
+  "en": "Gramberg, *Die Chronik*",
+  "full": "C. P. W. Gramberg, on the historical character and the age of Chronicles",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Wilkins",
+  "en": "Wilkins",
+  "full": "probably David Wilkins, who edited the Targum of Chronicles",
+  "basis": "guess",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Gesenius Geschichte der hebr. Sprache",
+  "en": "Gesenius, *Geschichte der hebräischen Sprache*",
+  "full": "W. Gesenius, Geschichte der hebräischen Sprache und Schrift",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Vatke B. 1",
+  "en": "Vatke, vol. 1",
+  "full": "W. Vatke, probably Die biblische Theologie, vol. 1",
+  "basis": "guess",
+  "variants": []
  }
 ]
