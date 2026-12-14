@@ -998,5 +998,389 @@
   "full": "W. Vatke, probably Die biblische Theologie, vol. 1",
   "basis": "guess",
   "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Hosea; Nahum; Tobia; Judith",
+  "en": "Hos; Nahum; Tobit; Judith",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Math., Matth.; Marc.; Luc.; Apost.",
+  "en": "Matt; Mark; Luke; Acts",
+  "full": "books of the New Testament",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Chagiga; Cholin; Maccoth; Schebuoth; Themura; Beza; Sebachim; Bechoroth; Horajoth; Pesachim",
+  "en": "Ḥagigah; Ḥullin; Makkot; Shevuot; Temurah; Beitzah; Zevaḥim; Bekhorot; Horayot; Pesaḥim",
+  "full": "tractates of the Babylonian Talmud",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Mikwaoth; Schebiith; Challa; Oholoth; Para; Kelim; Sabim; Therumoth",
+  "en": "Mikva'ot; Shevi'it; Ḥallah; Oholot; Parah; Kelim; Zavim; Terumot",
+  "full": "tractates of the Mishnah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Sifra",
+  "en": "*Sifra*",
+  "full": "the halakhic midrash on Leviticus, cited by column",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Sifri sutta",
+  "en": "*Sifrei Zuta*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Ber. rab., Beresch. rab., Bereschith rabba; Vajikra rabba; Bamidb. rabba",
+  "en": "Bereshit Rabbah; Vayikra Rabbah; Bamidbar Rabbah",
+  "full": "Midrash Rabbah on Genesis, Leviticus and Numbers, cited by the leaf of an old edition",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Midrasch Thren.; Midrasch Koheleth",
+  "en": "Midrash Lamentations; Midrash Ecclesiastes",
+  "full": "Eikhah Rabbah; Kohelet Rabbah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Tana debe Eliahu; Seder Eliahu sutta, Eliahu sutta",
+  "en": "*Tanna de-Vei Eliyahu*; *Seder Eliyahu Zuta*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Seder Olam sutta",
+  "en": "*Seder Olam Zuta*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Derech erez",
+  "en": "*Derekh Eretz*",
+  "full": "the minor tractate",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Megillath Setharim",
+  "en": "*Megillat Setarim*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Boraitha der Stiftshütte",
+  "en": "Baraita of the Tabernacle",
+  "full": "Baraita di-Melekhet ha-Mishkan",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Targ. hieros.",
+  "en": "the Jerusalem Targum",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Halachoth gedoloth, הלכות גדולות",
+  "en": "*Halakhot Gedolot*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Philo, Leg. ad. Cajum",
+  "en": "Philo, *Legatio ad Gaium*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Josippon",
+  "en": "Josippon",
+  "full": "the medieval Hebrew book of Josippon",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Aruch",
+  "en": "the *Arukh*",
+  "full": "the Talmudic dictionary of R. Nathan ben Jehiel of Rome, cited by headword",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Scherira Gaon bei Juchasin",
+  "en": "R. Sherira Gaon in *Yuḥasin*",
+  "full": "the Epistle of R. Sherira Gaon as printed in the Yuḥasin",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Nachschon Gaon bei Mordechai",
+  "en": "R. Naḥshon Gaon in the Mordekhai",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Jad chasaka, יד חזקה; Mischne Tora",
+  "en": "*Yad ha-Ḥazakah*; *Mishneh Torah*",
+  "full": "Maimonides' code",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "ס׳ המצות; שמנה פרקים",
+  "en": "*Sefer ha-Mitzvot*; *Shemonah Perakim*",
+  "full": "works of Maimonides",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "כסף משנה; מגיד משנה; מגדל עז; השגות (R. Abraham b. David, ראב״ד)",
+  "en": "*Kesef Mishneh*; *Maggid Mishneh*; *Migdal Oz*; the *Hassagot* of Rabad",
+  "full": "commentaries and glosses on the Mishneh Torah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Nachmanides (zum Pentateuch); שער הגמול; ס׳ הזכות",
+  "en": "Naḥmanides (on the Torah); *Sha'ar ha-Gemul*; *Sefer ha-Zekhut*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Ascher zu Cholin; חדושי רשב״א; חדושי הרשב״ץ; שטה מקבצת; רשב״ם ב״ב",
+  "en": "R. Asher on Ḥullin; *Ḥiddushei ha-Rashba*; *Ḥiddushei ha-Rashbatz*; *Shiṭṭah Mekubbeẓet*; Rashbam on Bava Batra",
+  "full": "Talmud commentaries",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Simson zu Mischna; R. Isak aus Siponte",
+  "en": "R. Samson on the Mishnah; R. Isaac of Siponto",
+  "full": "commentators on the Mishnah (R. Samson of Sens)",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "סמ״ג, R. Moses mikozzi; Elia Misrachi zu סמ״ג",
+  "en": "the *Semag*, R. Moses of Coucy; Elijah Mizraḥi on the *Semag*",
+  "full": "Sefer Mitzvot Gadol",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "ראב״ן; רוקח; ס׳ חסידים; ס׳ התרומה; ס׳ העתים; ס׳ המכריע; ס׳ כריתות",
+  "en": "*Ra'avan*; *Roke'aḥ*; *Sefer Ḥasidim*; *Sefer ha-Terumah*; *Sefer ha-Ittim*; *Sefer ha-Makhria*; *Sefer Keritut*",
+  "full": "medieval halakhic works",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "שו״ת מהר״ם; תשובת הגאונים",
+  "en": "Responsa of Maharam; *Teshuvat ha-Geonim*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Tobia לקח טוב",
+  "en": "R. Tobiah, *Lekaḥ Tov*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Recanate",
+  "en": "Recanati",
+  "full": "R. Menaḥem Recanati",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "כפתר ופרח, Parchi",
+  "en": "*Kaftor va-Feraḥ*, Parḥi",
+  "full": "Estori ha-Parḥi (1322); the work is a reader on this site",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Menachem ben Serach, צדה לדרך",
+  "en": "R. Menaḥem ben Zeraḥ, *Ẓedah la-Derekh*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Abraham halevi, ספר הקבלה; שבט יהודה; שלשלת הקבלה; R. Jechiel, סדר הדורות",
+  "en": "R. Abraham ha-Levi, *Sefer ha-Kabbalah*; *Shevet Yehudah*; *Shalshelet ha-Kabbalah*; R. Jehiel, *Seder ha-Dorot*",
+  "full": "Hebrew chronicles",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Azulai, Schem-hagedolim, שם הגדולים",
+  "en": "Azulai, *Shem ha-Gedolim*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Isaak Lamperonti, פחד יצחק",
+  "en": "R. Isaac Lamperonti, *Paḥad Yitzḥak*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "מתנות כהנה; דרך חיים zu Aboth; נחלת שמעוני; מעשיות; חבור יפה מהישועה",
+  "en": "*Mattenot Kehunnah*; *Derekh Ḥayyim* on Avot; *Naḥalat Shim'oni*; *Ma'asiyyot*; *Ḥibbur Yafeh me-ha-Yeshu'ah*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "עומר השכחה; פרחון; כללי שמואל; תחלת חכמה; אוצר הכבוד; מרפא לנפש; שערי שבועות; המצרף; הגהת ספרא",
+  "en": "*Omer ha-Shikheḥah*; *Parḥon*; *Kelalei Shemu'el*; *Teḥillat Ḥokhmah*; *Otzar ha-Kavod*; *Marpe la-Nefesh*; *Sha'arei Shevu'ot*; *ha-Meẓaref*; *Haggahat Sifra*",
+  "full": "titles as the agents transliterated them; the works are not yet identified one by one",
+  "basis": "guess",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Joseph Chabiba zu Alfasi",
+  "en": "R. Joseph Ḥabiba on Alfasi",
+  "full": "the Nimmukei Yosef",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Elia in Meturgeman",
+  "en": "Elijah [Levita] in the *Meturgeman*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Rapoport ערך מלים; רבינו נסים; רבינו נתן; Nachträge",
+  "en": "Rapoport, *Erekh Millin*; *R. Nissim*; *R. Nathan*; Addenda",
+  "full": "S. J. Rapoport's dictionary and his biographies of Rabbenu Nissim and of R. Nathan of Rome (the last is a reader on this site)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Zunz über Raschi",
+  "en": "Zunz, *Raschi*",
+  "full": "Zunz's own study of Rashi (1823)",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Isr. Annal.",
+  "en": "*Israelitische Annalen*",
+  "full": "the periodical edited by I. M. Jost",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Jost Geschichte",
+  "en": "Jost, *Geschichte*",
+  "full": "I. M. Jost, Geschichte der Israeliten",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Herzfeld Gesch.",
+  "en": "Herzfeld, *Geschichte*",
+  "full": "L. Herzfeld, Geschichte des Volkes Jisrael",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Lightf. opp.",
+  "en": "Lightfoot, *Opera*",
+  "full": "John Lightfoot",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Schleussner",
+  "en": "Schleussner",
+  "full": "J. F. Schleusner's lexicon of the Septuagint",
+  "basis": "guess",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Galatin; Buxtorf (Recensio); Bartolocci; Reimann; Wolf; J. Fabricius; Surenhus; Waehner; Im. Aboab, Nomologia; de Rossi, Catalogus",
+  "en": "Galatinus, *De arcanis*; Buxtorf, *Recensio operis Talmudici*; Bartolocci, *Bibliotheca rabbinica*; Reimann; Wolf, *Bibliotheca*; J. Fabricius; Surenhusius; Waehner, *Antiquitates Ebraeorum*; Immanuel Aboab, *Nomologia*; de Rossi, *Catalogus*",
+  "full": "older Christian and Jewish scholars on the Mishnah and the Talmud",
+  "basis": "probable",
+  "variants": []
  }
 ]

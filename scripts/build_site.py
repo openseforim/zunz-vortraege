@@ -124,12 +124,17 @@ def fn_id(stem, lab):
     return f"{stem}-{lab}"
 
 
+def show_label(stem, lab):
+    """The mark of a note as the print has it, where the page file needs another one (config.LABELS)."""
+    return getattr(C, "LABELS", {}).get((stem, lab), lab)
+
+
 def call_html(stem, lab, anchor):
     """A call to the note `lab` of page `stem`. The call in the English carries the id that the note's back link
     goes to."""
     ident = f' id="fnref-{fn_id(stem, lab)}"' if anchor else ""
     return (f'<sup class="fn"{ident}><a href="#fn-{fn_id(stem, lab)}" title="note {lab} of p. {page_label(stem)}">'
-            f'{lab}</a></sup>')
+            f'{show_label(stem, lab)}</a></sup>')
 
 
 CORPUS = ROOT.parent / "corpora" / "sefaria"
@@ -139,7 +144,7 @@ _works = {}
 def _plain_name(s):
     import unicodedata
     s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
-    return s.replace("'", "").replace("’", "").lower()
+    return s.replace("'", "").replace("’", "").lower().replace("ch", "h")      # Pesaḥim = Pesachim
 
 
 def _work(kind, name):
@@ -185,6 +190,10 @@ def link_more(text):
         more_stats["linked"] += 1
         return f'<a class="ref" href="https://www.sefaria.org/{ref}">{m.group(0)}</a>'
     text = MORE.sub(one, text)
+    # a leaf of the Babylonian Talmud in a tractate that the English spells with ḥ (Sefaria: ch)
+    text = re.sub(r"(?<![\w,] )\b(Pesaḥim|Menaḥot|Zevaḥim|Ḥagigah|Ḥullin) (\d{1,3}[ab])\b(?![^<]*</a>)",
+                  lambda m: f'<a class="ref" href="https://www.sefaria.org/{m.group(1).replace("ḥ", "ch").replace("Ḥ", "Ch")}.'
+                            f'{m.group(2)}">{m.group(0)}</a>', text)
     return AVOT.sub(lambda m: f'<a class="ref" href="https://www.sefaria.org/Pirkei_Avot.{m.group(1)}">{m.group(0)}</a>', text)
 
 
@@ -465,7 +474,7 @@ def part_page(num):
             # sentence view keeps only the sentence spans and the phone layout hides the row number
             up = (f'<a class="fnback" href="#fnref-{fid}" title="Back to the place of note {lab} in the text" '
                   f'aria-label="Back to the text">↩</a><b class="mk"><span class="pg">p. {page_label(stem)},</span> '
-                  f'{lab})</b> ')
+                  f'{show_label(stem, lab)})</b> ')
             pre = f'<span class="fntarget" id="fn-{fid}" style="scroll-margin-top:6rem"></span>' + up
         else:
             n_text += 1

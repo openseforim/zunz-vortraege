@@ -258,3 +258,27 @@ H. Keep: the calls, the ` ¦ ` marks, `⟨ ⟩` and `[ ]`, the Hebrew and Greek 
   names the German page files and the English files that are yours to edit; you read the neighbouring files but do
   not edit them, and you report faults that you see in them.
 - Report file: `data\work\review-<name in your task>.md`.
+
+## From chapter 3 on: read from the colour scan (owner, 14-Dec-2026)
+
+This section replaces the "Inputs" above for the page images.
+
+- **Read every page on the colour crops:**
+  `D:\Claude\judaica\openseforim-scans\kaggle\hebpass\vortraege\crops2\pNNNN_0.jpg`, `_1.jpg`, `_2.jpg` (top, middle,
+  foot; they overlap; full size, from the second scan, another copy of the book). Read all three of EVERY page,
+  at most 6 images in one message. Thin strokes, small Hebrew, Greek accents and brackets are whole in this scan.
+- The OCR lines are still `...\hebpass\vortraege\lines\pNNNN.txt` (made from the Google scan): a first reading of
+  the German only.
+- **A doubtful place:** cut it larger from both scans with `py -3.13 -I scripts\crop.py IMAGE x0 y0 x1 y1 OUT.png`
+  (Google scan) and the same with `--scan 2` (colour scan); write OUT into your unit folder. Where the two copies
+  differ, or a line of the colour scan is cut at the inner margin, the Google scan decides that line; say so in
+  your report.
+- **Vowel points** of a Hebrew word: set only the points that you see on the scan. Never add points from memory
+  or from the Bible text (the second reading of chapter 2 had to remove many).
+- **Long top lines:** when the lines at the top of your first page that end a paragraph of the unit before are
+  more than about 12 printed lines, put ` ¦ ` marks in them at sentence ends as in any long paragraph. The agent
+  before you translates them: it reads your page file when it is there and uses the same marks. If you are that
+  agent and the neighbour's file is not there yet, translate from the crops, then read the file when it appears
+  and set your marks to match it.
+- A unit has the paragraphs that BEGIN on its pages, each to its end, even when the end is some pages into the
+  next unit. The units of chapter 3 are cut so that every unit has paragraphs of its own.

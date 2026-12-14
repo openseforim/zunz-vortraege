@@ -1,0 +1,106 @@
+{
+ "1": {
+  "de": "die letzgenannten 10 Werke",
+  "note": "The print reads \"letzgenannten\", a misprint for \"letztgenannten\" (last-named); kept as printed in the German. The sum is right: 31+10+8+3+3×2+3×1 = 61, in 10 works."
+ },
+ "2": {
+  "de": "Ueberarbeitung[a¹]) … [a¹) S. Ber. rab. 45 d …] [a²) Ueber die Weisen-Versammlungen …]",
+  "note": "The print marks these two added notes a¹ and a² (a raised number after the letter; read on both scans). The build accepts only letters or numbers as call marks, so they are set as aa (for a¹) and ab (for a²) on this page. \"Ber. rab. 45 d\" is read as Bereshit Rabbah, leaf 45d of the edition Zunz used. In the text the print has \"[a¹])\": the ) of the call stands outside the bracket; dropped as for every call."
+ },
+ "3": {
+  "de": "Eichhorn Biblioth. Bd. 9. S. 426 ff).]",
+  "note": "The print has a stray closing parenthesis after \"ff\" with no opening one; kept in the German, left out in the English."
+ },
+ "4": {
+  "de": "das erste Auftreten der Sadducäer A. 166 bei Josephus",
+  "note": "\"A. 166\" is not resolved: \"A.\" is the year elsewhere in Zunz, but Josephus first names the Sadducees under Jonathan (Antiquities 13.171, about 145 BCE). It may be a year BCE or a page or section of an edition; kept as printed."
+ },
+ "5": {
+  "de": "Isr. Annal. 1830 S. 108",
+  "note": "Checked on the enlarged Google scan and on the colour scan: both read 1830. Jost's Israelitische Annalen appeared 1839–1841, so 1830 is probably a misprint for 1839; kept as printed."
+ },
+ "6": {
+  "de": "kam bei der Zerstörung Jerusalems um), ihre Vorgänger",
+  "note": "The closing parenthesis after \"um\" has no opening one in the print; the passage from \"Hillels Enkel\" to \"um\" was probably a parenthesis in the first edition, and the added bracket [Hillel soll … 235 d)] now stands where the opening parenthesis was. Kept as printed."
+ },
+ "7": {
+  "de": "Macc. 10, 51",
+  "note": "Read \"Macc.\" on both scans. The word רבון (Rabboni) stands in Mark 10:51, and 1 Macc 10:51 has nothing on it; \"Macc.\" is probably a misprint for \"Marc.\" (Mark). Kept as printed."
+ },
+ "8": {
+  "de": "alle Erinnerung aus der persischen Zeit verlöscht",
+  "note": "As printed (checked on the colour scan): \"aus der persischen Zeit\". The argument is about the period 160 BCE to 20 CE (and the century before it), not the Persian period; perhaps a slip of Zunz for an earlier period, or he means that all memory reaching back to the Persian period was lost. Translated as printed."
+ },
+ "9": {
+  "de": "Die Angabe [(Esra 3,11)]",
+  "note": "Read so on both scans. Ezra 3:11 says nothing about a sofer; the verse that calls Ezra a scribe of the words of the commandments is Ezra 7:11 (and \"counting\" is the explanation of Kiddushin 30a). Possibly a misprint for 7, 11; kept as printed."
+ },
+ "10": {
+  "de": "[Bereits vor der Maccabäischen Periode … Weines [aa)] und selbst der Vertheidigung am Sabbat [ab)].",
+  "note": "The bracket opened at \"Bereits\" has no closing bracket of its own in the print (p. 48, both scans): the only ] after it is the one that closes the call [ab)]. The addition probably ends after the call ab (or after \"rauben.\"); the English keeps the print's brackets as they stand."
+ },
+ "11": {
+  "de": "Tos. Sota c. 7",
+  "note": "\"Tos.\" stands here between \"Tosefta Berachoth cap 2\" and \"Aboth R. Nathan\" and is cited by chapter: it is the Tosefta (Tosefta Sotah 7, which has the list Mishnah, Midrash, Halakhot, Aggadot), not the Tosafot."
+ },
+ "12": {
+  "de": "Rosch ha-schan 7 a",
+  "note": "The print has \"haschan\" (line break \"ha-/schan\"), a misprint for \"haschana\"; kept in the German."
+ },
+ "13": {
+  "de": "anfgestellt",
+  "note": "The colour scan and the OCR of the Google scan read \"anfgestellt\", a misprint for \"aufgestellt\"; kept in the German."
+ },
+ "14": {
+  "de": "Macc. 7, 1",
+  "note": "The print has \"Macc.\" among New Testament references (Matthew, Acts, Luke). Probably a misprint for \"Marc.\" (Mark 7:1, on the washing of hands); kept as printed."
+ },
+ "15": {
+  "de": "[Nachmanides צו f. 84 d בתוספתא של פרשת מלואים id. שמיני 85 c ובברייתא של ··· id. 85 d בת״כ פ׳ ···]",
+  "note": "The two printed lines mix Hebrew and Latin pieces. They are read here as German lines with Hebrew blocks in left-to-right order (parashah, leaf, quotation), as in the other mixed lines of these notes. The dots may belong before ובברייתא instead of after של. Naḥmanides' text was not checked."
+ },
+ "16": {
+  "de": "Aruch [זרז 1] יחניף, ספר 2, רנק 3",
+  "note": "Headwords of the Arukh as read on the colour scan; the order of the bracketed addition [זרז 1] before יחניף is as printed. רנק is not a known headword (perhaps a misreading of the print or a misprint); the dot in יחניף may be a vowel point. Not checked against the Arukh."
+ },
+ "17": {
+  "de": "vgl. unten S. 49",
+  "note": "\"Below, p. 49\" stands on p. 50 of this edition; the reference may be a page of the first edition (1832) left unchanged. Kept as printed."
+ },
+ "18": {
+  "de": "R. Nathan l. l. קטה, קטף",
+  "note": "The second headword is small on the colour scan: קטף or קטה with a dot. Not checked against the Arukh."
+ },
+ "19": {
+  "de": "Hinak (Pesachim f. 101 b)",
+  "note": "The colour scan and the OCR of the Google scan read \"Hinak\"; the name is not identified."
+ },
+ "20": {
+  "de": "Sera (Cholin 141)",
+  "note": "The print has the leaf number 141 with no side (a or b); kept as printed."
+ },
+ "21": {
+  "de": "לקוטי הפרדם",
+  "note": "The last letter is printed as a final mem (ם) on both scans; the title is elsewhere לקוטי הפרדס (Likkutei ha-Pardes). Samekh and final mem are nearly alike in this type; kept as seen."
+ },
+ "22": {
+  "de": "R. Nathan l. l. הלמי",
+  "note": "Read on both scans, enlarged: the first letter looks like ה (the left leg seems apart from the roof), but ת cannot be excluded; the last letter is a yod (or a geresh drawn like a yod). Perhaps the Arukh entry תלמ(וד). Set as seen: הלמי."
+ },
+ "23": {
+  "de": "הלכות מכות 27, 8",
+  "note": "Clear on both scans: הלכות מכות. The Mishneh Torah has no treatise of this name with 27 chapters, and the Maggid Mishneh does not comment on all treatises; the reference is kept as printed and not resolved."
+ },
+ "24": {
+  "de": "s. v.] מרכף",
+  "note": "The last letter of the Arukh entry is a final letter with a mark inside: read as final pe (ף); final kaf with a dagesh (ךּ) is possible. \"H. u. Leyd. ms.\" (Hamburg? and Leiden manuscripts of the Arukh) is not resolved."
+ },
+ "25": {
+  "de": "Berichtiguugen",
+  "note": "The print has \"Berichtiguugen\" (both scans), a misprint for Berichtigungen; kept as printed in the German."
+ },
+ "26": {
+  "de": "der älteren גאוגים",
+  "note": "Both scans have גאוגים (the fourth letter is a gimel), a misprint for גאונים; kept as printed."
+ }
+}

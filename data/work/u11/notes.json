@@ -1,0 +1,9 @@
+{
+ "1": {"de": "anfgestellt", "note": "The colour scan and the OCR of the Google scan read \"anfgestellt\", a misprint for \"aufgestellt\"; kept in the German."},
+ "2": {"de": "Macc. 7, 1", "note": "The print has \"Macc.\" among New Testament references (Matthew, Acts, Luke). Probably a misprint for \"Marc.\" (Mark 7:1, on the washing of hands); kept as printed."},
+ "3": {"de": "[Nachmanides צו f. 84 d בתוספתא של פרשת מלואים id. שמיני 85 c ובברייתא של ··· id. 85 d בת״כ פ׳ ···]", "note": "The two printed lines mix Hebrew and Latin pieces. They are read here as German lines with Hebrew blocks in left-to-right order (parashah, leaf, quotation), as in the other mixed lines of these notes. The dots may belong before ובברייתא instead of after של. Naḥmanides' text was not checked."},
+ "4": {"de": "Aruch [זרז 1] יחניף, ספר 2, רנק 3", "note": "Headwords of the Arukh as read on the colour scan; the order of the bracketed addition [זרז 1] before יחניף is as printed. רנק is not a known headword (perhaps a misreading of the print or a misprint); the dot in יחניף may be a vowel point. Not checked against the Arukh."},
+ "5": {"de": "vgl. unten S. 49", "note": "\"Below, p. 49\" stands on p. 50 of this edition; the reference may be a page of the first edition (1832) left unchanged. Kept as printed."},
+ "6": {"de": "R. Nathan l. l. קטה, קטף", "note": "The second headword is small on the colour scan: קטף or קטה with a dot. Not checked against the Arukh."},
+ "7": {"de": "Hinak (Pesachim f. 101 b)", "note": "The colour scan and the OCR of the Google scan read \"Hinak\"; the name is not identified."}
+}

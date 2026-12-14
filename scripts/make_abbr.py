@@ -1,5 +1,5 @@
 """data/abbreviations.json: Zunz's short references and abbreviations, the English short forms that the translation
-uses, and what each one is. The table is kept here by hand and grows chapter by chapter (now: chapters 1 and 2).
+uses, and what each one is. The table is kept here by hand and grows chapter by chapter (now: chapters 1 to 3).
 basis: 'certain' (a standard work or a form that the text itself explains), 'probable' (the editor's
 identification, not yet checked against a catalogue), 'guess'.
 
@@ -144,6 +144,55 @@ T = [
  ("scholars", "Wilkins", "Wilkins", "probably David Wilkins, who edited the Targum of Chronicles", G, []),
  ("scholars", "Gesenius Geschichte der hebr. Sprache", "Gesenius, *Geschichte der hebräischen Sprache*", "W. Gesenius, Geschichte der hebräischen Sprache und Schrift", P, []),
  ("scholars", "Vatke B. 1", "Vatke, vol. 1", "W. Vatke, probably Die biblische Theologie, vol. 1", G, []),
+ # ---- added with chapter 3 (from the reports of the agents of units 8 to 13) ----
+ ("bible", "Hosea; Nahum; Tobia; Judith", "Hos; Nahum; Tobit; Judith", "", C, []),
+ ("bible", "Math., Matth.; Marc.; Luc.; Apost.", "Matt; Mark; Luke; Acts", "books of the New Testament", C, []),
+ ("rabbinic", "Chagiga; Cholin; Maccoth; Schebuoth; Themura; Beza; Sebachim; Bechoroth; Horajoth; Pesachim", "Ḥagigah; Ḥullin; Makkot; Shevuot; Temurah; Beitzah; Zevaḥim; Bekhorot; Horayot; Pesaḥim", "tractates of the Babylonian Talmud", C, []),
+ ("rabbinic", "Mikwaoth; Schebiith; Challa; Oholoth; Para; Kelim; Sabim; Therumoth", "Mikva'ot; Shevi'it; Ḥallah; Oholot; Parah; Kelim; Zavim; Terumot", "tractates of the Mishnah", C, []),
+ ("rabbinic", "Sifra", "*Sifra*", "the halakhic midrash on Leviticus, cited by column", C, []),
+ ("rabbinic", "Sifri sutta", "*Sifrei Zuta*", "", C, []),
+ ("rabbinic", "Ber. rab., Beresch. rab., Bereschith rabba; Vajikra rabba; Bamidb. rabba", "Bereshit Rabbah; Vayikra Rabbah; Bamidbar Rabbah", "Midrash Rabbah on Genesis, Leviticus and Numbers, cited by the leaf of an old edition", C, []),
+ ("rabbinic", "Midrasch Thren.; Midrasch Koheleth", "Midrash Lamentations; Midrash Ecclesiastes", "Eikhah Rabbah; Kohelet Rabbah", C, []),
+ ("rabbinic", "Tana debe Eliahu; Seder Eliahu sutta, Eliahu sutta", "*Tanna de-Vei Eliyahu*; *Seder Eliyahu Zuta*", "", C, []),
+ ("rabbinic", "Seder Olam sutta", "*Seder Olam Zuta*", "", C, []),
+ ("rabbinic", "Derech erez", "*Derekh Eretz*", "the minor tractate", C, []),
+ ("rabbinic", "Megillath Setharim", "*Megillat Setarim*", "", P, []),
+ ("rabbinic", "Boraitha der Stiftshütte", "Baraita of the Tabernacle", "Baraita di-Melekhet ha-Mishkan", P, []),
+ ("rabbinic", "Targ. hieros.", "the Jerusalem Targum", "", C, []),
+ ("rabbinic", "Halachoth gedoloth, הלכות גדולות", "*Halakhot Gedolot*", "", C, []),
+ ("ancient", "Philo, Leg. ad. Cajum", "Philo, *Legatio ad Gaium*", "", C, []),
+ ("ancient", "Josippon", "Josippon", "the medieval Hebrew book of Josippon", C, []),
+ ("hebrew", "Aruch", "the *Arukh*", "the Talmudic dictionary of R. Nathan ben Jehiel of Rome, cited by headword", C, []),
+ ("hebrew", "R. Scherira Gaon bei Juchasin", "R. Sherira Gaon in *Yuḥasin*", "the Epistle of R. Sherira Gaon as printed in the Yuḥasin", P, []),
+ ("hebrew", "R. Nachschon Gaon bei Mordechai", "R. Naḥshon Gaon in the Mordekhai", "", P, []),
+ ("hebrew", "Jad chasaka, יד חזקה; Mischne Tora", "*Yad ha-Ḥazakah*; *Mishneh Torah*", "Maimonides' code", C, []),
+ ("hebrew", "ס׳ המצות; שמנה פרקים", "*Sefer ha-Mitzvot*; *Shemonah Perakim*", "works of Maimonides", C, []),
+ ("hebrew", "כסף משנה; מגיד משנה; מגדל עז; השגות (R. Abraham b. David, ראב״ד)", "*Kesef Mishneh*; *Maggid Mishneh*; *Migdal Oz*; the *Hassagot* of Rabad", "commentaries and glosses on the Mishneh Torah", C, []),
+ ("hebrew", "Nachmanides (zum Pentateuch); שער הגמול; ס׳ הזכות", "Naḥmanides (on the Torah); *Sha'ar ha-Gemul*; *Sefer ha-Zekhut*", "", C, []),
+ ("hebrew", "R. Ascher zu Cholin; חדושי רשב״א; חדושי הרשב״ץ; שטה מקבצת; רשב״ם ב״ב", "R. Asher on Ḥullin; *Ḥiddushei ha-Rashba*; *Ḥiddushei ha-Rashbatz*; *Shiṭṭah Mekubbeẓet*; Rashbam on Bava Batra", "Talmud commentaries", P, []),
+ ("hebrew", "R. Simson zu Mischna; R. Isak aus Siponte", "R. Samson on the Mishnah; R. Isaac of Siponto", "commentators on the Mishnah (R. Samson of Sens)", P, []),
+ ("hebrew", "סמ״ג, R. Moses mikozzi; Elia Misrachi zu סמ״ג", "the *Semag*, R. Moses of Coucy; Elijah Mizraḥi on the *Semag*", "Sefer Mitzvot Gadol", C, []),
+ ("hebrew", "ראב״ן; רוקח; ס׳ חסידים; ס׳ התרומה; ס׳ העתים; ס׳ המכריע; ס׳ כריתות", "*Ra'avan*; *Roke'aḥ*; *Sefer Ḥasidim*; *Sefer ha-Terumah*; *Sefer ha-Ittim*; *Sefer ha-Makhria*; *Sefer Keritut*", "medieval halakhic works", P, []),
+ ("hebrew", "שו״ת מהר״ם; תשובת הגאונים", "Responsa of Maharam; *Teshuvat ha-Geonim*", "", P, []),
+ ("hebrew", "R. Tobia לקח טוב", "R. Tobiah, *Lekaḥ Tov*", "", C, []),
+ ("hebrew", "Recanate", "Recanati", "R. Menaḥem Recanati", C, []),
+ ("hebrew", "כפתר ופרח, Parchi", "*Kaftor va-Feraḥ*, Parḥi", "Estori ha-Parḥi (1322); the work is a reader on this site", C, []),
+ ("hebrew", "R. Menachem ben Serach, צדה לדרך", "R. Menaḥem ben Zeraḥ, *Ẓedah la-Derekh*", "", C, []),
+ ("hebrew", "R. Abraham halevi, ספר הקבלה; שבט יהודה; שלשלת הקבלה; R. Jechiel, סדר הדורות", "R. Abraham ha-Levi, *Sefer ha-Kabbalah*; *Shevet Yehudah*; *Shalshelet ha-Kabbalah*; R. Jehiel, *Seder ha-Dorot*", "Hebrew chronicles", C, []),
+ ("hebrew", "Azulai, Schem-hagedolim, שם הגדולים", "Azulai, *Shem ha-Gedolim*", "", C, []),
+ ("hebrew", "R. Isaak Lamperonti, פחד יצחק", "R. Isaac Lamperonti, *Paḥad Yitzḥak*", "", C, []),
+ ("hebrew", "מתנות כהנה; דרך חיים zu Aboth; נחלת שמעוני; מעשיות; חבור יפה מהישועה", "*Mattenot Kehunnah*; *Derekh Ḥayyim* on Avot; *Naḥalat Shim'oni*; *Ma'asiyyot*; *Ḥibbur Yafeh me-ha-Yeshu'ah*", "", P, []),
+ ("hebrew", "עומר השכחה; פרחון; כללי שמואל; תחלת חכמה; אוצר הכבוד; מרפא לנפש; שערי שבועות; המצרף; הגהת ספרא", "*Omer ha-Shikheḥah*; *Parḥon*; *Kelalei Shemu'el*; *Teḥillat Ḥokhmah*; *Otzar ha-Kavod*; *Marpe la-Nefesh*; *Sha'arei Shevu'ot*; *ha-Meẓaref*; *Haggahat Sifra*", "titles as the agents transliterated them; the works are not yet identified one by one", G, []),
+ ("hebrew", "R. Joseph Chabiba zu Alfasi", "R. Joseph Ḥabiba on Alfasi", "the Nimmukei Yosef", P, []),
+ ("hebrew", "Elia in Meturgeman", "Elijah [Levita] in the *Meturgeman*", "", C, []),
+ ("scholars", "Rapoport ערך מלים; רבינו נסים; רבינו נתן; Nachträge", "Rapoport, *Erekh Millin*; *R. Nissim*; *R. Nathan*; Addenda", "S. J. Rapoport's dictionary and his biographies of Rabbenu Nissim and of R. Nathan of Rome (the last is a reader on this site)", C, []),
+ ("scholars", "Zunz über Raschi", "Zunz, *Raschi*", "Zunz's own study of Rashi (1823)", P, []),
+ ("scholars", "Isr. Annal.", "*Israelitische Annalen*", "the periodical edited by I. M. Jost", P, []),
+ ("scholars", "Jost Geschichte", "Jost, *Geschichte*", "I. M. Jost, Geschichte der Israeliten", P, []),
+ ("scholars", "Herzfeld Gesch.", "Herzfeld, *Geschichte*", "L. Herzfeld, Geschichte des Volkes Jisrael", P, []),
+ ("scholars", "Lightf. opp.", "Lightfoot, *Opera*", "John Lightfoot", P, []),
+ ("scholars", "Schleussner", "Schleussner", "J. F. Schleusner's lexicon of the Septuagint", G, []),
+ ("scholars", "Galatin; Buxtorf (Recensio); Bartolocci; Reimann; Wolf; J. Fabricius; Surenhus; Waehner; Im. Aboab, Nomologia; de Rossi, Catalogus", "Galatinus, *De arcanis*; Buxtorf, *Recensio operis Talmudici*; Bartolocci, *Bibliotheca rabbinica*; Reimann; Wolf, *Bibliotheca*; J. Fabricius; Surenhusius; Waehner, *Antiquitates Ebraeorum*; Immanuel Aboab, *Nomologia*; de Rossi, *Catalogus*", "older Christian and Jewish scholars on the Mishnah and the Talmud", P, []),
 ]
 out = [{"group": g, "zunz": z, "en": en, "full": full, "basis": b, "variants": v} for g, z, en, full, b, v in T]
 (ROOT / "data" / "abbreviations.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
