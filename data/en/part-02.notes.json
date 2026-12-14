@@ -25,57 +25,45 @@
  },
  "7": {
   "de": "6, 13—28",
-  "note": "Checked on the enlarged scan: the print reads 13—28. Ezra 6 has only 22 verses, and its Aramaic ends at 6:18; probably a misprint for 13—18. Kept as printed."
+  "note": "Both scans (Google and the second copy) read 13—28 (second reading, 14-Dec-2026). Ezra 6 has only 22 verses, and its Aramaic ends at 6:18; probably a misprint for 13—18. Kept as printed."
  },
  "8": {
   "de": "I. Chron. 5, 20. 1. 23, 31",
-  "note": "The \"1.\" after 5, 20 is clear on the enlarged scan but its sense is not: perhaps a stray mark, or a verse (5, 20. 21?). Kept as printed."
- },
- "9": {
-  "de": "ומשמחתך ששמחת",
-  "note": "Read on a low-resolution enlargement of image 40 (p. 23, note n); the letters and the order of the two words are not certain, and the phrase is not identified in the morning prayer. The page file p040 belongs to the next unit."
+  "note": "Both scans have an Arabic \"1.\" after 5, 20 (not the Roman \"I.\"); its sense is not clear: perhaps a misprint for a verse (5, 20. 21?). Kept as printed."
  },
  "10": {
   "de": "sichtbar horvortritt",
-  "note": "The print has \"horvortritt\", a misprint for \"hervortritt\"; kept as printed in the German."
+  "note": "The print has \"horvortritt\" (confirmed on the scan), a misprint for \"hervortritt\"; kept as printed in the German."
  },
  "11": {
   "de": "8, 10 vgl. 2 Chr. 16, 27",
-  "note": "2 Chronicles 16 has 14 verses; the verse with חדוה is 1 Chr 16:27 (עז וחדוה במקמו). Kept as printed."
- },
- "12": {
-  "de": "אני אובין (ע״ן c. 3)",
-  "note": "The second letter of the abbreviation has a descender (ן) on the enlarged scan; ע״ז (Avodah Zarah) would be expected, but a zayin is not what is printed. Not resolved."
+  "note": "The print has \"2 Chr.\" (confirmed on the scan). 2 Chronicles 16 has 14 verses; the verse with חדוה is 1 Chr 16:27 (עז וחדוה במקמו). Kept as printed."
  },
  "13": {
   "de": "[jedoch ben Sima und Eden ben Joach (1, 6. 5, 6)]",
-  "note": "The print has \"jedoch\" (\"however\"); the sense and 2 Chr 29:12 (יואח בן זמה ועדן בן יואח) require the name Joach (Joah): a misprint, kept in the German. \"(1, 6. 5, 6)\" is as printed; it seems to mean 1 Chr 6:5, 6."
+  "note": "Both scans have \"jedoch\" (\"however\"); the sense and 2 Chr 29:12 (יואח בן זמה ועדן בן יואח) require the name Joach (Joah): a misprint, kept in the German; the English gives the intended name. \"(1, 6. 5, 6)\" is as printed; it seems to mean 1 Chr 6:5, 6."
  },
  "14": {
   "de": "dargestsllt",
-  "note": "A misprint of the print for \"dargestellt\"; kept as printed in the German."
+  "note": "A misprint of the print for \"dargestellt\" (confirmed on the scan); kept as printed in the German."
  },
  "15": {
   "de": "κατταβαλλόμενος",
-  "note": "Read on the scan enlarged from the zip: the print has a double tau (κατταβαλλόμενος); the Septuagint text of 2 Macc 2:13 has καταβαλλόμενος. Kept as printed; probably a misprint. The print also has τα αὐτὰ and και without accent, and Δαβιδ without accent."
+  "note": "Both scans (Google and the second copy, at full size) have the double tau: κατταβαλλόμενος. The Septuagint text of 2 Macc 2:13 has καταβαλλόμενος. A misprint, kept as printed. The print also has τα αὐτὰ and και with no accent, and Δαβιδ with no accent."
  },
  "16": {
-  "de": "Esra 8. 2 τὰ ἐν βάσιλικαῖς βίβλοις ἱεροφαντηθέντα",
-  "note": "The print has βάσιλικαῖς with an accent on the first alpha (for βασιλικαῖς), and 8. 2 with a point, not a comma. Kept as printed. The passage of Philo (ed. Mangey vol. 1 p. 379) was not checked."
+  "de": "Esra 8, 2 τὰ ἐν βάσιλικαῖς βίβλοις ἱεροραντήθεντα",
+  "note": "Both scans have ἱεροραντήθεντα (a rho, not a phi, after ἱερο-; the acute on the eta, none on the epsilon) and βάσιλικαῖς with an acute on the first alpha. Misprints for ἱεροφαντηθέντα and βασιλικαῖς, kept as printed; the translation follows ἱεροφαντηθέντα (\"revealed\"). The breathing on the first iota is too small to tell rough from smooth. Philo's passage (ed. Mangey vol. 1 p. 379) was not checked."
  },
  "17": {
   "de": "vergl. I. Chr. Chr. 6, 54",
-  "note": "The print repeats \"Chr.\" over the line break (\"I. Chr.\" at the end of one line, \"Chr. 6, 54\" at the start of the next): a misprint, kept."
+  "note": "The print repeats \"Chr.\" over the line break (\"I. Chr.\" at the end of one line, \"Chr. 6, 54\" at the start of the next), in both scans: a misprint, kept."
  },
  "18": {
   "de": "Nur dem Chronisten gehören [אלגמים] … תלמיד; also the lists of Daniel words",
-  "note": "The Hebrew word lists of this note (pp. 33–34 of the print) follow the German page files p050 and p051 of the next unit. The place of the square brackets inside the lists is hard to see on the scan (the bracket after צֶפֶת has no visible opening partner). My own reading of the scan differs in places: I read the Daniel list as סליחות, לכלה, מדע, ממשל, אלף אלפים [הֵיךְ … מַרְעִיד, עצר כח], and the Chronicler list as set left to right in alphabetical order. Not resolved."
+  "note": "Order: the compositor set this note word by word from left to right in the German line (each Hebrew word in itself right to left): the commas stand at the right of each word, (scientia), (verwerfen), (Lehrer) follow their words, and read so the whole list of the Chronicler's words, with the added ones, is in alphabetical order (אלגמים, אספים, ארגון, בדק, גופה, גנזך, הזניח ... תלמיד). Words without a comma between them (אספים ארגון, גופה גנזך, the Daniel words מרעיד ממנה היך, the letters ב׳ כ׳ ח׳ before del.) are given in the same left-to-right order; read as one Hebrew run from the right they would be היך ממנה מרעיד and ח׳ כ׳ ב׳. Real phrases (אלף אלפים, עצר כח, ספר משה, תורת אמת) are read from the right. The closing bracket after צֶפת has no opening partner in the print (both scans). (ב׳ כ׳ ח׳ del.) stands in round brackets, not square ones: it deletes the three words חבתים, בדק, כבש after צרך, which the added bracketed words put in their alphabetical places. The vowel points are set as printed, not as in the Bible (ממְנה, נִבעת, מלאֲכות, אסֻפים, אַרְגְוָן, רשְׁיון, תְבוסָה)."
  },
  "19": {
-  "de": "נוּפָה גַּנְזַךְ",
-  "note": "The first word may be גופה (1 Chr 10:12, \"body\"), a word found only in Chronicles; the scan is not clear between ג and נ. Kept as in the German page file."
- },
- "20": {
   "de": "jüngere Ueberlieferungeu",
   "note": "Checked on the enlarged scan: the print reads \"Ueberlieferungeu\", a misprint for \"Ueberlieferungen\" (traditions); kept as printed in the German."
  }

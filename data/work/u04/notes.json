@@ -1,34 +1,26 @@
 {
  "1": {
   "de": "6, 13—28",
-  "note": "Checked on the enlarged scan: the print reads 13—28. Ezra 6 has only 22 verses, and its Aramaic ends at 6:18; probably a misprint for 13—18. Kept as printed."
+  "note": "Both scans (Google and the second copy) read 13—28 (second reading, 14-Dec-2026). Ezra 6 has only 22 verses, and its Aramaic ends at 6:18; probably a misprint for 13—18. Kept as printed."
  },
  "2": {
   "de": "I. Chron. 5, 20. 1. 23, 31",
-  "note": "The \"1.\" after 5, 20 is clear on the enlarged scan but its sense is not: perhaps a stray mark, or a verse (5, 20. 21?). Kept as printed."
- },
- "3": {
-  "de": "ומשמחתך ששמחת",
-  "note": "Read on a low-resolution enlargement of image 40 (p. 23, note n); the letters and the order of the two words are not certain, and the phrase is not identified in the morning prayer. The page file p040 belongs to the next unit."
+  "note": "Both scans have an Arabic \"1.\" after 5, 20 (not the Roman \"I.\"); its sense is not clear: perhaps a misprint for a verse (5, 20. 21?). Kept as printed."
  },
  "4": {
   "de": "sichtbar horvortritt",
-  "note": "The print has \"horvortritt\", a misprint for \"hervortritt\"; kept as printed in the German."
+  "note": "The print has \"horvortritt\" (confirmed on the scan), a misprint for \"hervortritt\"; kept as printed in the German."
  },
  "5": {
   "de": "8, 10 vgl. 2 Chr. 16, 27",
-  "note": "2 Chronicles 16 has 14 verses; the verse with חדוה is 1 Chr 16:27 (עז וחדוה במקמו). Kept as printed."
- },
- "6": {
-  "de": "אני אובין (ע״ן c. 3)",
-  "note": "The second letter of the abbreviation has a descender (ן) on the enlarged scan; ע״ז (Avodah Zarah) would be expected, but a zayin is not what is printed. Not resolved."
+  "note": "The print has \"2 Chr.\" (confirmed on the scan). 2 Chronicles 16 has 14 verses; the verse with חדוה is 1 Chr 16:27 (עז וחדוה במקמו). Kept as printed."
  },
  "7": {
   "de": "[jedoch ben Sima und Eden ben Joach (1, 6. 5, 6)]",
-  "note": "The print has \"jedoch\" (\"however\"); the sense and 2 Chr 29:12 (יואח בן זמה ועדן בן יואח) require the name Joach (Joah): a misprint, kept in the German. \"(1, 6. 5, 6)\" is as printed; it seems to mean 1 Chr 6:5, 6."
+  "note": "Both scans have \"jedoch\" (\"however\"); the sense and 2 Chr 29:12 (יואח בן זמה ועדן בן יואח) require the name Joach (Joah): a misprint, kept in the German; the English gives the intended name. \"(1, 6. 5, 6)\" is as printed; it seems to mean 1 Chr 6:5, 6."
  },
  "8": {
   "de": "dargestsllt",
-  "note": "A misprint of the print for \"dargestellt\"; kept as printed in the German."
+  "note": "A misprint of the print for \"dargestellt\" (confirmed on the scan); kept as printed in the German."
  }
 }

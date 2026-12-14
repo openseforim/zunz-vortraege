@@ -242,3 +242,19 @@ H. Keep: the calls, the ` ¦ ` marks, `⟨ ⟩` and `[ ]`, the Hebrew and Greek 
   your report with the English short form you used, so that the table of sources can grow.
 - Write the English in the plain modern style of the section "Plain modern English" from the start, and the
   references in the short forms of its rule G.
+
+## Second reading from chapter 2 on: the two scans, and files by pages (14-Dec-2026)
+
+- **Cutting a word at full size:** `py -3.13 -I scripts\crop.py IMAGE x0 y0 x1 y1 OUT.png` (IMAGE = the number of the
+  page file; the region as fractions of the page; write OUT into your own folder `data\work\review\<your letter>\`).
+  This is the Google scan. The reading crops in `...\hebpass\vortraege\crops\` are reduced: never decide a doubtful
+  letter, digit, accent or bracket on them.
+- **The second scan** (another copy of the book, in colour): the same command with `--scan 2`. Use it for every
+  place that stays in doubt on the Google scan (a damaged letter, I. or II., 3 or 8, a faint bracket). Its margins
+  differ, so give a larger region. If the command says that the zip is not on disk or is not a zip file, the
+  download is not complete: go on with the Google scan and say in your report which places still need the second
+  scan.
+- A paragraph can run over many pages, so the English of a page is not always in the unit of that page. Your task
+  names the German page files and the English files that are yours to edit; you read the neighbouring files but do
+  not edit them, and you report faults that you see in them.
+- Report file: `data\work\review-<name in your task>.md`.

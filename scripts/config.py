@@ -9,7 +9,7 @@ TITLE_HTML = "Leopold Zunz, <i>Die gottesdienstlichen Vorträge der Juden</i>"
 SUBTITLE = ("The Discourses of the Jews in Divine Worship, Historically Developed (1832; 2nd edition 1892): the "
             "first history of the midrash and of the synagogue sermon, with an English translation")
 EDITION = "2nd edition, Frankfurt am Main 1892"
-SCAN_NAME = "the scan of the Harvard copy (archive.org)"
+SCAN_NAME = "the colour scan of the Graduate Theological Union copy (archive.org)"
 LANGS = "German and English"
 SRC_NAME = "German"
 NOTES_HEAD = "Zunz's notes"
@@ -22,8 +22,16 @@ SCAN_ZIP = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\openseforim-scans\sc
                 r"\zunz-gottesdienstliche-vortraege\bub_gb_INgLAAAAYAAJ_jp2.zip")
 
 
+# The page images of the reader (docs/scans) and the links of the page boxes are from a second scan, in colour:
+# archive.org diegottesdienstl0000zunz (Graduate Theological Union copy, scanned 2023). Its image for the same
+# printed page is the page-file number + 3 (checked at pp. 3, 100, 300, 480). The OCR is from the Google scan.
+IA2 = "https://archive.org/details/diegottesdienstl0000zunz"
+SCAN2_ZIP = SCAN_ZIP.with_name("diegottesdienstl0000zunz_jp2.zip")
+SCAN2_OFFSET = 3
+
+
 def scan_url(stem):
-    return f"{IA}/page/n{int(stem[1:4])}/mode/1up"
+    return f"{IA2}/page/n{int(stem[1:4]) + SCAN2_OFFSET}/mode/1up"
 
 
 def _pages(a, b):
@@ -60,8 +68,10 @@ INDEX_BODY = """<h2>The German text</h2>
 <ul>
 <li><b>Base text:</b> the second edition, <i>Die gottesdienstlichen Vorträge der Juden, historisch entwickelt</i>
 (Frankfurt am Main: J. Kauffmann, 1892), edited by N. Brüll from the author's own copy; the preface, by
-M. Steinschneider, is dated November 1891. Scan: the Harvard copy on
-<a href="https://archive.org/details/bub_gb_INgLAAAAYAAJ">archive.org</a> (public domain).</li>
+M. Steinschneider, is dated November 1891. Two scans of two copies were used (both public domain): the Harvard
+copy on <a href="https://archive.org/details/bub_gb_INgLAAAAYAAJ">archive.org</a>, for the OCR, and the copy of
+the Graduate Theological Union on <a href="https://archive.org/details/diegottesdienstl0000zunz">archive.org</a>,
+a colour scan, for the page images of this reader and for the reading of doubtful letters.</li>
 <li><b>Square brackets.</b> The preface of 1892 says that the changes and additions of the author are marked by
 brackets. They are kept here exactly as printed, in the text and in the notes.</li>
 <li><b>The notes.</b> The print has the notes at the foot of each page: Zunz's notes of 1832 with a letter
@@ -99,8 +109,9 @@ WORK = {"schema": 1, "slug": SLUG, "order": 41, "kind": "translation",
         "start": "part-01.html", "start_label": "Chapter 1",
         "summary": "The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with "
                    "an English translation.",
-        "base_edition": {"label": "2nd edition, Frankfurt am Main 1892; scan of the Harvard copy (archive.org)",
-                         "scan_url": IA,
+        "base_edition": {"label": "2nd edition, Frankfurt am Main 1892; scans of the Harvard copy and of the "
+                                  "Graduate Theological Union copy (archive.org)",
+                         "scan_url": IA2,
                          "scan_rights": {"name": "public domain"}},
         "method": "German at the left and English at the right in aligned rows, the notes after the text of "
                   "each chapter; German from OCR, with the Hebrew and Greek words, the brackets and the notes read "
