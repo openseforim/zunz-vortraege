@@ -22,4 +22,10 @@ h2.fnhead{margin-top:2.2em}
 .row.fnrow p.he.src{font-size:.86rem!important}
 .row.fnrow b.mk{font-weight:600;font-style:italic;margin-right:.25em}
 .row.fnrow a.fnback{text-decoration:none;margin-right:.3em}
-sup.fn a{font-style:italic}
+/* the calls to the notes: larger than the shared .7rem, upright, bold, in the accent colour, on a light ground
+   (owner, 14-Dec-2026: the small italic letters were hard to read); also a larger target for a finger */
+sup.fn{line-height:0;vertical-align:.45em;font-size:1em}
+main sup.fn a{font:600 .82rem/1 system-ui,sans-serif!important;font-style:normal!important;color:var(--os-accent,#7a4b12)!important;
+  background:color-mix(in srgb,var(--os-accent,#7a4b12) 13%,transparent);border-radius:.35em;padding:.12em .32em;margin:0 .1em;
+  text-decoration:none!important;letter-spacing:.01em}
+main sup.fn a:hover,main sup.fn a:focus-visible{background:color-mix(in srgb,var(--os-accent,#7a4b12) 28%,transparent)}
