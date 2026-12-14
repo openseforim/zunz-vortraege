@@ -47,6 +47,9 @@ def h(s):
     return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
 
 
+DASH = False     # Zunz: a spaced em dash sets off a clause INSIDE a sentence; it does not end a piece (owner, 14-Dec-2026)
+
+
 def cuts(text, lang):
     """Character offsets where a new piece starts (after a sentence end and its space), outside brackets/italics."""
     out, depth, ital, i, n = [], 0, False, 0, len(text)
@@ -94,9 +97,10 @@ def cuts(text, lang):
                 i = j
                 continue
         i += 1
-    # Frankel: a spaced em dash also ends a piece; the dash begins the next piece (04-Dec-2026)
+    # Frankel: a spaced em dash also ends a piece; the dash begins the next piece (04-Dec-2026). Not in this
+    # reader (DASH is False): only scripts/seg_convert.py sets it, to read the alignment files made before.
     depth = 0
-    for i, c in enumerate(text):
+    for i, c in enumerate(text if DASH else ""):
         if c in OPEN:
             depth += 1
         elif c in CLOSE:

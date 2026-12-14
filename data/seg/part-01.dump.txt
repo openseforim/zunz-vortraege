@@ -160,10 +160,9 @@ H2: 1; Tr. Soferim 16, 10 [s. aber Midr. B. 22 f. 17 a].
 
 E1: Jerusalem Talmud, Shabbat 16:1; tractate Soferim 16:10 ⟨but see Midrash B. ⚠3 22, 17a⟩.
 
-======== u24  (3 H, 3 E)
+======== u24  (2 H, 3 E)
 H1: Aus eben diesem Talmud⟦p021:b⟧ erhellt soviel mit Gewissheit, dass damals die späte noch jetzt übliche Ordnung nicht befolgt wurde.
-H2: Dieser Ordnung gemäss, die in Babylonien Wurzel gefasst zu haben scheint⟦p021:c⟧, zerfällt der Pentateuch in [53⟦p021:cc⟧ oder] 54 Parascha’s oder Wochenabschnitte⟦p021:d⟧, von welchen der erste an dem Sabbath nach dem Hüttenfeste
-H3: — dem letzten des Monats Tischri —, der letzte am Beschlusstage⟦1⟧ des kommenden Hüttenfestes (23. Tischri) gelesen wurde, so dass die 5 Bücher Mose binnen Jahresfrist vollendet wurden.
+H2: Dieser Ordnung gemäss, die in Babylonien Wurzel gefasst zu haben scheint⟦p021:c⟧, zerfällt der Pentateuch in [53⟦p021:cc⟧ oder] 54 Parascha’s oder Wochenabschnitte⟦p021:d⟧, von welchen der erste an dem Sabbath nach dem Hüttenfeste — dem letzten des Monats Tischri —, der letzte am Beschlusstage⟦1⟧ des kommenden Hüttenfestes (23. Tischri) gelesen wurde, so dass die 5 Bücher Mose binnen Jahresfrist vollendet wurden.
 
 E1: The same Talmud{b} shows with certainty that the late order, which is still in use today, was not followed at that time.
 E2: In this order, which seems to have taken root in Babylonia,{c} the Pentateuch is divided into ⟨53{cc} or⟩ 54 *parashot* or weekly portions.{d}
@@ -194,13 +193,11 @@ H1: [neunten Tage.]
 
 E1: ⟨ninth day.⟩
 
-======== u30  (6 H, 4 E)
+======== u30  (4 H, 4 E)
 H1: Der erwähnte Beschlusstag⟦2⟧ erhielt nach dieser Bestimmung den Namen: Gesetzfreude oder Thorafest.
-H2: Vielleicht steht die uralte Sitte der Vorlesungen im Erlassjahr, oder die Tempelweihe Salomons⟦p021:e⟧⟦3⟧, oder auch die „Freude des Wasserschöpfens“
-H3: — eine Feier, die zur Zeit des Tempels auf den letzten Tag des Hüttenfestes fiel⟦p021:f⟧⟦4⟧
-H4: — mit dieser Ordnung im Zusammenhange.
-H5: Das Fest der Gesetzfreude ist selbst bei den Karäern üblich, obwohl diese Secte alte jüdische Fasttage auf andere Tage verlegt hat.
-H6: In der ersten Hälfte des 8. Jahrhunderts erscheint der heutige Cyklus der Parascha’s als längst bestehende Einrichtung⟦p021:g⟧.
+H2: Vielleicht steht die uralte Sitte der Vorlesungen im Erlassjahr, oder die Tempelweihe Salomons⟦p021:e⟧⟦3⟧, oder auch die „Freude des Wasserschöpfens“ — eine Feier, die zur Zeit des Tempels auf den letzten Tag des Hüttenfestes fiel⟦p021:f⟧⟦4⟧ — mit dieser Ordnung im Zusammenhange.
+H3: Das Fest der Gesetzfreude ist selbst bei den Karäern üblich, obwohl diese Secte alte jüdische Fasttage auf andere Tage verlegt hat.
+H4: In der ersten Hälfte des 8. Jahrhunderts erscheint der heutige Cyklus der Parascha’s als längst bestehende Einrichtung⟦p021:g⟧.
 
 E1: In accordance with this arrangement, the closing day{2} received the name Rejoicing of the Torah, or Torah festival [Simḥat Torah].
 E2: This order may be connected with the ancient custom of the readings in the sabbatical year, or with Solomon's dedication of the Temple,{e}{3} or with the "rejoicing of the water-drawing", a celebration that fell on the last day of Sukkot{f}{4} in the time of the Temple.
@@ -269,10 +266,8 @@ H1: Megilla f. 31 b.
 
 E1: Megillah 31b.
 
-======== u42  (3 H, 3 E)
-H1: Die Vorlesung des Gesetzes geschah durch die Mitglieder der Gemeinde; es wurde nämlich von einem Synagogen-Beamten eine gewisse Zahl
-H2: — 7 am Sabbath, 3 bis 8⟦1⟧ an den übrigen Lesetagen
-H3: — aus den erwachsenen Anwesenden angerufen [⟦p022:cc⟧], um hintereinander die einzelnen Abschnitte der Parascha in gehöriger Weise vorzutragen⟦p022:d⟧, und zwar niemals auswendig, sondern aus einer correcten Gesetzrolle.
+======== u42  (1 H, 3 E)
+H1: Die Vorlesung des Gesetzes geschah durch die Mitglieder der Gemeinde; es wurde nämlich von einem Synagogen-Beamten eine gewisse Zahl — 7 am Sabbath, 3 bis 8⟦1⟧ an den übrigen Lesetagen — aus den erwachsenen Anwesenden angerufen [⟦p022:cc⟧], um hintereinander die einzelnen Abschnitte der Parascha in gehöriger Weise vorzutragen⟦p022:d⟧, und zwar niemals auswendig, sondern aus einer correcten Gesetzrolle.
 
 E1: The members of the congregation read the Torah.
 E2: An official of the synagogue called up a certain number of the adults present: 7 on the Sabbath, and 3 to 8{1} on the other days of reading ⟨{cc}⟩.
@@ -482,11 +477,10 @@ E3: For centuries it remained the treasure of the sages of the nation, who clung
 E4: But to the unlearned,{d} the mass of the Aramaic-speaking people, the holy language had long been foreign.
 E5: The Aramaic translations, the *Targumim*, were meant for them, and they accompanied the readings from the original text, perhaps soon after these readings were introduced.
 
-======== u74  (1 H, 2 E)
+======== u74  (1 H, 1 E)
 H1: Erubin 53 a. Buxtorf Lexic. rabb. גליל [f. Buxtorf — גליל l.: vergl. Midr. Ps. 105 Anf.], de Rossi l. l. p. 12—14; 83.
 
-E1: Eruvin 53a. Buxtorf, *Lexicon rabbinicum*, גליל [Galilee] ⟨for "Buxtorf
-E2: — גליל" read: cf. Midrash Psalms 105, beginning⟩, de Rossi, loc. cit., pp. 12–14; 83.
+E1: Eruvin 53a. Buxtorf, *Lexicon rabbinicum*, גליל [Galilee] ⟨for "Buxtorf — גליל" read: cf. Midrash Psalms 105, beginning⟩, de Rossi, loc. cit., pp. 12–14; 83.
 
 ======== u75  (2 H, 3 E)
 H1: j. Sabbath 1, 3 Ende. j. Schekalim 3 Ende.
@@ -751,15 +745,13 @@ E1: As תורה [*torah*, "teaching"].
 E2: See 2 Kgs 17:13.
 E3: Dan 9:10. Cf. Neh 9:32 with 34.
 
-======== u116  (3 H, 4 E)
+======== u116  (2 H, 3 E)
 H1: Demnach war es eben so sehr in der Ordnung als Bedürfniss, wenn jenem belehrenden Theile des öffentlichen Gottesdienstes, der bereits aus Schrift-Vorlesungen und Uebertragungen bestand, ein drittes Element sich zugesellte: *Auslegungen, Unterweisungen, Reden, freie Vorträge*.
-H2: Was es mit diesen Auslegungen und Vorträgen für eine Bewandtniss hatte, wann und wie sie entstanden, ihre Bestandtheile[⟦1⟧], ihre Ausbildung, ihre Blüthe und ihr Verfall, [mithin], die Geschichte derselben von den ältesten Zeiten bis auf den heutigen Tag,
-H3: — dies darzustellen ist unsere Aufgabe; zu deren Lösung aber wir folgende Reihe von Untersuchungen eröffnen.
+H2: Was es mit diesen Auslegungen und Vorträgen für eine Bewandtniss hatte, wann und wie sie entstanden, ihre Bestandtheile[⟦1⟧], ihre Ausbildung, ihre Blüthe und ihr Verfall, [mithin], die Geschichte derselben von den ältesten Zeiten bis auf den heutigen Tag, — dies darzustellen ist unsere Aufgabe; zu deren Lösung aber wir folgende Reihe von Untersuchungen eröffnen.
 
 E1: Accordingly, it was as much in order as it was a need that a third element joined that instructive part of public worship which already consisted of readings from Scripture and translations: *interpretations, instructions, speeches, free addresses*.
-E2: What the nature of these interpretations and discourses was, when and how they arose, their components⟨{1}⟩, their development, their flowering and their decline, ⟨thus⟩ their history from the oldest times to the present day
-E3: — to set this out is our task.
-E4: To accomplish it, we open the following series of investigations.
+E2: What the nature of these interpretations and discourses was, when and how they arose, their components⟨{1}⟩, their development, their flowering and their decline, ⟨thus⟩ their history from the oldest times to the present day — to set this out is our task.
+E3: To accomplish it, we open the following series of investigations.
 
 ======== u117  (1 H, 1 E)
 H1: [woraus sie zusammengesetzt waren.]

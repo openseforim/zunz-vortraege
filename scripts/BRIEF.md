@@ -282,3 +282,19 @@ This section replaces the "Inputs" above for the page images.
   and set your marks to match it.
 - A unit has the paragraphs that BEGIN on its pages, each to its end, even when the end is some pages into the
   next unit. The units of chapter 3 are cut so that every unit has paragraphs of its own.
+
+## Second reading from chapter 3 on (14-Dec-2026)
+
+- Read every page on the colour crops (`...\hebpass\vortraege\crops2\pNNNN_0..2.jpg`, full size). For a doubtful
+  place cut it from BOTH scans with `scripts\crop.py` (see above); write crops into your folder
+  `data\work\review\<your name>\`.
+- **Hebrew in a line that mixes German and Hebrew:** the first reading set some two-word titles "in their natural
+  order" and some vowel points from memory. Read the ORDER of the Hebrew words of each phrase on the scan (inside
+  a German line a Hebrew phrase is read from its right end; when a phrase is broken over a line end, it goes on at
+  the right end of the Hebrew in the next line), and keep only the vowel points that the scan shows.
+- **Leaf and column numbers** (`45 d`, `189 c`, `f. 34 cd`): c and e, a and d, 3 and 8 are the most common
+  faults. Check each against the scan.
+- The English is plain modern English by the owner's rules; correct it only where it is wrong, leaves something
+  out, or breaks a rule of this brief. Terms that are fixed across the chapters: the Torah; the Ketuvim; the
+  Great Assembly; Bereshit / Vayikra / Bamidbar Rabbah; the *Arukh*; *Sifra*, *Sifrei*, Mekhilta; the *Semag*;
+  *Yuḥasin*; halakhah, aggadah, midrash, baraita, Tosefta; Sukkot, Passover, Rosh Ḥodesh.

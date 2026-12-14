@@ -1,9 +1,30 @@
 {
- "1": {"de": "die letzgenannten 10 Werke", "note": "The print reads \"letzgenannten\", a misprint for \"letztgenannten\" (last-named); kept as printed in the German. The sum is right: 31+10+8+3+3×2+3×1 = 61, in 10 works."},
- "2": {"de": "Ueberarbeitung[a¹]) … [a¹) S. Ber. rab. 45 d …] [a²) Ueber die Weisen-Versammlungen …]", "note": "The print marks these two added notes a¹ and a² (a raised number after the letter; read on both scans). The build accepts only letters or numbers as call marks, so they are set as aa (for a¹) and ab (for a²) on this page. \"Ber. rab. 45 d\" is read as Bereshit Rabbah, leaf 45d of the edition Zunz used. In the text the print has \"[a¹])\": the ) of the call stands outside the bracket; dropped as for every call."},
- "3": {"de": "Eichhorn Biblioth. Bd. 9. S. 426 ff).]", "note": "The print has a stray closing parenthesis after \"ff\" with no opening one; kept in the German, left out in the English."},
- "4": {"de": "das erste Auftreten der Sadducäer A. 166 bei Josephus", "note": "\"A. 166\" is not resolved: \"A.\" is the year elsewhere in Zunz, but Josephus first names the Sadducees under Jonathan (Antiquities 13.171, about 145 BCE). It may be a year BCE or a page or section of an edition; kept as printed."},
- "5": {"de": "Isr. Annal. 1830 S. 108", "note": "Checked on the enlarged Google scan and on the colour scan: both read 1830. Jost's Israelitische Annalen appeared 1839–1841, so 1830 is probably a misprint for 1839; kept as printed."},
- "6": {"de": "kam bei der Zerstörung Jerusalems um), ihre Vorgänger", "note": "The closing parenthesis after \"um\" has no opening one in the print; the passage from \"Hillels Enkel\" to \"um\" was probably a parenthesis in the first edition, and the added bracket [Hillel soll … 235 d)] now stands where the opening parenthesis was. Kept as printed."},
- "7": {"de": "Macc. 10, 51", "note": "Read \"Macc.\" on both scans. The word רבון (Rabboni) stands in Mark 10:51, and 1 Macc 10:51 has nothing on it; \"Macc.\" is probably a misprint for \"Marc.\" (Mark). Kept as printed."}
+ "1": {
+  "de": "die letzgenannten 10 Werke",
+  "note": "The print reads \"letzgenannten\", a misprint for \"letztgenannten\" (last-named); kept as printed in the German. The sum is right: 31+10+8+3+3×2+3×1 = 61, in 10 works."
+ },
+ "2": {
+  "de": "Ueberarbeitung[a¹]) … [a¹) S. Ber. rab. 45 d …] [a²) Ueber die Weisen-Versammlungen …]",
+  "note": "The print marks these two added notes a¹ and a² (a raised number after the letter; read on both scans). The build accepts only letters or numbers as call marks, so they are set as aa (for a¹) and ab (for a²) on this page. \"Ber. rab. 45 d\" is read as Bereshit Rabbah, leaf 45d of the edition Zunz used. In the text the print has \"[a¹])\": the ) of the call stands outside the bracket; dropped as for every call. Second reading (A3): the saying זה המדרש עלה בידינו מהגולה stands in Bereshit Rabbah 42:3 (Sefaria), on Gen 14:1; in the colour copy a reader struck through \"45\" in pencil and wrote \"42 d\" in the margin. The print reads \"45 d\" on both scans; kept as printed."
+ },
+ "3": {
+  "de": "Eichhorn Biblioth. Bd. 9. S. 426 ff).]",
+  "note": "The print has a stray closing parenthesis after \"ff\" with no opening one; kept in the German, left out in the English."
+ },
+ "4": {
+  "de": "das erste Auftreten der Sadducäer A. 166 bei Josephus",
+  "note": "\"A. 166\" is not resolved: \"A.\" is the year elsewhere in Zunz, but Josephus first names the Sadducees under Jonathan (Antiquities 13.171, about 145 BCE). It may be a year BCE or a page or section of an edition; kept as printed. Second reading (A3): \"A. 166\" read on both scans. On p. 42 Zunz writes \"bis A. 20\" for 20 CE, so \"A.\" is anno; 166 CE cannot be meant, so he probably means 166 BCE (the beginning of the Maccabean revolt); translated \"in the year 166\" as printed."
+ },
+ "5": {
+  "de": "Isr. Annal. 1830 S. 108",
+  "note": "Checked on the enlarged Google scan and on the colour scan: both read 1830. Jost's Israelitische Annalen appeared 1839–1841, so 1830 is probably a misprint for 1839; kept as printed. Second reading (A3): read again on both scans at full size: 1830."
+ },
+ "6": {
+  "de": "kam bei der Zerstörung Jerusalems um), ihre Vorgänger",
+  "note": "The closing parenthesis after \"um\" has no opening one in the print; the passage from \"Hillels Enkel\" to \"um\" was probably a parenthesis in the first edition, and the added bracket [Hillel soll … 235 d)] now stands where the opening parenthesis was. Kept as printed."
+ },
+ "7": {
+  "de": "Macc. 10, 51",
+  "note": "Read \"Macc.\" on both scans. The word רבון (Rabboni) stands in Mark 10:51, and 1 Macc 10:51 has nothing on it; \"Macc.\" is probably a misprint for \"Marc.\" (Mark). Kept as printed."
+ }
 }

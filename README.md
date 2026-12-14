@@ -12,7 +12,7 @@ midrash and of the synagogue sermon, with an English translation beside it, row 
 | Raw text | Kraken OCR of all 546 page files: `D:\Claude\judaica\openseforim-scans\kaggle\merged\vortraege\`. The German is good; the Hebrew and Greek words, the brackets and some call marks are lost. |
 | Scan test | See "Scan test" below. |
 | Checked German | Chapters 1 to 3, pp. 1–61 (`data/de/p018.txt`–`p078.txt`), read against the scan. |
-| Translation | Chapter 1 (Part 1) and chapter 2 (Part 2, 14-Dec-2026: five Opus agents for pp. 13–36, about 1.2 million tokens, 7 to 12 minutes each; one more for the sentence pairs). Plain modern English by the owner's rules (last sections of `scripts/BRIEF.md`). Chapter 3 (Part 3, 14-Dec-2026): six Opus agents for pp. 37–61, read from the colour scan, units cut at the paragraph starts found in the OCR (two agents found one more paragraph start each on the scan); about 1.3 million tokens. No second reading yet. Open for it: three doubtful words (56g, 57f, 58c), the order of two-word Hebrew titles in the notes of pp. 56–60, and "כפתר" or "כפתור" in note f of p. 56 (two agents read it differently; the file has כפתור). |
+| Translation | Chapter 1 (Part 1) and chapter 2 (Part 2, 14-Dec-2026: five Opus agents for pp. 13–36, about 1.2 million tokens, 7 to 12 minutes each; one more for the sentence pairs). Plain modern English by the owner's rules (last sections of `scripts/BRIEF.md`). Chapter 3 (Part 3, 14-Dec-2026): six Opus agents for pp. 37–61, read from the colour scan, units cut at the paragraph starts found in the OCR (two agents found one more paragraph start each on the scan); about 1.3 million tokens. Second reading of chapter 3, 14-Dec-2026: five reviewers on both scans (`data/work/review-A3.md` … `review-E3.md`; 6 changes in the German, 19 in the English, 11 ⚠ notes settled against the *Arukh*, the Talmud and the scans) and one editor agent for the read-through points (18 sentences reworded, one form for terms and for the names of the sages, years with BCE/CE). Solved with a text downloaded for it: "הלכות מכות 27, 8" (note f of p. 57) is a misprint for הלכות מכירה 27:8 (*Maggid Mishneh*). The print has "כפתר ופרח" on p. 56 and "כפתור ופרח" on pp. 57–58. |
 | Notes | The notes follow the text of the part on the same page (owner, 14-Dec-2026: not mixed into the text); a call jumps to its note and ↩ goes back. |
 | Sentence view | Parts 1 to 3 (`data/seg/`, `scripts/seg_align.py`, `scripts/seg_agent.py`; brief `data/seg/AGENT_BRIEF.md`). |
 | Page images | `docs/scans/pNNN.jpg`: 900 px wide, in colour, made by `scripts/make_scans.py` from the zip of the second scan (`diegottesdienstl0000zunz`; its image = page-file number + 3). The page boxes link to that scan. Owner, 14-Dec-2026. |
@@ -65,6 +65,19 @@ of a region of the second scan: `https://iiif.archive.org/image/iiif/3/diegottes
   a check; it found two real points: "Neh 7:73" is 7:72 in Sefaria's count, and "2 Chr 16:27" is a slip of the
   print for 1 Chr 16:27 (marked ⚠).
 - `scripts/crop.py` cuts a region from either scan at full size; the second scan is `--scan 2`.
+
+## Sentence pieces: no cut at an em dash (owner, 14-Dec-2026)
+
+`scripts/seg_align.py` cut a piece at a spaced em dash, as the Frankel reader does. In Zunz a dash sets off a
+clause inside a sentence, so the cut was wrong. `DASH = False` now; `scripts/seg_convert.py` converted the
+alignment files of parts 1 and 2 (a group boundary is kept when it is a sentence end on both sides), and part 3
+was aligned again.
+
+## Cross-references of the book
+
+Zunz's references to his own pages ("s. oben S. 17", "unten S. 49") give pages of the 1832 edition up to sheet 24
+(about p. 369); the heading of the concordance says so. `data/concordance.json` has the page of this edition for
+each. Not yet shown in the reader.
 
 ## Method
 

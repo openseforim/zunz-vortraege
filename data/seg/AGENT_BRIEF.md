@@ -58,3 +58,6 @@ in the text (for example English that does not match the Hebrew). Under 150 word
 - The German calls are `⟦p035:a⟧` or `⟦1⟧`, the English calls `{a}`, `{1}`.
 - After your last `apply`, run `py -3.13 -I data/work/pairs.py NN`: it lists pairs whose lengths differ much.
   Look at each one and correct the line if the pair is wrong (a long Hebrew quotation with its English gloss is fine).
+- **Em dash (14-Dec-2026):** in this reader the pieces are cut only at sentence ends, NOT at a spaced em dash
+  (Zunz sets off a clause inside a sentence with dashes; the owner found the cut there wrong). So what this brief
+  says above about pieces that begin with `—` does not apply here.
