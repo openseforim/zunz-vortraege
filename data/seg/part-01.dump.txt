@@ -27,13 +27,13 @@ E4: In fact the expression *house of prayer*{a} has not survived, but has been d
 H1: בית תפלה προςευχή. [s. Gittin f. 39 b.]
 
 E1: בית תפלה [*bet tefillah*], προςευχή.
-E2: ⟨See Gittin fol. 39b.⟩
+E2: ⟨See Gittin 39b.⟩
 
 ======== u6  (1 H, 2 E)
 H1: בית הכנסת, συναγωγή. Dass man im gemeinen Leben die Synagoge „Volkshaus“ nannte, wird tadelnd berichtet, Sabb. f. 32 a.
 
 E1: בית הכנסת [*bet ha-keneset*], συναγωγή.
-E2: That in common life the synagogue was called "house of the people" is reported with blame, Shabbat fol. 32a.
+E2: That in common life the synagogue was called "house of the people" is reported with blame, Shabbat 32a.
 
 ======== u7  (3 H, 4 E)
 H1: Aboth c. 3: בתי כנסיות של עמי הארץ, „die Versammlungshäuser des idiotischen Pöbels“ [בתי כנסיות של נכרים, „Versammlungshäuser der Nichtjuden“. Bab. mez. 24 a].
@@ -49,7 +49,7 @@ E4: Cf. Vitringa, *De synagoga*, pp. 100 etc., 132, 133.
 H1: Megilla f. 29 a. Jalkut Ps. f. 94 b. Vergl. j. Berachot c. 5. §.
 H2: 1 (f. 22 b) [Targ. Ezech. 11, 16].
 
-E1: Megillah fol. 29a. *Yalkut*, Psalms fol. 94b. Cf. Jerusalem Talmud, Berakhot ch. 5 § 1 (fol. 22b) ⟨Targum Ezek 11:16⟩.
+E1: Megillah 29a. *Yalkut*, Psalms fol. 94b. Cf. Jerusalem Talmud, Berakhot ch. 5 § 1 (fol. 22b) ⟨Targum Ezek 11:16⟩.
 
 ======== u9  (1 H, 1 E)
 H1: Ausser dem Gebet, welches nur Ausdruck der andächtigen Empfindung ist, musste also wohl irgend eine erhebende Selbstthätigkeit, durch welche die Versammlung sich ihrer bewusst wurde, die Bestimmung der Synagogen sein, und konnte, nachdem das Staatsleben aufgehört hatte, diese Thätigkeit nur in der Erhaltung und Fortpflanzung der Gesetze und des Nationalglaubens bestehen, so dass Gebet und Belehrung vereinigt als Zweck und Inhalt des Gottesdienstes der Synagogen erscheinen dürfte.
@@ -99,7 +99,7 @@ E1: ⟨Moses or the prophets.⟩
 H1: Baba Kama f. 82 a. j. Megilla c. 1. §.
 H2: 1. [c. 4. §. 1. Mechilta בשלח 18 b].
 
-E1: Bava Kamma fol. 82a. Jerusalem Talmud, Megillah ch. 1 § 1.
+E1: Bava Kamma 82a. Jerusalem Talmud, Megillah ch. 1 § 1.
 E2: ⟨ch. 4 § 1.
 E3: Mekhilta, בשלח [Beshallaḥ] 18b⟩.
 
@@ -109,9 +109,9 @@ H1: s. unten S. 5 und 6.
 E1: See below, pp. 5 and 6.
 
 ======== u18  (1 H, 1 E)
-H1: Apostelgeschichte 15, 21. Josephus gegen Apion 2, 17 Ende: οὐκ εἰσάπαξ ἀκροασαμένους οὐδὲ δὶς ἢ πολλάκις ἀλλ’ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους, ἐπὶ τὴν ἀκρόασιν τοῦ νόμου ἐκέλευσε συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν.
+H1: Apostelgeschichte 15, 21. Josephus gegen Apion 2, 17 Ende: οὐκ εἰσάπαξ ἀκροασαμένους ὀυδὲ δὶς ἢ πολλάκις ἀλλ’ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους, ἐπὶ τὴν ἀκρόασιν τοῦ νόμου ἐκέλευσε συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν.
 
-E1: Acts 15:21. Josephus, *Against Apion* 2:17, end: οὐκ εἰσάπαξ ἀκροασαμένους οὐδὲ δὶς ἢ πολλάκις ἀλλ’ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους, ἐπὶ τὴν ἀκρόασιν τοῦ νόμου ἐκέλευσε συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν ⚠1 ["not to hear it once, or twice, or many times, but every week to leave their other work and to gather for the hearing of the Law, and to learn it exactly: this he commanded"].
+E1: Acts 15:21. Josephus, *Against Apion* 2:17, end: οὐκ εἰσάπαξ ἀκροασαμένους ὀυδὲ δὶς ἢ πολλάκις ἀλλ’ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους, ἐπὶ τὴν ἀκρόασιν τοῦ νόμου ἐκέλευσε συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν ⚠1 ["not to hear it once, or twice, or many times, but every week to leave their other work and to gather for the hearing of the Law, and to learn it exactly: this he commanded"].
 
 ======== u19  (3 H, 3 E)
 H1: Nach welcher Ordnung diese Vorlesungen in den ältesten Zeiten stattfanden, ist nicht bekannt.
@@ -125,11 +125,11 @@ E3: To the first assumption would correspond the 153 *sedarim* into which the Ma
 ======== u20  (1 H, 1 E)
 H1: Megilla f. 29 b.
 
-E1: Megillah fol. 29b.
+E1: Megillah 29b.
 
 ======== u21  (2 H, 5 E)
 H1: R. Salomo Algasi in שמע שלמה [l. שמע שלמה v. R. Salomo Algasi], Vorrede.
-H2: Vergl. R. Jacob Naumburg in נחלת יעקב f. 15 b, [die Quelle ist חלוקים שבין בני א״י ובבל, No. 148 im Anhang zu S. Lurja’s Jam schel Schelomo baba kama. Simon Kohen, Vorrede zu שמע שלמה Ed. Amsterdam 1710 citirt den betreffenden Passus. Das Wort ומחצה halte ich für einen Schreibfehler, da die Sache im Talmud (s. Maimonides H. Tefillah 13, 1) ausdrücklich erklärt ist. Mittheilung von H. J. Michaël].
+H2: Vergl. R. Jacob Naumburg in נחלת יעקב f. 15 b, [die Quelle ist חלוקים שבין בני א״י ובבל, No. 148 im Anhang zu S. Lurja’s Jam schel Schelomo baba kama. Simon Kohen, Vorrede zu שמע שלמה Ed Amsterdam 1710 citirt den betreffenden Passus. Das Wort ומחצה halte ich für einen Schreibfehler, da die Sache im Talmud (s. Maimonides H. Tefillah 13, 1) ausdrücklich erklärt ist. Mittheilung von H. J. Michaël].
 
 E1: R. Solomon Algazi in שמע שלמה [*Shema Shelomo*] ⟨read: שמע שלמה by R. Solomon Algazi⟩ ⚠2, preface.
 E2: Cf. R. Jacob Naumburg in נחלת יעקב [*Naḥalat Ya'akov*] fol. 15b ⟨the source is חלוקים שבין בני א״י ובבל ["The differences between the people of the Land of Israel and of Babylonia"], no. 148, in the appendix to S. Luria's *Yam shel Shelomo*, Bava Kamma.
@@ -167,7 +167,7 @@ E1: Jerusalem Talmud, Megillah ch. 3, end, speaks of the completion of the 5th b
 ======== u26  (1 H, 1 E)
 H1: s. Megillah f. 29 b, 30 b, wo mehrere heutige Benennungen der Wochenabschnitte vorkommen; vergl. die noch ältere Gesetzesvorschrift der Boraitha ib. f. 31 b.
 
-E1: See Megillah fol. 29b, 30b, where several of the present names of the weekly sections occur; cf. the still older legal rule of the baraita, ibid. fol. 31b.
+E1: See Megillah 29b, 30b, where several of the present names of the weekly sections occur; cf. the still older legal rule of the baraita, ibid. 31b.
 
 ======== u27  (1 H, 1 E)
 H1: [Wenn nämlich וילך und נצבים (נצבים שלמה in שערים ms. 1426) als eine Parascha zählt, wie R. Nissim (Tosaf.) Raschi (לקוטי הפרדס f. 18 d, 19 c d), so enthält Deuteron. nur 10 Parascha’s].
@@ -192,7 +192,7 @@ H4: — mit dieser Ordnung im Zusammenhange.
 H5: Das Fest der Gesetzfreude ist selbst bei den Karäern üblich, obwohl diese Secte alte jüdische Fasttage auf andere Tage verlegt hat.
 H6: In der ersten Hälfte des 8. Jahrhunderts erscheint der heutige Cyklus der Parascha’s als längst bestehende Einrichtung⟦p021:g⟧.
 
-E1: The closing day just mentioned{2} received from this purpose the name: Rejoicing of the Law, or festival of the Torah [Simḥat Torah].
+E1: The closing day just mentioned{2} received, in accordance with this arrangement, the name: Rejoicing of the Law, or festival of the Torah [Simḥat Torah].
 E2: Perhaps the very ancient custom of the readings in the year of release, or Solomon's dedication of the Temple,{e}{3} or also the "rejoicing of the water-drawing"
 E3: — a celebration that in the time of the Temple fell on the last day of the Feast of Tabernacles{f}{4}
 E4: — is connected with this order.
@@ -205,7 +205,7 @@ H1: [letzte Festtag.]
 E1: ⟨last festival day.⟩
 
 ======== u32  (2 H, 2 E)
-H1: II. Chron. 7, 10: „Am 23. Tage des siebenten Monats (Tischri) entliess (Salomo) das Volk nach ihren Wohnungen fröhlich (שמחים) und wohlgemuth“.
+H1: II. Chron, 7, 10: „Am 23. Tage des siebenten Monats (Tischri) entliess (Salomo) das Volk nach ihren Wohnungen fröhlich (שמחים) und wohlgemuth“.
 H2: Von dieser Benennung weiss übrigens der Talmud noch nichts.
 
 E1: 2 Chr 7:10: "On the 23rd day of the seventh month (Tishri) he (Solomon) sent the people away to their dwellings joyful (שמחים) and of good cheer."
@@ -217,13 +217,13 @@ H1: [Salomos.]
 E1: ⟨*Salomos* [another form of the genitive "of Solomon"].⟩
 
 ======== u34  (1 H, 2 E)
-H1: Mischna Succa c. 5. [כל בו No. 72 f. 62 b, vgl. Joh. 7, 37—39, מנורת המאור 153, תקוני זהר 48, שמחת בית השואבה וכו׳ וכד נטלה מאימא עלאה דאיהי שמחת תורה.]
+H1: Mischna Succa c. 5. [כל בו No. 72 f, 62 b, vgl. Joh. 7, 37—39, מנורת המאור 153, תקוני זהר 48, שמחת בית השואבה וכו׳ וכד נטלה מאימא עלאה דאיהי שמחת תורה.]
 
 E1: Mishnah Sukkah ch. 5.
 E2: ⟨כל בו [*Kol Bo*] no. 72, fol. 62b; cf. John 7:37–39; מנורת המאור [*Menorat ha-Ma'or*] 153; תקוני זהר [*Tikkunei Zohar*] 48: שמחת בית השואבה וכו׳ וכד נטלה מאימא עלאה דאיהי שמחת תורה ["the rejoicing of the place of the water-drawing, etc.; and when she takes from the supernal Mother, which is the Rejoicing of the Torah"].⟩
 
 ======== u35  (1 H, 1 E)
-H1: [f. auf — fiel: am zweiten Abend des Hüttenfestes anfing.]
+H1: [f auf — fiel: am zweiten Abend des Hüttenfestes anfing.]
 
 E1: ⟨for "fell on the last day of the Feast of Tabernacles": "began on the second evening of the Feast of Tabernacles".⟩
 
@@ -257,7 +257,7 @@ E1: Jerusalem Talmud, Megillah ch. 1 § 1.
 ======== u41  (1 H, 1 E)
 H1: Megilla f. 31 b.
 
-E1: Megillah fol. 31b.
+E1: Megillah 31b.
 
 ======== u42  (3 H, 3 E)
 H1: Die Vorlesung des Gesetzes geschah durch die Mitglieder der Gemeinde; es wurde nämlich von einem Synagogen-Beamten eine gewisse Zahl
@@ -281,7 +281,7 @@ E1: ⟨Rosh Hashanah 31a, middle; tractate Soferim ch. 10 §§ 5, 6; Megillah 22
 ======== u45  (1 H, 1 E)
 H1: ib. f. 32 a: „Wer ohne Wohlklang liest und ohne Gesang lernt, von dem heisst es: Auch ich hatte ihnen nicht gute Gesetze gegeben“.
 
-E1: Ibid. fol. 32a: "Whoever reads without melody and studies without chant, of him it is said: I too gave them statutes that were not good" [Ezek 20:25].
+E1: Ibid. 32a: "Whoever reads without melody and studies without chant, of him it is said: I too gave them statutes that were not good" [Ezek 20:25].
 
 ======== u46  (2 H, 2 E)
 H1: Ein Beamter war den Lesenden behülflich⟦p022:e⟧⟦2⟧, jedoch enthielt man sich, selbst noch im neunten und zu Anfang des zehnten Jahrhunderts, des Lesens Unkundige zur Thora zu rufen⟦p022:f⟧.
@@ -293,7 +293,7 @@ E2: The periodic reading of the Law, the active share of the public and the requ
 ======== u47  (1 H, 1 E)
 H1: s. Raschi zu Taanith f. 27 b חנינא קרא [(Schullehrer oder Vorleser?) vgl. jedoch Tos. Baba bathra 15 a, Raschi Sabb. 12 b unten, Tos. Menach. 30 a oben s. Tr. Soferim].
 
-E1: See Rashi on Ta'anit fol. 27b, חנינא קרא [Ḥanina the Bible reader] ⟨(schoolteacher or reader?) but cf. Tosafot, Bava Batra 15a; Rashi, Shabbat 12b, bottom; Tosafot, Menaḥot 30a, top; see tractate Soferim⟩.
+E1: See Rashi on Ta'anit 27b, חנינא קרא [Ḥanina the Bible reader] ⟨(schoolteacher or reader?) but cf. Tosafot, Bava Batra 15a; Rashi, Shabbat 12b, bottom; Tosafot, Menaḥot 30a, top; see tractate Soferim⟩.
 
 ======== u48  (1 H, 1 E)
 H1: [f. war — behülflich: scheint zuweilen den Lesenden behülflich gewesen zu sein.]
@@ -361,13 +361,13 @@ E1: Luke 4:16. Acts 13:14 etc. ⟨read: 15.⟩
 H1: Mischna und Tosefta Megilla c. 3. Megilla f. 29 b, 31 a.
 
 E1: Mishnah and Tosefta Megillah ch. 3.
-E2: Megillah fol. 29b, 31a.
+E2: Megillah 29b, 31a.
 
 ======== u59  (1 H, 3 E)
-H1: s. unten Cap. 11. [Vgl. לקוטי הפרדס f. 20 a, ib. b. . . . ואני מנחם כשבא לידי הספר של הרב ר׳ משולם ההובא מארץ בבל והיו בו בנביאים סימני הפטרות לפרשיות התורה לכל השנה וראיתי סימן צואת אהרן גבי ויערבה לה׳. Verzeichnisse von Haftara’s geben Machsor Vitry, Maimonides, Abudraham, יד שערים (Rom 1547 in 12.) c. 6.]
+H1: s. unten Cap. 11. [Vgl. לקוטי הפרדס f. 20 a, ib. b. . . . ואני מנחם כשבא לידי הספר של הרב ר׳ משולם ההובא מארץ בבל והיו בו בנביאים סימני הפטרות לפרשיות התורה לכל השנה וראיתי סימן צואת אהרן גבי וערבה לה׳. Verzeichnisse von Haftara’s geben Machsor Vitry, Maimonides, Abudraham, יד שערים (Rom 1547 in 12.) c. 6.]
 
 E1: See below, ch. 11.
-E2: ⟨Cf. לקוטי הפרדס [*Likkutei ha-Pardes*] fol. 20a, ibid. b: . . . ואני מנחם כשבא לידי הספר של הרב ר׳ משולם ההובא ⚠7 מארץ בבל והיו בו בנביאים סימני הפטרות לפרשיות התורה לכל השנה וראיתי סימן צואת אהרן גבי ויערבה לה׳ ["And I, Menaḥem: when the book of the master R. Meshullam, which was brought from the land of Babylonia, came into my hands, and in it there were, in the Prophets, the marks of the *haftarot* for the *parashot* of the Torah for the whole year, I saw the mark of צו את אהרן ('Command Aaron', Lev 6:2) at וערבה לה׳ ('Then shall the offering be pleasant to the Lord', Mal 3:4)"].
+E2: ⟨Cf. לקוטי הפרדס [*Likkutei ha-Pardes*] fol. 20a, ibid. b: . . . ואני מנחם כשבא לידי הספר של הרב ר׳ משולם ההובא ⚠7 מארץ בבל והיו בו בנביאים סימני הפטרות לפרשיות התורה לכל השנה וראיתי סימן צואת אהרן גבי וערבה לה׳ ["And I, Menaḥem: when the book of the master R. Meshullam, which was brought from the land of Babylonia, came into my hands, and in it there were, in the Prophets, the marks of the *haftarot* for the *parashot* of the Torah for the whole year, I saw the mark of צו את אהרן ('Command Aaron', Lev 6:2) at וערבה לה׳ ('Then shall the offering be pleasant to the Lord', Mal 3:4)"].
 E3: Lists of *haftarot* are given by Maḥzor Vitry, Maimonides, Abudarham, יד שערים [*Yad She'arim*] (Rome 1547, in 12mo) ch. 6.⟩
 
 ======== u60  (3 H, 3 E)
@@ -382,12 +382,12 @@ E3: From the Hagiographa, finally, the book of Esther was read out to the congre
 ======== u61  (1 H, 1 E)
 H1: Sabbath f. 116 b.
 
-E1: Shabbat fol. 116b.
+E1: Shabbat 116b.
 
 ======== u62  (1 H, 1 E)
 H1: Hai Gaon in כל בו § 20 f. 11 a. [ארחות חיים f. 25 d.] Raschi zu Sabb. f. 24 a. Vergl. R. Nissim zu Alfasi Megilla c. 4.
 
-E1: Hai Gaon in כל בו [*Kol Bo*] § 20, fol. 11a. ⟨ארחות חיים [*Orḥot Ḥayyim*] fol. 25d.⟩ Rashi on Shabbat fol. 24a. Cf. R. Nissim on Alfasi, Megillah ch. 4.
+E1: Hai Gaon in כל בו [*Kol Bo*] § 20, fol. 11a. ⟨ארחות חיים [*Orḥot Ḥayyim*] fol. 25d.⟩ Rashi on Shabbat 24a. Cf. R. Nissim on Alfasi, Megillah ch. 4.
 
 ======== u63  (1 H, 1 E)
 H1: Aber schon früh machten diese Vorträge aus dem Original der heiligen Bücher ein neues Bedürfniss fühlbar; die Sprache in der diese Bücher geschrieben sind, die hebräische, fing an auszusterben, sie ward den Juden nach und nach fremd, und das Aramäische, das zur Zeit des Jesaia⟦p024:e⟧ den Einwohnern Judäa’s unverständlich war, schwang sich in Palästina schon vor der Hasmonäischen Periode⟦p024:f⟧ zur Volkssprache empor, so dass alle Acte des bürgerlichen Lebens⟦p024:g⟧, Sprichwörter[⟦1⟧]⟦p024:h⟧, für das Volk (Ungelehrte, Weiber, Kinder) bestimmte Formulare⟦p024:i⟧, selbst populäre Bücher⟦p024:k⟧ und amtliche Sachen⟦p025:a⟧ in dieser Sprache abgefasst wurden oder in Umlauf kamen.
@@ -402,7 +402,7 @@ E1: 2 Kgs 18:26–28. Isa 36:11–13.
 ======== u65  (1 H, 1 E)
 H1: Sota f. 33 a. Vergl. Mischna Edujoth 8, 4 den Ausspruch des R. Jose ben Joëser (circa A. 130 [v. Chr.])
 
-E1: Sotah fol. 33a. Cf. Mishnah Eduyot 8:4, the saying of R. Jose ben Joezer (circa 130 ⟨BCE⟩)
+E1: Sotah 33a. Cf. Mishnah Eduyot 8:4, the saying of R. Jose ben Joezer (circa 130 ⟨BCE⟩)
 
 ======== u66  (3 H, 4 E)
 H1: j. Moëd-Katon 3, 3. f. 6 a und ib. b oben.
@@ -411,7 +411,7 @@ H3: Vergl. R. Asaria de’ Rossi in Meor enajim c. 9 f. 52, c. 57 f. 175, und de
 
 E1: Jerusalem Talmud, Mo'ed Katan 3:3, fol. 6a and ibid. b, top.
 E2: Mishnah Ketubot ⟨read: Kethuboth⟩ ch. 4 § 8 etc. Tosefta Shabbat ch. 8.
-E3: Berakhot fol. 8a. Philo, *De Decalogo* p. 766 (πατρίῳ γλώττῃ πάσχα ["in the ancestral tongue *pascha*"], that is, פסחא [*pasḥa*] ⟨but πατρίῳ φωνῇ ["in the ancestral speech"], 2 Macc 12:37, 15:29, is Hebrew⟩).
+E3: Berakhot 8a. Philo, *De Decalogo* p. 766 (πατρίῳ γλώττῃ πάσχα ["in the ancestral tongue *pascha*"], that is, פסחא [*pasḥa*] ⟨but πατρίῳ φωνῇ ["in the ancestral speech"], 2 Macc 12:37, 15:29, is Hebrew⟩).
 E4: Cf. R. Azariah de' Rossi in *Me'or Einayim* ch. 9, fol. 52, ch. 57, fol. 175, and de Rossi, *Della lingua propria degli ebrei* etc., Parma 1772, especially p. 10 etc. and from p. 102 on.
 
 ======== u67  (1 H, 1 E)
@@ -431,11 +431,11 @@ E1: E.g. the Kaddish and the introduction of the Haggadah of the Passover festiv
 
 ======== u70  (3 H, 2 E)
 H1: z. B. Megillath Taanith.
-H2: Vergl. Josephus vom jüdischen Kriege zu Anfang: . . . τοῖς κατὰ τὴν Ῥωμαίων ἡγεμονίαν, Ἑλλάδι γλώσσῃ μεταβαλών, ἃ τοῖς ἄνω βαρβάροις τῇ πατρίῳ συντάξας ἀνέπεμψα κτλ.
+H2: Vergl. Josephus vom jüdischen Kriege zu Anfang: . . . τοῖς κατὰ τὴν Ῥωμαίων ἡγεμονίαν, Ἑλλάδι γλώσσῃ μεταβαλών, ἃ τοῖς ἄνω βαρβάροις τῇ πατρίῳ σύντάξας ἀνέπεμψα κτλ.
 H3: [Pfannkuche in Eichhorns Bibliothek Th. 8 S. 440—446.]
 
 E1: E.g. *Megillat Ta'anit*.
-E2: Cf. Josephus, *Jewish War*, at the beginning: . . . τοῖς κατὰ τὴν Ῥωμαίων ἡγεμονίαν, Ἑλλάδι γλώσσῃ μεταβαλών, ἃ τοῖς ἄνω βαρβάροις τῇ πατρίῳ συντάξας ἀνέπεμψα κτλ. ⚠9 ["... for those under the rule of the Romans, turning into the Greek tongue what I had earlier composed in my ancestral tongue and sent to the barbarians of the interior," etc.] ⟨Pfannkuche in Eichhorn's *Bibliothek*, vol. 8, pp. 440–446.⟩
+E2: Cf. Josephus, *Jewish War*, at the beginning: . . . τοῖς κατὰ τὴν Ῥωμαίων ἡγεμονίαν, Ἑλλάδι γλώσσῃ μεταβαλών, ἃ τοῖς ἄνω βαρβάροις τῇ πατρίῳ σύντάξας ἀνέπεμψα κτλ. ⚠9 ["... for those under the rule of the Romans, turning into the Greek tongue what I had earlier composed in my ancestral tongue and sent to the barbarians of the interior," etc.] ⟨Pfannkuche in Eichhorn's *Bibliothek*, vol. 8, pp. 440–446.⟩
 
 ======== u71  (1 H, 2 E)
 H1: Mischna Joma 3, 1; Schekalim 5, 3. 6, 5. j. Maaser scheni c. 5 gegen Ende; j. Sanhedrin c. 1. § 2.
@@ -481,7 +481,7 @@ E3: *Sifrei*, האזינו [Ha'azinu] col. 233, bottom, עקב [Ekev] col. 145, 
 H1: הדיוטות (wie namentlich die aramäisch redenden Samaritaner heissen, Sanhedrin 21 b), ἰδιῶται (I. Cor. 14, 16, 23, 24). לשון הדיוט, als Volkssprache, bezeichnet die aramäische (j. Jebamoth 15, 3. j. Kethub. 4, 8. Baba mezia f. 104 a.), dem Hebräischen entgegengesetzt (j. Sanhedrin 7, 12.).
 H2: Von palästinischen Autoren werden aramäische Sprichwörter als משל הדיוט angeführt, s. Sifri ואתחנן Col. 123. Bereschith [l. Vaichi] rabba f. 107 d. Tanchuma f. 17 a, 22 b. Midrasch Tillim 48 f. 23 d, 51 f. 24 b, und sonst.
 
-E1: הדיוטות [*hedyotot*, "commoners"] (as in particular the Aramaic-speaking Samaritans are called, Sanhedrin 21b), ἰδιῶται [*idiōtai*] (1 Cor 14:16, 23, 24). לשון הדיוט ["the language of the commoner"], as the language of the people, denotes Aramaic (Jerusalem Talmud, Yevamot 15:3; Jerusalem Talmud, Ketubot 4:8; Bava Metzia fol. 104a), as opposed to Hebrew (Jerusalem Talmud, Sanhedrin 7:12).
+E1: הדיוטות [*hedyotot*, "commoners"] (as in particular the Aramaic-speaking Samaritans are called, Sanhedrin 21b), ἰδιῶται [*idiōtai*] (1 Cor 14:16, 23, 24). לשון הדיוט ["the language of the commoner"], as the language of the people, denotes Aramaic (Jerusalem Talmud, Yevamot 15:3; Jerusalem Talmud, Ketubot 4:8; Bava Metzia 104a), as opposed to Hebrew (Jerusalem Talmud, Sanhedrin 7:12).
 E2: By Palestinian authors Aramaic proverbs are cited as משל הדיוט ["a proverb of the commoner"], see *Sifrei*, ואתחנן [Va-etḥanan] col. 123; Bereshit ⟨read: Va-yeḥi⟩ Rabbah fol. 107d; *Tanḥuma* fol. 17a, 22b; *Midrash Tehillim* 48, fol. 23d, 51, fol. 24b, and elsewhere.
 
 ======== u77  (2 H, 2 E)
@@ -497,7 +497,7 @@ H1: Mischna Megilla c. 4. § 5, 10. Tosefta ib. c. 3. j. Megilla 4, 1. Megilla f
 E1: Mishnah Megillah ch. 4 § 5, 10.
 E2: Tosefta ibid. ch. 3.
 E3: Jerusalem Talmud, Megillah 4:1.
-E4: Megillah fol. 24a. Sotah fol. 39b.
+E4: Megillah 24a. Sotah 39b.
 
 ======== u79  (1 H, 2 E)
 H1: j. Megilla 4, 3. Tr. Soferim 12, 7. 14, 2.
@@ -513,7 +513,7 @@ E1: The gradual spread of the written Targumim, the study of which was recommend
 ======== u81  (1 H, 1 E)
 H1: Berachot f. 8 b.
 
-E1: Berakhot fol. 8b.
+E1: Berakhot 8b.
 
 ======== u82  (2 H, 2 E)
 H1: In welche Sprache, dem Maimonides zufolge, der Pentateuch schon viele hundert Jahre vor Muhamed übertragen worden ist (נובלות חכמה f. 97 b).
@@ -625,7 +625,7 @@ E4: Justinian's well-known Novella{d} spreads more darkness than light over this
 ======== u100  (1 H, 1 E)
 H1: Megilla f. 18 b.
 
-E1: Megillah fol. 18b.
+E1: Megillah 18b.
 
 ======== u101  (2 H, 4 E)
 H1: j. Sota c. 7. § 1: רבי לוי בר חיתה אזל לקיסרין שמע קלון קריין שמע אלוניסתון.
@@ -665,7 +665,7 @@ E1: Not only did much become impracticable with the loss of independence, but wi
 ======== u106  (1 H, 1 E)
 H1: Tosefta Sanhedrin c. 14: עיר הנדחת לא היה ולא עתיד להיות (Vgl. Sanhedr. f. 71 a); ib. c. 11.
 
-E1: Tosefta Sanhedrin ch. 14: עיר הנדחת לא היה ולא עתיד להיות ["An apostate city never was and never will be"] (cf. Sanhedrin fol. 71a); ibid. ch. 11.
+E1: Tosefta Sanhedrin ch. 14: עיר הנדחת לא היה ולא עתיד להיות ["An apostate city never was and never will be"] (cf. Sanhedrin 71a); ibid. ch. 11.
 
 ======== u107  (1 H, 1 E)
 H1: s. indess 1 Maccab. 3, 56 [ein solches Beispiel aus der Seleuciden-Epoche vergl. Jud. 7].

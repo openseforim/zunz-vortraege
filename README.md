@@ -1,8 +1,7 @@
 # Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*
 
 An Open Seforim reader: the German text of the second edition (Frankfurt am Main 1892) of Zunz's history of the
-midrash and of the synagogue sermon, with an English translation beside it, row by row. The reader is a pilot:
-it is built on this computer and is not published.
+midrash and of the synagogue sermon, with an English translation beside it, row by row. Live at <https://openseforim.org/zunz-vortraege/> since 14-Dec-2026.
 
 ## State (14-Dec-2026)
 
@@ -17,7 +16,11 @@ it is built on this computer and is not published.
 | Notes | The notes follow the text of the part on the same page (owner, 14-Dec-2026: not mixed into the text); a call jumps to its note and ↩ goes back. |
 | Sentence view | Part 1 (`data/seg/`, `scripts/seg_align.py`, `scripts/seg_agent.py`). |
 | Page images | `docs/scans/pNNN.jpg`: 900 px wide, greyscale, made by `scripts/make_scans.py` from the zip. |
-| References | `scripts/refcheck.py` → `data/REFCHECK.md`. |
+| References | `scripts/refcheck.py` → `data/REFCHECK.md` (pp. 1–5: 18 of 18 at the place). References to the Babylonian Talmud and the Bible are links to Sefaria (`scripts/cite.py`); references to the Jerusalem Talmud, the Mishnah, the Tosefta and tractate Soferim too (`link_more` in `scripts/build_site.py`: chapter, and the halakhah where Sefaria has it; 31 in chapter 1). |
+| Second reading | Chapter 1, 14-Dec-2026, by two fresh agents (German against the scan enlarged from the zip, English against the German): 7 changes in the German, 6 in the English. Reports: `data/work/review-u01.md`, `review-u02.md`. The brief is the last section of `scripts/BRIEF.md`. |
+| Sources | `docs/sources.html` from `data/abbreviations.json` (`scripts/make_abbr.py`, kept by hand): 100 entries for chapter 1, 24 marked probable and 2 not certain. Add the new short references of each chapter. |
+| 1832 pages | The concordance of pages at the end of the 1892 edition (pp. 515–516) is in `data/concordance.json` (`scripts/concordance.py`: read from the OCR, 28 values set by hand from the scan in `data/concordance_fix.json`, the whole table compared with the scan by eye). The page of the first edition shows after each page box. The table has 16→17, 17→17, 18→18 as printed. |
+| Corrections of the print | The 1892 edition has a list "Berichtigungen" on p. 516 (image 533), from p. 120 on. It is not applied yet; none is in chapter 1. |
 
 ## Scan test (14-Dec-2026)
 
@@ -33,6 +36,20 @@ by eye against the scan:
 Result: the scan and the OCR are good enough for the German. Every page must still be read against the scan for
 the Hebrew, the Greek, the brackets and the call marks. The Greek accents are at the limit of this scan. A second
 scan of the 1892 edition that is not from Google (`diegottesdienstl0000zunz`, see `RESEARCH.md`) was not tested.
+
+## The second scan (14-Dec-2026)
+
+archive.org `diegottesdienstl0000zunz` (Graduate Theological Union copy, camera scan of 2023) was looked at through
+its IIIF images, on pp. 3, 4 and 8 (its image number = printed page + 20):
+
+- It is a colour scan, 1744 px wide (the Google scan is 2500 px wide, with harder contrast).
+- The Greek accents and breathings and the small Hebrew of the notes read well; no text is lost at the gutter on
+  these three pages.
+- The Google scan is also enough when a word is cut from the zip at full size: the second reading read all Greek
+  accents so. The doubts of the first reading came from the reading crops, which are made smaller (1900 px).
+
+Result: the Google scan stays the base (the OCR is made from it). For a doubtful word, look at both scans. Address
+of a region of the second scan: `https://iiif.archive.org/image/iiif/3/diegottesdienstl0000zunz%2Fdiegottesdienstl0000zunz_jp2.zip%2Fdiegottesdienstl0000zunz_jp2%2Fdiegottesdienstl0000zunz_NNNN.jp2/pct:x,y,w,h/max/0/default.jpg`.
 
 ## Method
 

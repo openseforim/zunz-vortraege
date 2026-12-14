@@ -66,6 +66,9 @@ notes follow the text of each chapter on the same page; a call jumps to its note
 <li><b>How the text was made:</b> the pages were read by OCR (Kraken); then every page was read against the scan
 for the Hebrew, Aramaic and Greek words, which the OCR loses, for the brackets and for the notes. Spelling is as
 printed.</li>
+<li><b>Pages of the first edition.</b> After each page box, "1832: N" gives the page of the first edition (Berlin
+1832) that begins there, from the concordance of pages printed at the end of the 1892 edition. The literature
+mostly cites the first edition.</li>
 <li><b>Rows:</b> one row for each printed paragraph; a long paragraph is divided into rows at sentence ends by
 the editor.</li>
 </ul>
@@ -74,8 +77,8 @@ the editor.</li>
 <ul>
 <li><b>English.</b> Close to the German, and literal. Hebrew and Greek words stand in their own letters, with a
 transliteration or gloss in gray brackets where it helps. Zunz's references are kept as he gives them, with
-English words for the German abbreviations; a reference to the Bible or the Babylonian Talmud opens the passage
-from Sefaria.</li>
+English words for the German abbreviations (see the page of his sources and abbreviations); a reference to the
+Bible, the Mishnah, the Tosefta or one of the two Talmuds opens the passage from Sefaria.</li>
 <li><b>Brackets.</b> <span class="ref">[Gray brackets]</span> are the translator's. Plain square brackets are
 those of the print.</li>
 <li><b>Uncertain renderings and readings</b> have the mark ⚠ and a note at the end of the page.</li>

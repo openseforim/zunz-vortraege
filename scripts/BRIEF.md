@@ -152,3 +152,31 @@ Translation rules (the owner wants close, literal, academic English):
 
 The pages done; the number of units and notes; the count of Hebrew and Greek words you set; each place where you
 changed the OCR's German; misprints kept; brackets you were not sure of; words you could not read for sure.
+
+## Second reading of a unit (14-Dec-2026)
+
+A fresh reader checks one finished unit: the German page files against the scan, and the English against the
+German. You did not make this unit; do not trust it and do not rewrite it. Change only what is wrong.
+
+- Files of your unit only: `data\de\pNNN.txt` of its pages (see `UNITS` in `scripts\config.py`), and
+  `data\work\uNN\en.txt`, `fn.en.txt`, `notes.json`. No git, no other files, no subagents, no network. Do not edit
+  `data\en\` (the build makes it) and do not run the build without `--check-unit`.
+- **German against the scan** (crops `...\hebpass\vortraege\crops\pNNNN_0..2.jpg`; enlarge from the zip when a
+  word is small, see "Inputs"): read every line. Look for: a wrong letter or digit in a reference (numbers are
+  the most likely fault: 18 for 78, 3 for 8, a for b), a dropped line, a lost or added square bracket, a call at
+  the wrong word, wrong Hebrew or Greek letters, missing `*…*` for spaced-out type, a wrong paragraph break.
+  Greek: read each letter; set an accent or breathing only if you can see it, and say in the report what you
+  could not see.
+- **English against the German**, unit by unit and note by note: nothing left out, nothing added; every number
+  of a reference equal to the German; the sense of each sentence (check the subject of each clause, negations,
+  "nicht nur … sondern", "nichts weniger als", irony, old senses of words such as "idiotisch", "Behörde",
+  "Vortrag"); the term and name rules of this brief; the brackets (`⟨ ⟩` for the print's, `[ ]` only for the
+  translator's); a leaf of the Babylonian Talmud without `fol.`. Style: close and literal; do not polish English
+  that is right.
+- Keep the counts: one English block for each German unit, the same ` ¦ ` marks, the same calls. A ⚠ mark that
+  you add needs a note (the next free number); a note that you solve may be removed with its mark only if you
+  are certain (renumber nothing).
+- Check: `py -3.13 -I scripts\build_site.py --check-unit NN` must end with "check passed".
+- Write your report to `data\work\review-uNN.md`: the count of changes in the German and in the English; a table
+  of every change (page or note, old, new, why); what you are not sure of and did not change; a judgement of the
+  unit in two sentences. Reply with the counts and the five most important changes only.

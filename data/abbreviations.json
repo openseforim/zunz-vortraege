@@ -1,0 +1,804 @@
+[
+ {
+  "group": "general",
+  "zunz": "f.",
+  "en": "fol.",
+  "full": "folium: a leaf of a printed book or manuscript; for a leaf of the Babylonian Talmud the English gives the leaf and side only (Megillah 29b)",
+  "basis": "certain",
+  "variants": [
+   "f. 29 b"
+  ]
+ },
+ {
+  "group": "general",
+  "zunz": "S.",
+  "en": "p.",
+  "full": "Seite: page",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "c.; Cap.",
+  "en": "ch.",
+  "full": "caput, Capitel: chapter",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "§",
+  "en": "§",
+  "full": "section; in the Jerusalem Talmud the halakhah of a chapter",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Col.",
+  "en": "col.",
+  "full": "column (of the editions of Sifra and Sifrei that Zunz used)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Anm.",
+  "en": "note",
+  "full": "Anmerkung: note",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "s.",
+  "en": "see",
+  "full": "siehe",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "vgl.; vergl.",
+  "en": "cf.",
+  "full": "vergleiche: compare",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "ib.",
+  "en": "ibid.",
+  "full": "ibidem: in the same place",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "l. l.; a. a. O.",
+  "en": "loc. cit.",
+  "full": "loco laudato; am angeführten Orte: in the work cited before",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "l.",
+  "en": "read",
+  "full": "lies: read (a correction of the author)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "f. … l.",
+  "en": "for … read",
+  "full": "für … lies: in the numbered notes, another wording for the words at the call",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "d. i.",
+  "en": "that is",
+  "full": "das ist",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "z. B.",
+  "en": "for example",
+  "full": "zum Beispiel",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Anf.",
+  "en": "beginning",
+  "full": "Anfang",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Ende",
+  "en": "end",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "oben; unten",
+  "en": "top, bottom; above, below",
+  "full": "of a leaf: top or bottom; of the book: above or below",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Mitte",
+  "en": "middle",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "ed.; Ed.",
+  "en": "ed.",
+  "full": "edition",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "ms.",
+  "en": "ms.",
+  "full": "manuscript",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Th.; B.",
+  "en": "part; vol.",
+  "full": "Theil, Band",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "A.",
+  "en": "A.D.",
+  "full": "Anno: the year (of the common era)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "v. Chr.",
+  "en": "BCE",
+  "full": "vor Christus",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "R.",
+  "en": "R.",
+  "full": "Rabbi",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "j.",
+  "en": "Jerusalem Talmud,",
+  "full": "jerusalemisch: the Jerusalem Talmud; a tractate with no letter is the Babylonian Talmud",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Tr.",
+  "en": "tractate",
+  "full": "Tractat (of the minor tractates)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Tos.; Tosaf.",
+  "en": "Tosafot",
+  "full": "the Tosafot on a tractate of the Babylonian Talmud",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Targ.",
+  "en": "Targum",
+  "full": "the Aramaic translation of a biblical book",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "Midr.",
+  "en": "Midrash",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "H.",
+  "en": "Hilkhot",
+  "full": "Hilchoth: a treatise of Maimonides' Mishneh Torah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Gen.; Ex.; Levit.; Num.; Deut., Deuter., Deuteron.",
+  "en": "Gen; Exod; Lev; Num; Deut",
+  "full": "the five books of Moses",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Jud.",
+  "en": "Judg",
+  "full": "Judges",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "II. Reg.",
+  "en": "2 Kgs",
+  "full": "2 Kings",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Jes.",
+  "en": "Isa",
+  "full": "Isaiah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Ezech.",
+  "en": "Ezek",
+  "full": "Ezekiel",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Ps.",
+  "en": "Ps",
+  "full": "Psalms",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Dan.",
+  "en": "Dan",
+  "full": "Daniel",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Esra; Nehem.",
+  "en": "Ezra; Neh",
+  "full": "Ezra, Nehemiah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Chronik; II. Chron.",
+  "en": "Chronicles; 2 Chr",
+  "full": "Chronicles",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "1. Maccab.; II. Macc.",
+  "en": "1 Macc; 2 Macc",
+  "full": "the books of Maccabees",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "bible",
+  "zunz": "Lucas; Joh.; Apostelgeschichte, Apostelgesch.; I. Cor.",
+  "en": "Luke; John; Acts; 1 Cor",
+  "full": "books of the New Testament",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Mischna",
+  "en": "Mishnah",
+  "full": "cited by tractate, chapter and section",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Tosefta",
+  "en": "Tosefta",
+  "full": "cited by tractate and chapter",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Aboth",
+  "en": "Avot",
+  "full": "Mishnah Avot (Pirkei Avot)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Megilla, Megillah",
+  "en": "Megillah",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Sabb., Sabbath",
+  "en": "Shabbat",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Baba Kama; Bab. mez., Baba mezia; Baba bathra",
+  "en": "Bava Kamma; Bava Metzia; Bava Batra",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Rosch hasch., Rosch Haschana",
+  "en": "Rosh Hashanah",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Berachot, Berachoth",
+  "en": "Berakhot",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Gittin; Sota; Succa; Taanith; Erubin; Joma",
+  "en": "Gittin; Sotah; Sukkah; Ta'anit; Eruvin; Yoma",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Sanhedr., Sanhedrin; Menach.; Aboda sara",
+  "en": "Sanhedrin; Menaḥot; Avodah Zarah",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Kethub., Ketuboth; Jebamoth; Moëd-Katon; Schekalim; Maaser scheni; Edujoth; Negaim",
+  "en": "Ketubot; Yevamot; Mo'ed Katan; Shekalim; Ma'aser Sheni; Eduyot; Nega'im",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Tr. Soferim",
+  "en": "tractate Soferim",
+  "full": "the minor tractate Soferim",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Megillath Taanith",
+  "en": "*Megillat Ta'anit*",
+  "full": "the Scroll of Fasts",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Boraitha",
+  "en": "baraita",
+  "full": "a tannaitic teaching outside the Mishnah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Mechilta",
+  "en": "Mekhilta",
+  "full": "the halakhic midrash on Exodus, cited by weekly section and leaf",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Sifri",
+  "en": "*Sifrei*",
+  "full": "the halakhic midrash on Numbers and Deuteronomy, cited by weekly section and column",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Midr. Ps.; Midr. Esther; Midr. B.",
+  "en": "Midrash Psalms; Midrash Esther; Midrash B.",
+  "full": "Midrash Tehillim; Esther Rabbah; \"B.\" is not resolved (Bereshit Rabbah or Bamidbar Rabbah)",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Jalkut",
+  "en": "*Yalkut*",
+  "full": "Yalkut Shimoni, cited by biblical book and leaf",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Pesikta",
+  "en": "*Pesikta*",
+  "full": "see Zunz's chapter 11",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Scheeltoth des R. Achai (Acha)",
+  "en": "the *She'iltot* of R. Aḥai (Aḥa)",
+  "full": "the She'iltot of R. Aḥa of Shabḥa (8th century)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "תקוני זהר",
+  "en": "*Tikkunei Zohar*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Josephus gegen Apion",
+  "en": "Josephus, *Against Apion*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Josephus vom jüdischen Kriege",
+  "en": "Josephus, *Jewish War*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Philo de Decalogo",
+  "en": "Philo, *De Decalogo*",
+  "full": "cited by the page of an old edition of Philo",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Novella const. 146",
+  "en": "Novella 146",
+  "full": "Justinian's Novel 146 (year 553), on the reading of Scripture in the synagogues",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Raschi",
+  "en": "Rashi",
+  "full": "Rashi's commentary on the Talmud, cited by tractate and leaf",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "לקוטי הפרדס",
+  "en": "*Likkutei ha-Pardes*",
+  "full": "a collection from the school of Rashi",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Machsor Vitry",
+  "en": "*Maḥzor Vitry*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Maimonides H. Tefillah",
+  "en": "Maimonides, Hilkhot Tefillah",
+  "full": "Mishneh Torah, the laws of prayer",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Alfasi; R. Nissim zu Alfasi; R. Jesaia Trani zum Alfasi",
+  "en": "Alfasi; R. Nissim on Alfasi; R. Isaiah di Trani on Alfasi",
+  "full": "the Halakhot of R. Isaac Alfasi and commentaries on them",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Hai Gaon",
+  "en": "Hai Gaon",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "כל בו",
+  "en": "*Kol Bo*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "ארחות חיים",
+  "en": "*Orḥot Ḥayyim*",
+  "full": "by R. Aaron ha-Kohen of Lunel",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Abudraham; Abudraham in פירוש תפלה",
+  "en": "Abudarham",
+  "full": "R. David Abudarham's commentary on the prayers (14th century), cited by the leaf of the Venice edition",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Zidkiahu in שבולי לקט",
+  "en": "R. Zedekiah in *Shibbolei ha-Leket*",
+  "full": "R. Zedekiah ben Abraham Anav, Shibbolei ha-Leket",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Jacob ben Ascher in ארח חיים",
+  "en": "R. Jacob ben Asher in *Oraḥ Ḥayyim*",
+  "full": "the Tur, Oraḥ Ḥayyim",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Jona in שערי תשובה",
+  "en": "R. Jonah in *Sha'arei Teshuvah*",
+  "full": "R. Jonah Gerondi, Sha'arei Teshuvah, ed. Venice 1544",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "כוזרי",
+  "en": "*Kuzari*",
+  "full": "Judah Halevi, Kuzari, cited by part and section",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "מנורת המאור",
+  "en": "*Menorat ha-Ma'or*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "נובלות חכמה",
+  "en": "*Novelot Ḥokhmah*",
+  "full": "by Joseph Solomon Delmedigo",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Juchasin ed. Cracau",
+  "en": "*Yuḥasin*, ed. Cracow",
+  "full": "Abraham Zacuto, Sefer Yuḥasin",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Asaria de’ Rossi in Meor enajim",
+  "en": "R. Azariah de' Rossi in *Me'or Einayim*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Salomo Algasi, שמע שלמה",
+  "en": "R. Solomon Algazi, *Shema Shelomo*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Jacob Naumburg in נחלת יעקב",
+  "en": "R. Jacob Naumburg in *Naḥalat Ya'akov*",
+  "full": "a commentary on the minor tractates",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "S. Lurja’s Jam schel Schelomo",
+  "en": "S. Luria's *Yam shel Shelomo*",
+  "full": "R. Solomon Luria on Bava Kamma; the appendix has the list of the differences between the Land of Israel and Babylonia",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "יד שערים",
+  "en": "*Yad She'arim*",
+  "full": "printed Rome 1547 (so Zunz); not identified further",
+  "basis": "guess",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Vitringa de Synag.",
+  "en": "Vitringa, *De synagoga*",
+  "full": "Campegius Vitringa, De synagoga vetere",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Voisin zu pugio fidei",
+  "en": "Voisin on the *Pugio fidei*",
+  "full": "Joseph de Voisin's edition, with notes, of Raymond Martini's Pugio fidei",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Buxtorf Lexic. rabb.",
+  "en": "Buxtorf, *Lexicon rabbinicum*",
+  "full": "Johannes Buxtorf, Lexicon chaldaicum, talmudicum et rabbinicum",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "de Rossi, della lingua propria …",
+  "en": "de Rossi, *Della lingua propria* …",
+  "full": "Giovanni Bernardo de Rossi, Parma 1772, on the language of the Jews of Palestine in the time of Jesus",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Pfannkuche in Eichhorns Bibliothek",
+  "en": "Pfannkuche in Eichhorn's *Bibliothek*",
+  "full": "H. F. Pfannkuche, in J. G. Eichhorn's Allgemeine Bibliothek der biblischen Literatur, vol. 8",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Schnurrer in Eichhorns allg. Bibliothek",
+  "en": "Schnurrer in Eichhorn's *Allgemeine Bibliothek*",
+  "full": "C. F. Schnurrer, in the same periodical, vol. 3",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Tychsen tentamen",
+  "en": "Tychsen, *Tentamen*",
+  "full": "O. G. Tychsen, Tentamen de variis codicum Hebraicorum … generibus",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Hody de bibl. text.",
+  "en": "Hody, *De bibliorum textibus*",
+  "full": "Humphrey Hody, De bibliorum textibus originalibus",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Carpzov. Crit. sacra",
+  "en": "Carpzov, *Critica sacra*",
+  "full": "J. G. Carpzov, Critica sacra Veteris Testamenti",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Wiener Wb.",
+  "en": "Wiener's *Wb.*",
+  "full": "probably G. B. Winer, Biblisches Realwörterbuch, 2nd edition",
+  "basis": "guess",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Wetzstein (in Orient 1842)",
+  "en": "Wetzstein (in *Orient* 1842)",
+  "full": "in the periodical Der Orient, 1842, no. 2",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Rapoport ר׳ חננאל",
+  "en": "Rapoport, *R. Ḥananel*",
+  "full": "S. J. Rapoport's biography of Rabbenu Ḥananel",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "H. J. Michael",
+  "en": "H. J. Michael",
+  "full": "Heimann Joseph Michael of Hamburg, who sent Zunz notes",
+  "basis": "probable",
+  "variants": []
+ }
+]

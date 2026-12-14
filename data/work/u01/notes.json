@@ -1,7 +1,7 @@
 {
- "1": {"de": "οὐκ εἰσάπαξ … ἐκμανθάνειν", "note": "The Greek letters were read on the scan; the accents and breathings are too small in this scan to read one by one and are set by the grammar. The print seems to have ὀυδὲ and ἄλλον for οὐδὲ and ἄλλων."},
- "2": {"de": "in שמע שלמה [l. שמע שלמה v. R. Salomo Algasi]", "note": "The title in the text and the title in the bracket are the same letters in this print. Zunz's correction seems to be only about the author's name; not resolved."},
+ "1": {"de": "οὐκ εἰσάπαξ … ἐκμανθάνειν", "note": "Read letter by letter on the scan, enlarged from the zip (second reading, 14-Dec-2026); the accents and breathings are visible and set as printed. The print has ὀυδὲ (breathing on the omicron), a misprint for οὐδὲ, kept as printed. The print has ἄλλων (omega), not ἄλλον."},
+ "2": {"de": "in שמע שלמה [l. שמע שלמה v. R. Salomo Algasi]", "note": "Checked on the enlarged scan: the title in the text and the title in the bracket are the same letters (שמע שלמה) in this print. Zunz's correction seems to be only about the author's place (\"by R. Solomon Algazi\" for \"R. Solomon Algazi in\"); not resolved."},
  "3": {"de": "Midr. B. 22 f. 17 a", "note": "The abbreviation \"B.\" is not resolved (Bereshit Rabbah or Bamidbar Rabbah); kept as printed."},
- "4": {"de": "נצבים שלמה in שערים ms. 1426", "note": "The two Hebrew words after the bracket are small; read as שערים. The manuscript is not identified."},
- "5": {"de": "Scheeolth", "note": "The print seems to read \"Scheeolth\", a misprint for Scheelthoth (the She'iltot of R. Aḥa of Shabḥa); kept as read. The letters need one more look at a larger image."}
+ "4": {"de": "נצבים שלמה in שערים ms. 1426", "note": "Checked on the enlarged scan: the letters are נצבים שלמה (\"Nitzavim complete\") and שערים, as set. The work שערים and the manuscript 1426 are not identified."},
+ "5": {"de": "Scheeolth", "note": "Checked on the enlarged scan: the print reads \"Scheeolth\", a misprint for Scheeltoth (the She'iltot of R. Aḥa of Shabḥa); kept as printed."}
 }

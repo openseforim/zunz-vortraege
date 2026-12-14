@@ -24,6 +24,13 @@ h2.fnhead{margin-top:2.2em}
 .row.fnrow a.fnback{text-decoration:none;margin-right:.3em}
 /* the calls to the notes: larger than the shared .7rem, upright, bold, in the accent colour, on a light ground
    (owner, 14-Dec-2026: the small italic letters were hard to read); also a larger target for a finger */
+table.srcs{border-collapse:collapse;width:100%;font-size:.95rem;margin:.4em 0 1.6em;table-layout:fixed}
+table.srcs th,table.srcs td{text-align:left;vertical-align:top;padding:.3em .6em .3em 0;border-bottom:1px solid var(--rule,rgba(128,128,128,.3));overflow-wrap:anywhere}
+table.srcs th{font:600 .72rem/1.4 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888)}
+table.srcs th:first-child{width:30%}
+table.srcs th:nth-child(2){width:26%}
+.basis{color:var(--muted,#888)}
+.p1832{font:500 .68rem/1 system-ui,sans-serif;color:var(--os-muted,var(--muted,#6b665e));white-space:nowrap;margin-right:.3em}
 sup.fn{line-height:0;vertical-align:.45em;font-size:1em}
 main sup.fn a{font:600 .82rem/1 system-ui,sans-serif!important;font-style:normal!important;color:var(--os-accent,#7a4b12)!important;
   background:color-mix(in srgb,var(--os-accent,#7a4b12) 13%,transparent);border-radius:.35em;padding:.12em .32em;margin:0 .1em;
