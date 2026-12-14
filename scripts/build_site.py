@@ -374,8 +374,21 @@ def unit_files(n):
 
 
 def check_unit(n):
-    units, notes, order = unit_slice(n)
     en, fn_en, warn = unit_files(n)
+    if n in getattr(C, "OPEN_UNITS", ()):
+        # a piece of a paragraph that runs over more than one unit: the units, the marks ¦ and the calls can be
+        # compared only when the part is joined; here: the form of the note blocks and the ⚠ notes
+        bad = [b[:30] for b in fn_en if fn_key(b)[0] is None]
+        if bad:
+            sys.exit(f"unit {n}: note blocks that do not begin with page and mark ('66a) ', '66.1) '): {bad}")
+        marks = set(re.findall(r"⚠(\d+)", " ".join(en + fn_en)))
+        if marks != set(warn):
+            sys.exit(f"unit {n}: ⚠ marks {sorted(marks, key=int)} and notes.json {sorted(warn, key=int)} differ")
+        print(f"unit {n}: {len(en)} blocks, {len(fn_en)} notes, {len(warn)} ⚠ notes (an open unit: units, marks ¦ "
+              f"and calls are checked when the part is joined)")
+        print("check passed")
+        return
+    units, notes, order = unit_slice(n)
     want = check_english(f"unit {n}", units, notes, order, en, fn_en, warn)
     print(f"unit {n}: {len(units)} units, {len(want)} notes, {len(warn)} ⚠ notes")
     print("check passed")
@@ -392,7 +405,12 @@ def assemble(num):
 
         def shift(s, off=off):
             return re.sub(r"⚠(\d+)", lambda m: f"⚠{int(m.group(1)) + off}", s)
-        en += [shift(x) for x in a]
+        for x in a:
+            x = shift(x)
+            if x.startswith("+ ") and en:      # the next piece of the paragraph of the unit before
+                en[-1] = en[-1] + " ¦ " + x[2:]
+            else:
+                en.append(x)
         fn += [shift(x) for x in b]
         warn.update({str(int(k) + off): v for k, v in w.items()})
         off += max([int(k) for k in w] or [0])

@@ -1,5 +1,5 @@
 """data/abbreviations.json: Zunz's short references and abbreviations, the English short forms that the translation
-uses, and what each one is. The table is kept here by hand and grows chapter by chapter (now: chapters 1 to 3).
+uses, and what each one is. The table is kept here by hand and grows chapter by chapter (now: chapters 1 to 5).
 basis: 'certain' (a standard work or a form that the text itself explains), 'probable' (the editor's
 identification, not yet checked against a catalogue), 'guess'.
 
@@ -193,6 +193,45 @@ T = [
  ("scholars", "Lightf. opp.", "Lightfoot, *Opera*", "John Lightfoot", P, []),
  ("scholars", "Schleussner", "Schleussner", "J. F. Schleusner's lexicon of the Septuagint", G, []),
  ("scholars", "Galatin; Buxtorf (Recensio); Bartolocci; Reimann; Wolf; J. Fabricius; Surenhus; Waehner; Im. Aboab, Nomologia; de Rossi, Catalogus", "Galatinus, *De arcanis*; Buxtorf, *Recensio operis Talmudici*; Bartolocci, *Bibliotheca rabbinica*; Reimann; Wolf, *Bibliotheca*; J. Fabricius; Surenhusius; Waehner, *Antiquitates Ebraeorum*; Immanuel Aboab, *Nomologia*; de Rossi, *Catalogus*", "older Christian and Jewish scholars on the Mishnah and the Talmud", P, []),
+ # ---- added with chapters 4 and 5 (from the reports of the agents of units 14 to 20) ----
+ ("general", "s. l. e. a.", "without place and year", "sine loco et anno", C, []),
+ ("general", "cod.; Cod. Vatic.; Cod. Urbin.; cod. Kenn.; Cod. de Rossi; Uri cod.", "cod.; Cod. Vat.; Cod. Urbin.; cod. Kennicott; Cod. de Rossi; Uri, cod.", "manuscripts by the number of a catalogue: the Vatican (Assemani), the Urbino collection, Kennicott, de Rossi (Parma), Uri (the Bodleian)", P, []),
+ ("rabbinic", "Targum Onkelos, Onk.", "Targum Onkelos", "the Aramaic translation of the Torah", C, []),
+ ("rabbinic", "Targum des Jonathan ben Usiel; Pseudojonathan", "the Targum of Jonathan ben Uzziel; Pseudo-Jonathan", "the Targum on the Prophets; and the Targum on the Torah that bears Jonathan's name", C, []),
+ ("rabbinic", "Targum jeruschalmi; jerusalemsches Targum; II. Targ. j.; Fragmenten-Targum", "Targum Yerushalmi; the Jerusalem Targum; the Jerusalem Targum II; Fragment Targum", "the Palestinian Targum on the Torah and its second recension", C, []),
+ ("rabbinic", "Targ. Micha; T. Thren.; Targ. Cant.; T. Hiob; Targ. Prov.; Targ. Esther", "Targum Mic; Targum Lam; Targum Song; Targum Job; Targum Prov; Targum Esth", "", C, []),
+ ("rabbinic", "Schemoth rabba; Vajchi rabba", "Shemot Rabbah; *Vayeḥi Rabbah*", "", C, []),
+ ("rabbinic", "Pesikta rabbathi; Jelamdenu", "*Pesikta Rabbati*; the *Yelammedenu*", "see Zunz's chapters 12 and 13", C, []),
+ ("rabbinic", "Boraitha R. Elieser", "the Baraita of R. Eliezer [*Pirkei de-Rabbi Eliezer*]", "see Zunz's chapter 16", C, []),
+ ("rabbinic", "Tana debe Ismael", "*Tanna de-Vei Yishmael*", "", P, []),
+ ("rabbinic", "Midrasch Ruth; Midrasch Ruth zubenannt הנעלם", "Midrash Ruth; *Midrash Ruth*, called *ha-Ne'lam*", "Ruth Rabbah; the Zohar's Midrash ha-Ne'elam on Ruth", P, []),
+ ("rabbinic", "Sohar; זהר משפטים; סתרי תורה", "the *Zohar*; Zohar, *Mishpatim*; *Sitrei Torah*", "", C, []),
+ ("rabbinic", "Piske Tos.", "*Piskei Tosafot*", "", C, []),
+ ("rabbinic", "דברי הימים דמשה", "*Divrei ha-Yamim de-Mosheh*", "the Chronicle of Moses", C, []),
+ ("ancient", "Origenes περὶ ἀρχῶν; Schnitzers Uebers.", "Origen, *Peri archōn*; Schnitzer's translation", "Origen, On First Principles; probably K. F. Schnitzer's German translation (1835)", P, []),
+ ("ancient", "Suidas", "Suidas", "the Byzantine lexicon (the Suda)", C, []),
+ ("hebrew", "Elia; Elia in Meturgeman, Methurgeman des Elia; תשבי; מסרת המסרת", "Elijah [Levita]; the *Meturgeman*; the *Tishbi*; *Masoret ha-Masoret*", "the Aramaic dictionary and other works of Elijah Levita (1469–1549); in the lists of words, \"Elia\" alone is the Meturgeman", C, []),
+ ("hebrew", "Dav. Kimchi, Kimchi", "David Kimḥi, Kimḥi", "his Book of Roots, cited by headword, and his commentaries", C, []),
+ ("hebrew", "ben Esra; Chaskuni; R. Bechai; בעל הטורים", "Ibn Ezra; Ḥizkuni; R. Baḥya; *Ba'al ha-Turim*", "commentators on the Torah", C, []),
+ ("hebrew", "R. Saadia Emunoth; מורה", "R. Saadiah, *Emunot*; the *Moreh*", "Saadiah Gaon, Emunot ve-De'ot; Maimonides, Guide of the Perplexed", C, []),
+ ("hebrew", "R. Simson (Kilajim, Kelim, Para, Pea); R. Jona zum Alfasi; R. Samuel zu Baba bathra; נמוקי יוסף; Hagahoth Maimuni", "R. Samson on Kilayim, Kelim, Parah, Pe'ah; R. Jonah on Alfasi; R. Samuel [ben Meir] on Bava Batra; *Nimmukei Yosef*; the *Haggahot Maimuniyyot*", "", P, []),
+ ("hebrew", "R. Binjamin Musaphia, Musaphia", "R. Benjamin Musafia", "the author of the Musaf he-Arukh", C, []),
+ ("hebrew", "Auszug des Aruch (Constpl. 1511); Moses Landau im Aruch", "the abridgement of the *Arukh* (Constantinople 1511); Moses Landau in the *Arukh*", "", P, []),
+ ("hebrew", "R. Abraham Jarchi in המנהיג", "R. Abraham Yarḥi in *ha-Manhig*", "R. Abraham ben Nathan of Lunel", C, []),
+ ("hebrew", "מהר״י מולין; Magen Abraham; תשב״ץ", "Maharil, R. Jacob Molin; *Magen Avraham*; the *Tashbeẓ*", "", P, []),
+ ("hebrew", "Donasch ben Librat (טעמי מקרא ms.)", "Dunash ben Labrat (*Ta'amei Mikra*, ms.)", "", P, []),
+ ("hebrew", "Kalir (קרובות); פירוש קרובות; יציב פתגם", "Kalir (*Kerovot*); *Perush Kerovot*; *Yaẓiv Pitgam*", "liturgical poems and a commentary on them in manuscript", P, []),
+ ("hebrew", "מ״ש", "*Minḥat Shai*", "", P, []),
+ ("hebrew", "R. Moses Margalith, פני משה; R. Samuel Zarza, מקור חיים; מקנה אברם; רשפי קשת; צרור המור; שערי צדק; זרע אברהם; הדרת קדש; אור אסתר", "R. Moses Margalit, *Penei Moshe*; R. Samuel Zarza, *Mekor Ḥayyim*; *Mikneh Avram*; *Rishpei Keshet*; *Ẓeror ha-Mor*; *Sha'arei Tzedek*; *Zera Avraham*; *Hadrat Kodesh*; *Or Ester*", "titles as the agents transliterated them; not yet identified one by one", G, []),
+ ("hebrew", "Mendelssohn אור לנתיבה", "Mendelssohn, *Or la-Netivah*", "Moses Mendelssohn's introduction to his Pentateuch", C, []),
+ ("hebrew", "Sam. Dav. Luzzato, אוהב גר; Luzzatto in Geiger Zeitschr.", "Sam. Dav. Luzzato, *Ohev Ger* (Vienna 1830); Luzzatto in Geiger's *Zeitschrift*", "S. D. Luzzatto on Targum Onkelos; the print has both spellings of the name", C, []),
+ ("scholars", "Walton prolegg.; Antwerpener Polyglotte; ed. Bomb. 1517", "Walton, *Prolegomena*; the Antwerp Polyglot; the Bomberg edition of 1517", "Brian Walton's prolegomena to the London Polyglot; the Antwerp Polyglot Bible; the first rabbinic Bible of Daniel Bomberg, Venice", P, []),
+ ("scholars", "Schickard Bechinath haperuschim; Drusius; Beck; Carpzov; Schöttgen; Breithaupt Raschi", "Schickard, *Beḥinat ha-Perushim*; Drusius; Beck; Carpzov; Schöttgen; Breithaupt's Rashi", "Christian Hebraists of the 17th and 18th centuries", P, []),
+ ("scholars", "Petermann de indole paraphraseos …; Winer specimen", "Petermann, *De indole paraphraseos* …; Winer, *Specimen*", "studies of the Targum of Pseudo-Jonathan and of Onkelos", P, []),
+ ("scholars", "de Rossi Var. Lect.; Annal.; Kenn.", "de Rossi, *Variae lectiones*; *Annales*; Kennicott", "G. B. de Rossi, Variae lectiones Veteris Testamenti and (probably) Annales hebraeo-typographici; Benjamin Kennicott's collation of manuscripts", P, []),
+ ("scholars", "Assemani catal. Vatic.; Biscioni; Bruns (Repertorium)", "Assemani, *Catalogus* of the Vatican; Biscioni; Bruns (*Repertorium*)", "catalogues of Hebrew manuscripts (the Vatican; the Laurenziana in Florence); P. J. Bruns in Eichhorn's Repertorium", P, []),
+ ("scholars", "Geiger; Geiger Zeitschr.; Berliner in Frankels Zeitschrift", "Geiger; Geiger's *Zeitschrift*; Berliner in Frankel's *Zeitschrift*", "references added in the second edition", P, []),
+ ("scholars", "Dufresne; Paulus Burgensis; Ebed-jesu", "Dufresne; *Paulus Burgensis*; Ebed-jesu", "Du Cange's glossary; Paul of Burgos; the Syriac writer Abdisho", P, []),
 ]
 out = [{"group": g, "zunz": z, "en": en, "full": full, "basis": b, "variants": v} for g, z, en, full, b, v in T]
 (ROOT / "data" / "abbreviations.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

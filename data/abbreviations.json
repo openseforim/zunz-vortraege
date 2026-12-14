@@ -1382,5 +1382,309 @@
   "full": "older Christian and Jewish scholars on the Mishnah and the Talmud",
   "basis": "probable",
   "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "s. l. e. a.",
+  "en": "without place and year",
+  "full": "sine loco et anno",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "general",
+  "zunz": "cod.; Cod. Vatic.; Cod. Urbin.; cod. Kenn.; Cod. de Rossi; Uri cod.",
+  "en": "cod.; Cod. Vat.; Cod. Urbin.; cod. Kennicott; Cod. de Rossi; Uri, cod.",
+  "full": "manuscripts by the number of a catalogue: the Vatican (Assemani), the Urbino collection, Kennicott, de Rossi (Parma), Uri (the Bodleian)",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Targum Onkelos, Onk.",
+  "en": "Targum Onkelos",
+  "full": "the Aramaic translation of the Torah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Targum des Jonathan ben Usiel; Pseudojonathan",
+  "en": "the Targum of Jonathan ben Uzziel; Pseudo-Jonathan",
+  "full": "the Targum on the Prophets; and the Targum on the Torah that bears Jonathan's name",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Targum jeruschalmi; jerusalemsches Targum; II. Targ. j.; Fragmenten-Targum",
+  "en": "Targum Yerushalmi; the Jerusalem Targum; the Jerusalem Targum II; Fragment Targum",
+  "full": "the Palestinian Targum on the Torah and its second recension",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Targ. Micha; T. Thren.; Targ. Cant.; T. Hiob; Targ. Prov.; Targ. Esther",
+  "en": "Targum Mic; Targum Lam; Targum Song; Targum Job; Targum Prov; Targum Esth",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Schemoth rabba; Vajchi rabba",
+  "en": "Shemot Rabbah; *Vayeḥi Rabbah*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Pesikta rabbathi; Jelamdenu",
+  "en": "*Pesikta Rabbati*; the *Yelammedenu*",
+  "full": "see Zunz's chapters 12 and 13",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Boraitha R. Elieser",
+  "en": "the Baraita of R. Eliezer [*Pirkei de-Rabbi Eliezer*]",
+  "full": "see Zunz's chapter 16",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Tana debe Ismael",
+  "en": "*Tanna de-Vei Yishmael*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Midrasch Ruth; Midrasch Ruth zubenannt הנעלם",
+  "en": "Midrash Ruth; *Midrash Ruth*, called *ha-Ne'lam*",
+  "full": "Ruth Rabbah; the Zohar's Midrash ha-Ne'elam on Ruth",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Sohar; זהר משפטים; סתרי תורה",
+  "en": "the *Zohar*; Zohar, *Mishpatim*; *Sitrei Torah*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "Piske Tos.",
+  "en": "*Piskei Tosafot*",
+  "full": "",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "rabbinic",
+  "zunz": "דברי הימים דמשה",
+  "en": "*Divrei ha-Yamim de-Mosheh*",
+  "full": "the Chronicle of Moses",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Origenes περὶ ἀρχῶν; Schnitzers Uebers.",
+  "en": "Origen, *Peri archōn*; Schnitzer's translation",
+  "full": "Origen, On First Principles; probably K. F. Schnitzer's German translation (1835)",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "ancient",
+  "zunz": "Suidas",
+  "en": "Suidas",
+  "full": "the Byzantine lexicon (the Suda)",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Elia; Elia in Meturgeman, Methurgeman des Elia; תשבי; מסרת המסרת",
+  "en": "Elijah [Levita]; the *Meturgeman*; the *Tishbi*; *Masoret ha-Masoret*",
+  "full": "the Aramaic dictionary and other works of Elijah Levita (1469–1549); in the lists of words, \"Elia\" alone is the Meturgeman",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Dav. Kimchi, Kimchi",
+  "en": "David Kimḥi, Kimḥi",
+  "full": "his Book of Roots, cited by headword, and his commentaries",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "ben Esra; Chaskuni; R. Bechai; בעל הטורים",
+  "en": "Ibn Ezra; Ḥizkuni; R. Baḥya; *Ba'al ha-Turim*",
+  "full": "commentators on the Torah",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Saadia Emunoth; מורה",
+  "en": "R. Saadiah, *Emunot*; the *Moreh*",
+  "full": "Saadiah Gaon, Emunot ve-De'ot; Maimonides, Guide of the Perplexed",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Simson (Kilajim, Kelim, Para, Pea); R. Jona zum Alfasi; R. Samuel zu Baba bathra; נמוקי יוסף; Hagahoth Maimuni",
+  "en": "R. Samson on Kilayim, Kelim, Parah, Pe'ah; R. Jonah on Alfasi; R. Samuel [ben Meir] on Bava Batra; *Nimmukei Yosef*; the *Haggahot Maimuniyyot*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Binjamin Musaphia, Musaphia",
+  "en": "R. Benjamin Musafia",
+  "full": "the author of the Musaf he-Arukh",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Auszug des Aruch (Constpl. 1511); Moses Landau im Aruch",
+  "en": "the abridgement of the *Arukh* (Constantinople 1511); Moses Landau in the *Arukh*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Abraham Jarchi in המנהיג",
+  "en": "R. Abraham Yarḥi in *ha-Manhig*",
+  "full": "R. Abraham ben Nathan of Lunel",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "מהר״י מולין; Magen Abraham; תשב״ץ",
+  "en": "Maharil, R. Jacob Molin; *Magen Avraham*; the *Tashbeẓ*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Donasch ben Librat (טעמי מקרא ms.)",
+  "en": "Dunash ben Labrat (*Ta'amei Mikra*, ms.)",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Kalir (קרובות); פירוש קרובות; יציב פתגם",
+  "en": "Kalir (*Kerovot*); *Perush Kerovot*; *Yaẓiv Pitgam*",
+  "full": "liturgical poems and a commentary on them in manuscript",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "מ״ש",
+  "en": "*Minḥat Shai*",
+  "full": "",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "R. Moses Margalith, פני משה; R. Samuel Zarza, מקור חיים; מקנה אברם; רשפי קשת; צרור המור; שערי צדק; זרע אברהם; הדרת קדש; אור אסתר",
+  "en": "R. Moses Margalit, *Penei Moshe*; R. Samuel Zarza, *Mekor Ḥayyim*; *Mikneh Avram*; *Rishpei Keshet*; *Ẓeror ha-Mor*; *Sha'arei Tzedek*; *Zera Avraham*; *Hadrat Kodesh*; *Or Ester*",
+  "full": "titles as the agents transliterated them; not yet identified one by one",
+  "basis": "guess",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Mendelssohn אור לנתיבה",
+  "en": "Mendelssohn, *Or la-Netivah*",
+  "full": "Moses Mendelssohn's introduction to his Pentateuch",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "hebrew",
+  "zunz": "Sam. Dav. Luzzato, אוהב גר; Luzzatto in Geiger Zeitschr.",
+  "en": "Sam. Dav. Luzzato, *Ohev Ger* (Vienna 1830); Luzzatto in Geiger's *Zeitschrift*",
+  "full": "S. D. Luzzatto on Targum Onkelos; the print has both spellings of the name",
+  "basis": "certain",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Walton prolegg.; Antwerpener Polyglotte; ed. Bomb. 1517",
+  "en": "Walton, *Prolegomena*; the Antwerp Polyglot; the Bomberg edition of 1517",
+  "full": "Brian Walton's prolegomena to the London Polyglot; the Antwerp Polyglot Bible; the first rabbinic Bible of Daniel Bomberg, Venice",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Schickard Bechinath haperuschim; Drusius; Beck; Carpzov; Schöttgen; Breithaupt Raschi",
+  "en": "Schickard, *Beḥinat ha-Perushim*; Drusius; Beck; Carpzov; Schöttgen; Breithaupt's Rashi",
+  "full": "Christian Hebraists of the 17th and 18th centuries",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Petermann de indole paraphraseos …; Winer specimen",
+  "en": "Petermann, *De indole paraphraseos* …; Winer, *Specimen*",
+  "full": "studies of the Targum of Pseudo-Jonathan and of Onkelos",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "de Rossi Var. Lect.; Annal.; Kenn.",
+  "en": "de Rossi, *Variae lectiones*; *Annales*; Kennicott",
+  "full": "G. B. de Rossi, Variae lectiones Veteris Testamenti and (probably) Annales hebraeo-typographici; Benjamin Kennicott's collation of manuscripts",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Assemani catal. Vatic.; Biscioni; Bruns (Repertorium)",
+  "en": "Assemani, *Catalogus* of the Vatican; Biscioni; Bruns (*Repertorium*)",
+  "full": "catalogues of Hebrew manuscripts (the Vatican; the Laurenziana in Florence); P. J. Bruns in Eichhorn's Repertorium",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Geiger; Geiger Zeitschr.; Berliner in Frankels Zeitschrift",
+  "en": "Geiger; Geiger's *Zeitschrift*; Berliner in Frankel's *Zeitschrift*",
+  "full": "references added in the second edition",
+  "basis": "probable",
+  "variants": []
+ },
+ {
+  "group": "scholars",
+  "zunz": "Dufresne; Paulus Burgensis; Ebed-jesu",
+  "en": "Dufresne; *Paulus Burgensis*; Ebed-jesu",
+  "full": "Du Cange's glossary; Paul of Burgos; the Syriac writer Abdisho",
+  "basis": "probable",
+  "variants": []
  }
 ]

@@ -13,7 +13,7 @@ SCAN_NAME = "the colour scan of the Graduate Theological Union copy (archive.org
 LANGS = "German and English"
 SRC_NAME = "German"
 NOTES_HEAD = "Zunz's notes"
-REST = "Chapters 4 to 24, the two prefaces and the registers"
+REST = "Chapters 6 to 24, the two prefaces and the registers"
 
 # Page files: data/de/pNNN.txt and docs/scans/pNNN.jpg = image NNN of the archive.org scan (leaves count from 0).
 # Printed page = image - 17 (image 18 = p. 1).
@@ -52,6 +52,14 @@ PARTS = {
         "The study of the Torah and its two forms, halakhah and aggadah; the schools and their teachers; the "
         "Mishnah, the Tosefta, the halakhic midrashim and the two Talmuds",
         _pages(54, 77) + ["p078-1"]),
+    4: ("Chapter 4: Aggadah",
+        "The aggadah beside the halakhah: the free exposition of Scripture, its forms and its place in the "
+        "life of the people",
+        ["p078+1"] + _pages(79, 81) + ["p082-1"]),
+    5: ("Chapter 5: Targumim",
+        "The Aramaic translations of Scripture: Onkelos, Jonathan on the Prophets, the Jerusalem Targum on "
+        "the Torah, and the Targumim on the Ketuvim",
+        ["p082+1"] + _pages(83, 103)),
 }
 
 # The agents' units: number -> (part, first page image, last page image). A unit has the paragraphs that begin
@@ -59,7 +67,15 @@ PARTS = {
 UNITS = {1: (1, 18, 22), 2: (1, 23, 30),
          3: (2, 30, 34), 4: (2, 35, 39), 5: (2, 40, 44), 6: (2, 45, 49), 7: (2, 50, 53),
          # chapter 3: cut at paragraph starts found in the OCR (a unit has the paragraphs that begin on its pages)
-         8: (3, 54, 57), 9: (3, 58, 59), 10: (3, 60, 64), 11: (3, 65, 69), 12: (3, 70, 72), 13: (3, 73, 78)}
+         8: (3, 54, 57), 9: (3, 58, 59), 10: (3, 60, 64), 11: (3, 65, 69), 12: (3, 70, 72), 13: (3, 73, 78),
+         # chapter 4 (one unit) and chapter 5. In chapter 5 two paragraphs run over 7 to 10 pages, so units 16,
+         # 17 and 20 CONTINUE the paragraph of the unit before: their first English block begins with '+ ' and
+         # the build joins it to the block before (see OPEN_UNITS).
+         14: (4, 78, 81), 15: (5, 82, 85), 16: (5, 86, 88), 17: (5, 89, 91), 18: (5, 92, 96), 19: (5, 97, 99),
+         20: (5, 100, 103)}
+# Units whose English is a piece of a paragraph that runs over more than one unit: they are checked when the
+# part is joined, not one by one.
+OPEN_UNITS = {15, 16, 17, 19, 20}
 
 # The mark of a note as the print has it, where the page file must use letters: on pp. 38 and 53 two added notes
 # are marked with a letter and a raised number.
@@ -115,7 +131,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 41, "kind": "translation",
         "short_title": "*Die gottesdienstlichen Vorträge der Juden*", "title_he": "",
         "author": "Leopold Zunz (1794–1886)",
         "source_lang": "German",
-        "status_label": "In progress · chapters 1–3 of 24 (pp. 1–60)",
+        "status_label": "In progress · chapters 1–5 of 24 (pp. 1–86)",
         "start": "part-01.html", "start_label": "Chapter 1",
         "summary": "The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with "
                    "an English translation.",

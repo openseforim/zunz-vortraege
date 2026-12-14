@@ -298,3 +298,26 @@ This section replaces the "Inputs" above for the page images.
   out, or breaks a rule of this brief. Terms that are fixed across the chapters: the Torah; the Ketuvim; the
   Great Assembly; Bereshit / Vayikra / Bamidbar Rabbah; the *Arukh*; *Sifra*, *Sifrei*, Mekhilta; the *Semag*;
   *Yuḥasin*; halakhah, aggadah, midrash, baraita, Tosefta; Sukkot, Passover, Rosh Ḥodesh.
+
+## A paragraph that runs over several units (chapter 5 on, 14-Dec-2026)
+
+Some paragraphs of Zunz run over seven to ten pages. Such a paragraph is translated by two or three agents, each
+for its own pages, and the build joins the pieces. Your task says if your unit is of this kind. Then:
+
+- **Where your English begins.** If your task says that your unit CONTINUES a paragraph: your English begins with
+  the first sentence that BEGINS on your first page (the words at the top of the page that finish a sentence from
+  the page before belong to the agent before you). Your first block in `en.txt` begins with `+ ` (plus, space):
+  it is the next piece of the paragraph of the unit before. In your German page file put a ` ¦ ` right before
+  that first sentence (this is the one case where a ` ¦ ` stands in top lines).
+- **Where your English ends.** If your task says that the paragraph goes on after your pages: your English ends
+  with the last sentence that BEGINS on your last page; read the crops of the next page to finish that sentence
+  (and translate the notes that the end of the sentence calls there). The next agent begins with the sentence
+  after it and puts a ` ¦ ` before it.
+- Inside your pages put ` ¦ ` marks as in any long paragraph (about every 80 to 150 words, at sentence ends), the
+  same marks in the German page files and in the English.
+- The notes: you translate every note that your sentences call. Note heads as always (`66a) `, `66.1) `).
+- The check `--check-unit NN` for such a unit tests only the form of the note blocks and the ⚠ notes. So check by
+  hand, with care, before you finish: for each piece between two ` ¦ ` marks, the calls of the German piece and
+  of the English piece are the same; the German and the English have the same number of ` ¦ ` marks in the text
+  of your pages; every call has its note block and every note block its call. Say in your report with which
+  German words your English begins and ends.

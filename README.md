@@ -11,10 +11,10 @@ midrash and of the synagogue sermon, with an English translation beside it, row 
 | Scan | archive.org [bub_gb_INgLAAAAYAAJ](https://archive.org/details/bub_gb_INgLAAAAYAAJ) (Harvard copy, Google scan, 8-bit greyscale, about 2500 px wide, 537 images). Printed page = image − 17. On disk: `openseforim-scans\scans\zunz-gottesdienstliche-vortraege\`. |
 | Raw text | Kraken OCR of all 546 page files: `D:\Claude\judaica\openseforim-scans\kaggle\merged\vortraege\`. The German is good; the Hebrew and Greek words, the brackets and some call marks are lost. |
 | Scan test | See "Scan test" below. |
-| Checked German | Chapters 1 to 3, pp. 1–61 (`data/de/p018.txt`–`p078.txt`), read against the scan. |
+| Checked German | Chapters 1 to 5, pp. 1–86 (`data/de/p018.txt`–`p103.txt`), read against the scan. |
 | Translation | Chapter 1 (Part 1) and chapter 2 (Part 2, 14-Dec-2026: five Opus agents for pp. 13–36, about 1.2 million tokens, 7 to 12 minutes each; one more for the sentence pairs). Plain modern English by the owner's rules (last sections of `scripts/BRIEF.md`). Chapter 3 (Part 3, 14-Dec-2026): six Opus agents for pp. 37–61, read from the colour scan, units cut at the paragraph starts found in the OCR (two agents found one more paragraph start each on the scan); about 1.3 million tokens. Second reading of chapter 3, 14-Dec-2026: five reviewers on both scans (`data/work/review-A3.md` … `review-E3.md`; 6 changes in the German, 19 in the English, 11 ⚠ notes settled against the *Arukh*, the Talmud and the scans) and one editor agent for the read-through points (18 sentences reworded, one form for terms and for the names of the sages, years with BCE/CE). Solved with a text downloaded for it: "הלכות מכות 27, 8" (note f of p. 57) is a misprint for הלכות מכירה 27:8 (*Maggid Mishneh*). The print has "כפתר ופרח" on p. 56 and "כפתור ופרח" on pp. 57–58. |
 | Notes | The notes follow the text of the part on the same page (owner, 14-Dec-2026: not mixed into the text); a call jumps to its note and ↩ goes back. |
-| Sentence view | Parts 1 to 3 (`data/seg/`, `scripts/seg_align.py`, `scripts/seg_agent.py`; brief `data/seg/AGENT_BRIEF.md`). |
+| Sentence view | Parts 1 to 5 (`data/seg/`, `scripts/seg_align.py`, `scripts/seg_agent.py`; brief `data/seg/AGENT_BRIEF.md`). |
 | Page images | `docs/scans/pNNN.jpg`: 900 px wide, in colour, made by `scripts/make_scans.py` from the zip of the second scan (`diegottesdienstl0000zunz`; its image = page-file number + 3). The page boxes link to that scan. Owner, 14-Dec-2026. |
 | Reading crops | From chapter 3 on the agents read crops of the second scan at full size (`scripts/crops2.py` → `...\hebpass\vortraege\crops2\`); the OCR lines stay from the Google scan; a doubtful place is cut from both scans with `scripts/crop.py`. A line that is cut at the gutter in the second scan is read on the Google scan. |
 | References | `scripts/refcheck.py` → `data/REFCHECK.md` (pp. 1–5: 18 of 18 at the place). References to the Babylonian Talmud and the Bible are links to Sefaria (`scripts/cite.py`); references to the Jerusalem Talmud, the Mishnah, the Tosefta and tractate Soferim too (`link_more` in `scripts/build_site.py`: chapter, and the halakhah where Sefaria has it; 31 in chapter 1). |
@@ -65,6 +65,20 @@ of a region of the second scan: `https://iiif.archive.org/image/iiif/3/diegottes
   a check; it found two real points: "Neh 7:73" is 7:72 in Sefaria's count, and "2 Chr 16:27" is a slip of the
   print for 1 Chr 16:27 (marked ⚠).
 - `scripts/crop.py` cuts a region from either scan at full size; the second scan is `--scan 2`.
+
+## Chapters 4 and 5 (14-Dec-2026)
+
+Seven Opus agents (pp. 61–86, about 1.6 million tokens), read from the colour scan; one more for the sentence
+pairs. No second reading yet.
+
+- The OCR showed 5 paragraphs in chapter 5; the scan has 9. The agents found the other starts from the indents.
+  Use the OCR only for a first cut of the units.
+- A paragraph that runs over more than one unit: each agent translates the sentences that begin on its pages, a
+  continuing unit begins its first block with `+ `, and `assemble` joins the pieces with a ` ¦ ` (`OPEN_UNITS` in
+  `scripts/config.py`; the last section of `scripts/BRIEF.md`). Both parts passed the full check at the first join.
+- Open for the second reading: samekh or final mem in the *Arukh* headwords and in the names of Aquila and
+  Onkelos (the units did not follow one rule: the print decides, a probable misprint gets a ⚠ note); the unusual
+  Aramaic words of notes 80dd and 81aa; note c of p. 75, which breaks off at a comma in both copies.
 
 ## Sentence pieces: no cut at an em dash (owner, 14-Dec-2026)
 
