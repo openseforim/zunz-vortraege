@@ -1,9 +1,15 @@
 # Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
 An Open Seforim reader: the German text of the second edition (Frankfurt am Main 1892) of Zunz's history of the
 midrash and of the synagogue sermon, with an English translation beside it, row by row. Live at <https://openseforim.org/zunz-vortraege/> since 14-Dec-2026.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/zunz-vortraege](https://openseforim.org/zunz-vortraege/)**
+
+- **Status:** In progress · chapters 1–5 of 24 (pp. 1–86)
+- **Cite:** Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/zunz-vortraege/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/zunz-vortraege/issues) on this repository.
+<!-- end of top block -->
 
 ## State (14-Dec-2026)
 
@@ -115,3 +121,7 @@ each. Not yet shown in the reader.
 ## Licence
 
 Text and translation: CC BY-SA 4.0. The source text is in the public domain.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
