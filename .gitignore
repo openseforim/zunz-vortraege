@@ -8,3 +8,7 @@ blog/
 data/work/*.py
 data/work/align_todo.txt
 data/work/review/
+
+# built by GitHub Actions (.github/workflows/build.yml), not committed
+docs/*.html
+docs/work.json
