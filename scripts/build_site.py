@@ -136,7 +136,10 @@ def call_html(stem, lab, anchor):
             f'{show_label(stem, lab)}</a></sup>')
 
 
-CORPUS = ROOT.parent / "corpora" / "sefaria"
+from oskit import paths  # noqa: E402
+CORPUS = paths.corpus()   # corpora/sefaria (OSKIT_CORPORA in CI); not ROOT.parent: CI has no such folder
+if CORPUS is None:
+    raise SystemExit("corpora/sefaria not found (set OSKIT_CORPORA)")
 _works = {}
 
 
