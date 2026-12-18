@@ -91,7 +91,7 @@ pairs. No second reading yet.
 ## Sentence pieces: no cut at an em dash (owner, 14-Dec-2026)
 
 `scripts/seg_align.py` cut a piece at a spaced em dash, as the Frankel reader does. In Zunz a dash sets off a
-clause inside a sentence, so the cut was wrong. `DASH = False` now; `scripts/seg_convert.py` converted the
+clause inside a sentence, so the cut was wrong. `DASH = False` now; `scripts/seg_convert.py` (a one-time script, removed 18-Dec-2026) converted the
 alignment files of parts 1 and 2 (a group boundary is kept when it is a sentence end on both sides), and part 3
 was aligned again.
 
