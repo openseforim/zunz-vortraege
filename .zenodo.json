@@ -2,7 +2,7 @@
   "title": "Leopold Zunz, Die gottesdienstlichen Vorträge der Juden: reading edition with English translation",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with an English translation.</p><p>German at the left and English at the right in aligned rows, each note under the row that calls it; German from OCR, with the Hebrew and Greek words, the brackets and the notes read from the scan.</p><p>Read online: <a href=\"https://openseforim.org/zunz-vortraege/\">https://openseforim.org/zunz-vortraege/</a></p>",
+  "description": "<p>The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with an English translation.</p><p>German at the left and English at the right in aligned rows, the notes after the text of each chapter; German from OCR, with the Hebrew and Greek words, the brackets and the notes read from the scan.</p><p>Read online: <a href=\"https://openseforim.org/zunz-vortraege/\">https://openseforim.org/zunz-vortraege/</a></p>",
   "creators": [
     {
       "name": "Brand, Ezra"
@@ -25,7 +25,7 @@
       "resource_type": "publication-other"
     },
     {
-      "identifier": "https://archive.org/details/bub_gb_INgLAAAAYAAJ",
+      "identifier": "https://archive.org/details/diegottesdienstl0000zunz",
       "relation": "isDerivedFrom",
       "resource_type": "publication-book"
     }

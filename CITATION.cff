@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Brand
     given-names: Ezra
-abstract: "The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with an English translation. German at the left and English at the right in aligned rows, each note under the row that calls it; German from OCR, with the Hebrew and Greek words, the brackets and the notes read from the scan."
+abstract: "The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with an English translation. German at the left and English at the right in aligned rows, the notes after the text of each chapter; German from OCR, with the Hebrew and Greek words, the brackets and the notes read from the scan."
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/zunz-vortraege/"
 repository-code: "https://github.com/openseforim/zunz-vortraege"
