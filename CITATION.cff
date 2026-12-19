@@ -9,10 +9,19 @@ abstract: "The first history of the midrash and of the synagogue sermon, from th
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/zunz-vortraege/"
 repository-code: "https://github.com/openseforim/zunz-vortraege"
+languages:
+  - eng
+  - deu
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Leopold Zunz"
+  - "Midrash"
+  - "Jewish preaching"
+  - "synagogue sermon"
+  - "Wissenschaft des Judentums"
+  - "German"
 doi: "10.5281/zenodo.25419262"
